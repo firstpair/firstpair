@@ -286,8 +286,8 @@ export const deliverableBooks = [
   {
     "slug": "lightroom-repair",
     "title": "FirstPair Lightroom Repair",
-    "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/pdf/aaf6944c29726e17-lightroom-repair.pdf",
-    "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/epub/7a753e86e734258f-lightroom-repair.epub",
+    "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/pdf/6466b0be3999a3a8-lightroom-repair.pdf",
+    "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/epub/b023b36891f69621-lightroom-repair.epub",
     "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/cover/0189f72c3b5edbd0-lightroom-repair-cover.png"
   },
   {
