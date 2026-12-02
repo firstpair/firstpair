@@ -300,8 +300,8 @@ export const deliverableBooks = [
   {
     "slug": "semantic-unison",
     "title": "Semantic Unison",
-    "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/semantic-unison/pdf/36529260eebaad47-semantic-unison.pdf",
-    "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/semantic-unison/epub/8940ed96638c3706-semantic-unison.epub",
+    "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/semantic-unison/pdf/a892c241192f34f0-semantic-unison.pdf",
+    "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/semantic-unison/epub/bf8a47085f9a618e-semantic-unison.epub",
     "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/semantic-unison/cover/25486f49e3388b58-semantic-unison-cover.png"
   },
   {
