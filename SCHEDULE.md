@@ -14,6 +14,10 @@ or book is live and verified.
 A textpack names one blog in `omnighost.blog`. The second blog and chief.sc are
 separate imports of the same pack.
 
+"Update" below means the post is already live under the same slug, so the
+textpack replaces its text at the same URL (omnighost's update). "Publish" means
+the post is new on that blog.
+
 Textpacks are in `~/icloud/blogs`, and each is also committed in its source
 repository under `docs/blog/<slug>/dist/`. "Live" below was checked against each
 blog's `sitemap-posts.xml` on 2026-12-02, and for the Unix and Photo posts
@@ -40,7 +44,7 @@ Still open:
 | --- | --- | --- | --- | --- |
 | semantic-unison | `semantic-unison (1.5.0-18a3ce)` | not live | not live | Publish on both |
 | packdir | `packdir (1.0.0-9fa030)` | not live | not live | Publish on both |
-| diskproxy | `diskproxy (0.3.0-c37552)` | live, older text | live, older text | Replace on both; also live on firstpair.press, see below |
+| diskproxy | `diskproxy (0.3.0-c37552)` | live, older text | live, older text | Update on both; also live on firstpair.press, see below |
 | tursolite | `tursolite (0.2.0-2de0ce)` | not live | not live | Publish on both |
 
 diskproxy is shelved under both Unix and Photography, and its textpack names
@@ -53,15 +57,15 @@ predates every delivered textpack.
 | --- | --- | --- | --- | --- |
 | phindex | `phindex (0.7.0-aa7905)` | not live | not live | Publish on both |
 | tiffgraph | `tiffgraph (0.1.0-842cda)` | not live | not live | Publish on both |
-| dng-compare | `dng-compare (2.1.0-4fed9d)` | live at 1.0.0 | not live | Replace on firstpair.press; publish on chief.sc |
-| phidentify | `phidentify (0.3.0-d5323a)` | live at 0.2.0 | live at 0.2.0 | Replace on both |
-| lightroom-repair | `lightroom-repair (1.1.0-4a59cd)` | live at 1.0.0 | live at 1.0.0 | Replace on both |
-| diskproxy | `diskproxy (0.3.0-c37552)` | live, older text | live, older text | Replace on both |
+| dng-compare | `dng-compare (2.1.0-4fed9d)` | live at 1.0.0 | not live | Update on firstpair.press; publish as new on chief.sc |
+| phidentify | `phidentify (0.3.0-d5323a)` | live at 0.2.0 | live at 0.2.0 | Update on both |
+| lightroom-repair | `lightroom-repair (1.1.0-4a59cd)` | live at 1.0.0 | live at 1.0.0 | Update on both |
+| diskproxy | `diskproxy (0.3.0-c37552)` | live, older text | live, older text | Update on both |
 | photostack | `photostack (1.2.0-4c82f1)` | not live | not live | Publish on both, after the posts it links to |
 
 ## Suggested order
 
-1. Replace the four live posts whose text is behind: diskproxy,
+1. Update the four live posts whose text is behind: diskproxy,
    lightroom-repair, phidentify, dng-compare.
 2. Publish tiffgraph, then phindex, which builds on tiffgraph and phidentify.
 3. Publish packdir, then semantic-unison, which uses packdir.
