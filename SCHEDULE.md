@@ -41,7 +41,7 @@ Still open:
 | semantic-unison | `semantic-unison (1.5.0-18a3ce)` | not live | not live | Publish on both |
 | packdir | `packdir (1.0.0-9fa030)` | not live | not live | Publish on both |
 | diskproxy | `diskproxy (0.3.0-c37552)` | live, older text | live, older text | Replace on both; also live on firstpair.press, see below |
-| tursolite | none | | | Write the post; the manual is 0.2.0-df1cad42 |
+| tursolite | `tursolite (0.2.0-2de0ce)` | not live | not live | Publish on both |
 
 diskproxy is shelved under both Unix and Photography, and its textpack names
 firstpair.press, where it was first published. Its live text on all three blogs
@@ -57,7 +57,7 @@ predates every delivered textpack.
 | phidentify | `phidentify (0.3.0-d5323a)` | live at 0.2.0 | live at 0.2.0 | Replace on both |
 | lightroom-repair | `lightroom-repair (1.1.0-4a59cd)` | live at 1.0.0 | live at 1.0.0 | Replace on both |
 | diskproxy | `diskproxy (0.3.0-c37552)` | live, older text | live, older text | Replace on both |
-| photostack | none | | | Write the post; the book is 1.2.0-b3ab986c |
+| photostack | `photostack (1.2.0-4c82f1)` | not live | not live | Publish on both, after the posts it links to |
 
 ## Suggested order
 
@@ -65,7 +65,7 @@ predates every delivered textpack.
    lightroom-repair, phidentify, dng-compare.
 2. Publish tiffgraph, then phindex, which builds on tiffgraph and phidentify.
 3. Publish packdir, then semantic-unison, which uses packdir.
-4. Write and publish the tursolite and photostack posts.
+4. Publish tursolite, then photostack last, since it is the overview of the whole shelf.
 5. Add the `post` links to the catalog.
 
 ## Other delivered textpacks that are not live
