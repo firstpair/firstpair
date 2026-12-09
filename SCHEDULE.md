@@ -62,8 +62,8 @@ predates every delivered textpack.
 | lightroom-repair | `lightroom-repair (1.1.0-4a59cd)` | live at 1.0.0 | live at 1.0.0 | Update on both |
 | diskproxy | `diskproxy (0.3.0-c37552)` | live, older text | live, older text | Update on both |
 | photostack | `photostack (1.2.0-4c82f1)` | not live | not live | Publish on both, after the posts it links to |
-| fotovox | `fotovox (1.0.0-b54ff2)` | not live | not live | Publish on both |
-| fotovox-manual | `fotovox-manual (1.0.0-b54ff2)` | not live | not live | Publish after fotovox; the manual as a post |
+| fotovox | `fotovox (1.1.0-694a70)` | not live | not live | Publish on both |
+| fotovox-manual | `fotovox-manual (1.1.0-694a70)` | not live | not live | Publish after fotovox; the manual as a post |
 
 ## Suggested order
 
