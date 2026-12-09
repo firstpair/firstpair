@@ -369,11 +369,11 @@ export const deliverableBooks = [
   {
     "slug": "fotovox-code",
     "title": "Fotovox: Programming in Swift, Kotlin and Rust",
-    "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox-code/pdf/cf7790f2a0a39411-fotovox-code.pdf",
-    "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox-code/epub/5d10cec83f4a140c-fotovox-code.epub",
-    "vault": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox-code/vault/ecb0b015bd122d7b-fotovox-code-full-vault%20%280.1.0-62cfc24f%29.zip",
-    "mobileVault": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox-code/mobile-vault/738174595dc28a43-fotovox-code-full-mobile-vault%20%280.1.0-62cfc24f%29.zip",
-    "emacs": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox-code/emacs/59c9c246e9686faf-fotovox-code-full-emacs%20%280.1.0-62cfc24f%29.zip",
+    "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox-code/pdf/fa33cdc1de1ffdd0-fotovox-code.pdf",
+    "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox-code/epub/be4281974f5e88d6-fotovox-code.epub",
+    "vault": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox-code/vault/f973a0e3e4b8fd0a-fotovox-code-full-vault%20%280.1.0-8ebe2b71%29.zip",
+    "mobileVault": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox-code/mobile-vault/a4dfe6adca164254-fotovox-code-full-mobile-vault%20%280.1.0-8ebe2b71%29.zip",
+    "emacs": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox-code/emacs/0ac8c243b3c5b06a-fotovox-code-full-emacs%20%280.1.0-8ebe2b71%29.zip",
     "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox-code/cover/795ed5b0ea7f3958-fotovox-code-cover.png"
   }
 ]
