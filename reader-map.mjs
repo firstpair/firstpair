@@ -329,7 +329,7 @@ export const readerBooks = [
     "htmlSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox-code/html/d62b30f72c2c6f7f-fotovox-code.html",
     "htmlChaptersSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox-code/chapters/353368e5f4bea3fe/index.html",
     "htmlChaptersBase": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox-code/chapters/353368e5f4bea3fe",
-    "vaultGuideSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox-code/vault-guide/b2b53c122bd5cdfc-fotovox-code-vault-guide%20%280.1.0-96e00d3a%29.html",
-    "emacsGuideSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox-code/emacs-guide/dfd5cb4572e71361-fotovox-code-emacs-guide%20%280.1.0-96e00d3a%29.html"
+    "vaultGuideSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox-code/vault-guide/ec2479470eb3231e-fotovox-code-vault-guide%20%280.1.0-62cfc24f%29.html",
+    "emacsGuideSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox-code/emacs-guide/30b8717508732841-fotovox-code-emacs-guide%20%280.1.0-62cfc24f%29.html"
   }
 ]

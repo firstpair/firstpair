@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T23:43:17.249Z",
+  "updatedAt": "2026-12-09T23:44:34.010Z",
   "books": {
     "typesec": {
       "updatedAt": "2026-07-15T08:19:45.316Z",
@@ -17809,25 +17809,25 @@
       }
     },
     "fotovox-code": {
-      "updatedAt": "2026-12-09T23:43:17.248Z",
+      "updatedAt": "2026-12-09T23:44:34.010Z",
       "dryRun": false,
       "units": {
         "pdf": {
           "kind": "pdf",
           "localPath": "book-uploads/staging/fotovox-code/fotovox-code.pdf",
-          "sha256": "9e910c563b973b5af4c987d4b5aaf1050fe09b4c93833903da7228a9df82f558",
-          "size": 7010403,
-          "pathname": "books/fotovox-code/pdf/9e910c563b973b5a-fotovox-code.pdf",
-          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox-code/pdf/9e910c563b973b5a-fotovox-code.pdf",
+          "sha256": "cf7790f2a0a39411e13a16a3cc234fa138895896274641369e2cf730e0825d06",
+          "size": 7011515,
+          "pathname": "books/fotovox-code/pdf/cf7790f2a0a39411-fotovox-code.pdf",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox-code/pdf/cf7790f2a0a39411-fotovox-code.pdf",
           "skipped": false
         },
         "epub": {
           "kind": "epub",
           "localPath": "book-uploads/staging/fotovox-code/fotovox-code.epub",
-          "sha256": "9fa83fcdad5cc8c955b298fb3c589417cf316738cfeb71a2c4e2f3d6351a8dba",
-          "size": 5204033,
-          "pathname": "books/fotovox-code/epub/9fa83fcdad5cc8c9-fotovox-code.epub",
-          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox-code/epub/9fa83fcdad5cc8c9-fotovox-code.epub",
+          "sha256": "5d10cec83f4a140ca2998242115f70bf2862e04ac42b8044a57d703d54a27ca8",
+          "size": 5204035,
+          "pathname": "books/fotovox-code/epub/5d10cec83f4a140c-fotovox-code.epub",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox-code/epub/5d10cec83f4a140c-fotovox-code.epub",
           "skipped": false
         },
         "html": {
@@ -17837,7 +17837,7 @@
           "size": 6865046,
           "pathname": "books/fotovox-code/html/d62b30f72c2c6f7f-fotovox-code.html",
           "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox-code/html/d62b30f72c2c6f7f-fotovox-code.html",
-          "skipped": false
+          "skipped": true
         },
         "cover": {
           "kind": "cover",
@@ -17846,7 +17846,7 @@
           "size": 2197632,
           "pathname": "books/fotovox-code/cover/795ed5b0ea7f3958-fotovox-code-cover.png",
           "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox-code/cover/795ed5b0ea7f3958-fotovox-code-cover.png",
-          "skipped": false
+          "skipped": true
         },
         "headboard": {
           "kind": "headboard",
@@ -17855,51 +17855,51 @@
           "size": 2642826,
           "pathname": "books/fotovox-code/headboard/7f6f094d5239d437-fotovox-code-headboard.png",
           "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox-code/headboard/7f6f094d5239d437-fotovox-code-headboard.png",
-          "skipped": false
+          "skipped": true
         },
         "vault": {
           "kind": "vault",
-          "localPath": "book-uploads/staging/fotovox-code/fotovox-code-full-vault (0.1.0-96e00d3a).zip",
-          "sha256": "f72a9d55da85fc36e06e345feafd3df6079eaa94f07d45f462e630c30fb9ed76",
+          "localPath": "book-uploads/staging/fotovox-code/fotovox-code-full-vault (0.1.0-62cfc24f).zip",
+          "sha256": "ecb0b015bd122d7ba00aa8bf4ced42a6beab68c013ef9d604cfaae68afa6e7d8",
           "size": 581019,
-          "pathname": "books/fotovox-code/vault/f72a9d55da85fc36-fotovox-code-full-vault (0.1.0-96e00d3a).zip",
-          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox-code/vault/f72a9d55da85fc36-fotovox-code-full-vault%20%280.1.0-96e00d3a%29.zip",
+          "pathname": "books/fotovox-code/vault/ecb0b015bd122d7b-fotovox-code-full-vault (0.1.0-62cfc24f).zip",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox-code/vault/ecb0b015bd122d7b-fotovox-code-full-vault%20%280.1.0-62cfc24f%29.zip",
           "skipped": false
         },
         "mobileVault": {
           "kind": "mobile-vault",
-          "localPath": "book-uploads/staging/fotovox-code/fotovox-code-full-mobile-vault (0.1.0-96e00d3a).zip",
-          "sha256": "b75e41b49e87063b68128407d1df5f1401cc6f8138b1e63791d81fd59c3e3bff",
-          "size": 583106,
-          "pathname": "books/fotovox-code/mobile-vault/b75e41b49e87063b-fotovox-code-full-mobile-vault (0.1.0-96e00d3a).zip",
-          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox-code/mobile-vault/b75e41b49e87063b-fotovox-code-full-mobile-vault%20%280.1.0-96e00d3a%29.zip",
+          "localPath": "book-uploads/staging/fotovox-code/fotovox-code-full-mobile-vault (0.1.0-62cfc24f).zip",
+          "sha256": "738174595dc28a43d3aea9000e7d1eb617f8e4a22f03a61d1be296c065684513",
+          "size": 583105,
+          "pathname": "books/fotovox-code/mobile-vault/738174595dc28a43-fotovox-code-full-mobile-vault (0.1.0-62cfc24f).zip",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox-code/mobile-vault/738174595dc28a43-fotovox-code-full-mobile-vault%20%280.1.0-62cfc24f%29.zip",
           "skipped": false
         },
         "emacs": {
           "kind": "emacs",
-          "localPath": "book-uploads/staging/fotovox-code/fotovox-code-full-emacs (0.1.0-96e00d3a).zip",
-          "sha256": "c027656add3a9ac60ff2685d9733daf4f775fcaf3aef02e1ab24cb88471ad045",
-          "size": 1019749,
-          "pathname": "books/fotovox-code/emacs/c027656add3a9ac6-fotovox-code-full-emacs (0.1.0-96e00d3a).zip",
-          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox-code/emacs/c027656add3a9ac6-fotovox-code-full-emacs%20%280.1.0-96e00d3a%29.zip",
+          "localPath": "book-uploads/staging/fotovox-code/fotovox-code-full-emacs (0.1.0-62cfc24f).zip",
+          "sha256": "59c9c246e9686faf12f4eed2fef1b9dd38ec1f7be7a2bcc6a80aee98297513c0",
+          "size": 1019741,
+          "pathname": "books/fotovox-code/emacs/59c9c246e9686faf-fotovox-code-full-emacs (0.1.0-62cfc24f).zip",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox-code/emacs/59c9c246e9686faf-fotovox-code-full-emacs%20%280.1.0-62cfc24f%29.zip",
           "skipped": false
         },
         "emacsGuide": {
           "kind": "emacs-guide",
-          "localPath": "book-uploads/staging/fotovox-code/fotovox-code-emacs-guide (0.1.0-96e00d3a).html",
-          "sha256": "dfd5cb4572e71361a2d7ae8a80a3f274651c45338d86c2dfd2f04c420e53d8bf",
+          "localPath": "book-uploads/staging/fotovox-code/fotovox-code-emacs-guide (0.1.0-62cfc24f).html",
+          "sha256": "30b8717508732841518f0be446b794f64edf908315427153a3c13e24a641bbd9",
           "size": 37620,
-          "pathname": "books/fotovox-code/emacs-guide/dfd5cb4572e71361-fotovox-code-emacs-guide (0.1.0-96e00d3a).html",
-          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox-code/emacs-guide/dfd5cb4572e71361-fotovox-code-emacs-guide%20%280.1.0-96e00d3a%29.html",
+          "pathname": "books/fotovox-code/emacs-guide/30b8717508732841-fotovox-code-emacs-guide (0.1.0-62cfc24f).html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox-code/emacs-guide/30b8717508732841-fotovox-code-emacs-guide%20%280.1.0-62cfc24f%29.html",
           "skipped": false
         },
         "vaultGuide": {
           "kind": "vault-guide",
-          "localPath": "book-uploads/staging/fotovox-code/fotovox-code-vault-guide (0.1.0-96e00d3a).html",
-          "sha256": "b2b53c122bd5cdfc5527f2f3f2518af6114564ce2653f34a99799c69e5e88481",
+          "localPath": "book-uploads/staging/fotovox-code/fotovox-code-vault-guide (0.1.0-62cfc24f).html",
+          "sha256": "ec2479470eb3231e58a0e118a9294747abf1d73be5d8f721ce8fe5067c60291b",
           "size": 21563,
-          "pathname": "books/fotovox-code/vault-guide/b2b53c122bd5cdfc-fotovox-code-vault-guide (0.1.0-96e00d3a).html",
-          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox-code/vault-guide/b2b53c122bd5cdfc-fotovox-code-vault-guide%20%280.1.0-96e00d3a%29.html",
+          "pathname": "books/fotovox-code/vault-guide/ec2479470eb3231e-fotovox-code-vault-guide (0.1.0-62cfc24f).html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox-code/vault-guide/ec2479470eb3231e-fotovox-code-vault-guide%20%280.1.0-62cfc24f%29.html",
           "skipped": false
         },
         "htmlChapters": {
@@ -17908,7 +17908,7 @@
           "sha256": "353368e5f4bea3fe436c2e021de0ff0c3e7f574832125d20c02efac1650bb165",
           "pathnamePrefix": "books/fotovox-code/chapters/353368e5f4bea3fe",
           "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox-code/chapters/353368e5f4bea3fe/index.html",
-          "skipped": false,
+          "skipped": true,
           "files": [
             {
               "localPath": "book-uploads/staging/fotovox-code/fotovox-code-chapters/assets/795ed5b0ea7f-fotovox-code-cover.png",
@@ -22819,6 +22819,41 @@
     "b2b53c122bd5cdfc5527f2f3f2518af6114564ce2653f34a99799c69e5e88481:21563": {
       "pathname": "books/fotovox-code/vault-guide/b2b53c122bd5cdfc-fotovox-code-vault-guide (0.1.0-96e00d3a).html",
       "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox-code/vault-guide/b2b53c122bd5cdfc-fotovox-code-vault-guide%20%280.1.0-96e00d3a%29.html",
+      "size": 21563
+    },
+    "cf7790f2a0a39411e13a16a3cc234fa138895896274641369e2cf730e0825d06:7011515": {
+      "pathname": "books/fotovox-code/pdf/cf7790f2a0a39411-fotovox-code.pdf",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox-code/pdf/cf7790f2a0a39411-fotovox-code.pdf",
+      "size": 7011515
+    },
+    "5d10cec83f4a140ca2998242115f70bf2862e04ac42b8044a57d703d54a27ca8:5204035": {
+      "pathname": "books/fotovox-code/epub/5d10cec83f4a140c-fotovox-code.epub",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox-code/epub/5d10cec83f4a140c-fotovox-code.epub",
+      "size": 5204035
+    },
+    "ecb0b015bd122d7ba00aa8bf4ced42a6beab68c013ef9d604cfaae68afa6e7d8:581019": {
+      "pathname": "books/fotovox-code/vault/ecb0b015bd122d7b-fotovox-code-full-vault (0.1.0-62cfc24f).zip",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox-code/vault/ecb0b015bd122d7b-fotovox-code-full-vault%20%280.1.0-62cfc24f%29.zip",
+      "size": 581019
+    },
+    "738174595dc28a43d3aea9000e7d1eb617f8e4a22f03a61d1be296c065684513:583105": {
+      "pathname": "books/fotovox-code/mobile-vault/738174595dc28a43-fotovox-code-full-mobile-vault (0.1.0-62cfc24f).zip",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox-code/mobile-vault/738174595dc28a43-fotovox-code-full-mobile-vault%20%280.1.0-62cfc24f%29.zip",
+      "size": 583105
+    },
+    "59c9c246e9686faf12f4eed2fef1b9dd38ec1f7be7a2bcc6a80aee98297513c0:1019741": {
+      "pathname": "books/fotovox-code/emacs/59c9c246e9686faf-fotovox-code-full-emacs (0.1.0-62cfc24f).zip",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox-code/emacs/59c9c246e9686faf-fotovox-code-full-emacs%20%280.1.0-62cfc24f%29.zip",
+      "size": 1019741
+    },
+    "30b8717508732841518f0be446b794f64edf908315427153a3c13e24a641bbd9:37620": {
+      "pathname": "books/fotovox-code/emacs-guide/30b8717508732841-fotovox-code-emacs-guide (0.1.0-62cfc24f).html",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox-code/emacs-guide/30b8717508732841-fotovox-code-emacs-guide%20%280.1.0-62cfc24f%29.html",
+      "size": 37620
+    },
+    "ec2479470eb3231e58a0e118a9294747abf1d73be5d8f721ce8fe5067c60291b:21563": {
+      "pathname": "books/fotovox-code/vault-guide/ec2479470eb3231e-fotovox-code-vault-guide (0.1.0-62cfc24f).html",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox-code/vault-guide/ec2479470eb3231e-fotovox-code-vault-guide%20%280.1.0-62cfc24f%29.html",
       "size": 21563
     }
   },
