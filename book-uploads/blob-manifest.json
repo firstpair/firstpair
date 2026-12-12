@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T23:53:55.056Z",
+  "updatedAt": "2026-12-12T22:46:17.032Z",
   "books": {
     "typesec": {
       "updatedAt": "2026-07-15T08:19:45.316Z",
@@ -19128,6 +19128,292 @@
           ]
         }
       }
+    },
+    "fotovox": {
+      "updatedAt": "2026-12-12T22:46:17.032Z",
+      "dryRun": false,
+      "units": {
+        "pdf": {
+          "kind": "pdf",
+          "localPath": "book-uploads/staging/fotovox/fotovox.pdf",
+          "sha256": "5f0771c0b84c9433c082d62e8bbb0a158a9e03f33d54e8c065c3162b9e423c91",
+          "size": 3093335,
+          "pathname": "books/fotovox/pdf/5f0771c0b84c9433-fotovox.pdf",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox/pdf/5f0771c0b84c9433-fotovox.pdf",
+          "skipped": false
+        },
+        "epub": {
+          "kind": "epub",
+          "localPath": "book-uploads/staging/fotovox/fotovox.epub",
+          "sha256": "7c46daf6744ac413d7c3306ab6f73e7094ffba3015140b65e5b4fb5eb8a3c11b",
+          "size": 4164576,
+          "pathname": "books/fotovox/epub/7c46daf6744ac413-fotovox.epub",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox/epub/7c46daf6744ac413-fotovox.epub",
+          "skipped": false
+        },
+        "html": {
+          "kind": "html",
+          "localPath": "book-uploads/staging/fotovox/fotovox.html",
+          "sha256": "de14302324d555996ce41f839e39637f1d49315c103fa5732f41f2c25865baa5",
+          "size": 2926085,
+          "pathname": "books/fotovox/html/de14302324d55599-fotovox.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox/html/de14302324d55599-fotovox.html",
+          "skipped": false
+        },
+        "cover": {
+          "kind": "cover",
+          "localPath": "book-uploads/staging/fotovox/fotovox-cover.png",
+          "sha256": "2f5c7448e08b2ff05555f665fff112c10dfbdf26274401930d8abccbe5896557",
+          "size": 2149934,
+          "pathname": "books/fotovox/cover/2f5c7448e08b2ff0-fotovox-cover.png",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox/cover/2f5c7448e08b2ff0-fotovox-cover.png",
+          "skipped": false
+        },
+        "headboard": {
+          "kind": "headboard",
+          "localPath": "book-uploads/staging/fotovox/fotovox-headboard.png",
+          "sha256": "e6a8cf629142e2e21affee664be4cd95e5f25d66ced865d613e1ab4df07dcd92",
+          "size": 3235087,
+          "pathname": "books/fotovox/headboard/e6a8cf629142e2e2-fotovox-headboard.png",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox/headboard/e6a8cf629142e2e2-fotovox-headboard.png",
+          "skipped": false
+        },
+        "htmlChapters": {
+          "kind": "htmlChapters",
+          "localPath": "book-uploads/staging/fotovox/fotovox-chapters",
+          "sha256": "817b1f6356368eb1c553f90b3bcb2fcdd22f2c35d6411fa07c45998015dafd12",
+          "pathnamePrefix": "books/fotovox/chapters/817b1f6356368eb1",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox/chapters/817b1f6356368eb1/index.html",
+          "skipped": false,
+          "files": [
+            {
+              "localPath": "book-uploads/staging/fotovox/fotovox-chapters/assets/2f5c7448e08b-fotovox-cover.png",
+              "relativePath": "assets/2f5c7448e08b-fotovox-cover.png",
+              "sha256": "2f5c7448e08b2ff05555f665fff112c10dfbdf26274401930d8abccbe5896557",
+              "size": 2149934,
+              "pathname": "books/fotovox/chapters/817b1f6356368eb1/assets/2f5c7448e08b-fotovox-cover.png",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox/chapters/817b1f6356368eb1/assets/2f5c7448e08b-fotovox-cover.png",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/fotovox/fotovox-chapters/chapter-001.html",
+              "relativePath": "chapter-001.html",
+              "sha256": "823039b709f322e33c2631e2265dddf7b841f7160edbe38920cfa3bde0c1a3fc",
+              "size": 5281,
+              "pathname": "books/fotovox/chapters/817b1f6356368eb1/chapter-001.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox/chapters/817b1f6356368eb1/chapter-001.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/fotovox/fotovox-chapters/chapter-002.html",
+              "relativePath": "chapter-002.html",
+              "sha256": "e69e8a2f9d4a95c61f1ddbb7803245135db55a3788bf768f14278f7a59f2e5a9",
+              "size": 5925,
+              "pathname": "books/fotovox/chapters/817b1f6356368eb1/chapter-002.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox/chapters/817b1f6356368eb1/chapter-002.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/fotovox/fotovox-chapters/chapter-003.html",
+              "relativePath": "chapter-003.html",
+              "sha256": "379c939f25dd1b6a578a203f5c8bb564c4157e104888d1eacdf42424e14ad55e",
+              "size": 6480,
+              "pathname": "books/fotovox/chapters/817b1f6356368eb1/chapter-003.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox/chapters/817b1f6356368eb1/chapter-003.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/fotovox/fotovox-chapters/chapter-004.html",
+              "relativePath": "chapter-004.html",
+              "sha256": "750e989b6caeea025f36778829413b3f2d9658eb5d16aea400a09e9300aa25ae",
+              "size": 6676,
+              "pathname": "books/fotovox/chapters/817b1f6356368eb1/chapter-004.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox/chapters/817b1f6356368eb1/chapter-004.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/fotovox/fotovox-chapters/chapter-005.html",
+              "relativePath": "chapter-005.html",
+              "sha256": "ec75eb5a9a344c2a2e5adce9dae30628c5ec5135e884db12a08c88d94e9a9de9",
+              "size": 8848,
+              "pathname": "books/fotovox/chapters/817b1f6356368eb1/chapter-005.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox/chapters/817b1f6356368eb1/chapter-005.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/fotovox/fotovox-chapters/chapter-006.html",
+              "relativePath": "chapter-006.html",
+              "sha256": "fb7c3eeca789f2552b5e42b04f17a5d99b703bedae3650b988c4566beec8bed1",
+              "size": 7003,
+              "pathname": "books/fotovox/chapters/817b1f6356368eb1/chapter-006.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox/chapters/817b1f6356368eb1/chapter-006.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/fotovox/fotovox-chapters/chapter-007.html",
+              "relativePath": "chapter-007.html",
+              "sha256": "ff9f4ea5b8bbf1a63c22d448ab0ec8914efebf5a3ea64a84bdeada26c9c92f1e",
+              "size": 10129,
+              "pathname": "books/fotovox/chapters/817b1f6356368eb1/chapter-007.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox/chapters/817b1f6356368eb1/chapter-007.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/fotovox/fotovox-chapters/chapter-008.html",
+              "relativePath": "chapter-008.html",
+              "sha256": "75ea4d280461351094383515584e43ef56803c0306dd5d94940936a899e73e0e",
+              "size": 6403,
+              "pathname": "books/fotovox/chapters/817b1f6356368eb1/chapter-008.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox/chapters/817b1f6356368eb1/chapter-008.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/fotovox/fotovox-chapters/chapter-009.html",
+              "relativePath": "chapter-009.html",
+              "sha256": "3081f5dcd97c128d512190fba57482b4e9abbdcf26ba241aa590b1400524b5b5",
+              "size": 6299,
+              "pathname": "books/fotovox/chapters/817b1f6356368eb1/chapter-009.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox/chapters/817b1f6356368eb1/chapter-009.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/fotovox/fotovox-chapters/chapter-010.html",
+              "relativePath": "chapter-010.html",
+              "sha256": "f4d64a29b273fb3c8f51055ff83e27f1ac7d7582be2dc48bcb1d06d7a84fd6a7",
+              "size": 7462,
+              "pathname": "books/fotovox/chapters/817b1f6356368eb1/chapter-010.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox/chapters/817b1f6356368eb1/chapter-010.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/fotovox/fotovox-chapters/chapter-011.html",
+              "relativePath": "chapter-011.html",
+              "sha256": "6eb47f681fbe821963e1f0f18cb556a131433bc9b5417d4c66a10648d53fe070",
+              "size": 7150,
+              "pathname": "books/fotovox/chapters/817b1f6356368eb1/chapter-011.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox/chapters/817b1f6356368eb1/chapter-011.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/fotovox/fotovox-chapters/chapter-012.html",
+              "relativePath": "chapter-012.html",
+              "sha256": "feb69bea16592b771b3ce6a91bd836c3f7df623585e02fbd166e8d6e0d22dcb3",
+              "size": 10564,
+              "pathname": "books/fotovox/chapters/817b1f6356368eb1/chapter-012.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox/chapters/817b1f6356368eb1/chapter-012.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/fotovox/fotovox-chapters/chapter-013.html",
+              "relativePath": "chapter-013.html",
+              "sha256": "cea5a27e8b941de3c61e8f849b3e027f27dfa86d58d2f65f43ceb4acca2362fc",
+              "size": 7981,
+              "pathname": "books/fotovox/chapters/817b1f6356368eb1/chapter-013.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox/chapters/817b1f6356368eb1/chapter-013.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/fotovox/fotovox-chapters/chapter-014.html",
+              "relativePath": "chapter-014.html",
+              "sha256": "c260c753fffddb064b6905e4f9e2025bc42de43328e41c143336c88376acaac8",
+              "size": 9054,
+              "pathname": "books/fotovox/chapters/817b1f6356368eb1/chapter-014.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox/chapters/817b1f6356368eb1/chapter-014.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/fotovox/fotovox-chapters/chapter-015.html",
+              "relativePath": "chapter-015.html",
+              "sha256": "6b5aa3d36d64ea78cf1971d446770aa2d6d4c1d0fa5472bfab270020c0b9194e",
+              "size": 6217,
+              "pathname": "books/fotovox/chapters/817b1f6356368eb1/chapter-015.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox/chapters/817b1f6356368eb1/chapter-015.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/fotovox/fotovox-chapters/chapter-016.html",
+              "relativePath": "chapter-016.html",
+              "sha256": "3f3ea7acdcf55aaae1713e79a8fab8a3ceb0c1425ca4eefe0bbd62e483c344f9",
+              "size": 6473,
+              "pathname": "books/fotovox/chapters/817b1f6356368eb1/chapter-016.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox/chapters/817b1f6356368eb1/chapter-016.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/fotovox/fotovox-chapters/chapter-017.html",
+              "relativePath": "chapter-017.html",
+              "sha256": "76c6b81871a13ed2a11eb794f1c99ae9448efdeaf55b46e60da5ec2a0cf3962e",
+              "size": 7075,
+              "pathname": "books/fotovox/chapters/817b1f6356368eb1/chapter-017.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox/chapters/817b1f6356368eb1/chapter-017.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/fotovox/fotovox-chapters/chapter-018.html",
+              "relativePath": "chapter-018.html",
+              "sha256": "a2cd02b622fcc82cef95b9aff60fd661d25925a2b972019d18a2d628e66fec5d",
+              "size": 6127,
+              "pathname": "books/fotovox/chapters/817b1f6356368eb1/chapter-018.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox/chapters/817b1f6356368eb1/chapter-018.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/fotovox/fotovox-chapters/chapter-019.html",
+              "relativePath": "chapter-019.html",
+              "sha256": "bcfd9f08b64461b06dd3d3cfa6b0afcab5dbe979eca68ada14d48928f1f09a03",
+              "size": 9977,
+              "pathname": "books/fotovox/chapters/817b1f6356368eb1/chapter-019.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox/chapters/817b1f6356368eb1/chapter-019.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/fotovox/fotovox-chapters/chapter-020.html",
+              "relativePath": "chapter-020.html",
+              "sha256": "51d7940b7a833165b30f3fe97f831d4344dfec6bd229b0133952cc6b133604a2",
+              "size": 6046,
+              "pathname": "books/fotovox/chapters/817b1f6356368eb1/chapter-020.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox/chapters/817b1f6356368eb1/chapter-020.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/fotovox/fotovox-chapters/chapter-021.html",
+              "relativePath": "chapter-021.html",
+              "sha256": "7237b7d6ea1ec0e88b269e3ed71f4f39149f7613ce42a5324818845b63d44b11",
+              "size": 6341,
+              "pathname": "books/fotovox/chapters/817b1f6356368eb1/chapter-021.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox/chapters/817b1f6356368eb1/chapter-021.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/fotovox/fotovox-chapters/chapter-022.html",
+              "relativePath": "chapter-022.html",
+              "sha256": "37e26e34912a7a4ddac312a36d3304a30f8b4271b5e46b05e2013dba5e95890c",
+              "size": 9618,
+              "pathname": "books/fotovox/chapters/817b1f6356368eb1/chapter-022.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox/chapters/817b1f6356368eb1/chapter-022.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/fotovox/fotovox-chapters/index.html",
+              "relativePath": "index.html",
+              "sha256": "0a1bc404ea3d5c6db2f17311c01742dcbce7e5407a1642c903ddd9dcfc64f49a",
+              "size": 11298,
+              "pathname": "books/fotovox/chapters/817b1f6356368eb1/index.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox/chapters/817b1f6356368eb1/index.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/fotovox/fotovox-chapters/sitemap.json",
+              "relativePath": "sitemap.json",
+              "sha256": "ad8659ff8161b5503b630c48e000b438439a087535571d59b1964e7ba0c849d8",
+              "size": 6694,
+              "pathname": "books/fotovox/chapters/817b1f6356368eb1/sitemap.json",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox/chapters/817b1f6356368eb1/sitemap.json",
+              "skipped": false
+            }
+          ]
+        }
+      }
     }
   },
   "objects": {
@@ -22890,6 +23176,31 @@
       "pathname": "books/fotovox-code/vault-guide/e0ef00a9cdc15bc2-fotovox-code-vault-guide (0.1.0-8ebe2b71).html",
       "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox-code/vault-guide/e0ef00a9cdc15bc2-fotovox-code-vault-guide%20%280.1.0-8ebe2b71%29.html",
       "size": 22581
+    },
+    "5f0771c0b84c9433c082d62e8bbb0a158a9e03f33d54e8c065c3162b9e423c91:3093335": {
+      "pathname": "books/fotovox/pdf/5f0771c0b84c9433-fotovox.pdf",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox/pdf/5f0771c0b84c9433-fotovox.pdf",
+      "size": 3093335
+    },
+    "7c46daf6744ac413d7c3306ab6f73e7094ffba3015140b65e5b4fb5eb8a3c11b:4164576": {
+      "pathname": "books/fotovox/epub/7c46daf6744ac413-fotovox.epub",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox/epub/7c46daf6744ac413-fotovox.epub",
+      "size": 4164576
+    },
+    "de14302324d555996ce41f839e39637f1d49315c103fa5732f41f2c25865baa5:2926085": {
+      "pathname": "books/fotovox/html/de14302324d55599-fotovox.html",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox/html/de14302324d55599-fotovox.html",
+      "size": 2926085
+    },
+    "2f5c7448e08b2ff05555f665fff112c10dfbdf26274401930d8abccbe5896557:2149934": {
+      "pathname": "books/fotovox/cover/2f5c7448e08b2ff0-fotovox-cover.png",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox/cover/2f5c7448e08b2ff0-fotovox-cover.png",
+      "size": 2149934
+    },
+    "e6a8cf629142e2e21affee664be4cd95e5f25d66ced865d613e1ab4df07dcd92:3235087": {
+      "pathname": "books/fotovox/headboard/e6a8cf629142e2e2-fotovox-headboard.png",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox/headboard/e6a8cf629142e2e2-fotovox-headboard.png",
+      "size": 3235087
     }
   },
   "chapterPackages": {
@@ -73055,6 +73366,237 @@
           "size": 164474,
           "pathname": "books/fotovox-code/chapters/353368e5f4bea3fe/sitemap.json",
           "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox-code/chapters/353368e5f4bea3fe/sitemap.json",
+          "skipped": false
+        }
+      ]
+    },
+    "817b1f6356368eb1c553f90b3bcb2fcdd22f2c35d6411fa07c45998015dafd12": {
+      "pathnamePrefix": "books/fotovox/chapters/817b1f6356368eb1",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox/chapters/817b1f6356368eb1/index.html",
+      "files": [
+        {
+          "localPath": "book-uploads/staging/fotovox/fotovox-chapters/assets/2f5c7448e08b-fotovox-cover.png",
+          "relativePath": "assets/2f5c7448e08b-fotovox-cover.png",
+          "sha256": "2f5c7448e08b2ff05555f665fff112c10dfbdf26274401930d8abccbe5896557",
+          "size": 2149934,
+          "pathname": "books/fotovox/chapters/817b1f6356368eb1/assets/2f5c7448e08b-fotovox-cover.png",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox/chapters/817b1f6356368eb1/assets/2f5c7448e08b-fotovox-cover.png",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/fotovox/fotovox-chapters/chapter-001.html",
+          "relativePath": "chapter-001.html",
+          "sha256": "823039b709f322e33c2631e2265dddf7b841f7160edbe38920cfa3bde0c1a3fc",
+          "size": 5281,
+          "pathname": "books/fotovox/chapters/817b1f6356368eb1/chapter-001.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox/chapters/817b1f6356368eb1/chapter-001.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/fotovox/fotovox-chapters/chapter-002.html",
+          "relativePath": "chapter-002.html",
+          "sha256": "e69e8a2f9d4a95c61f1ddbb7803245135db55a3788bf768f14278f7a59f2e5a9",
+          "size": 5925,
+          "pathname": "books/fotovox/chapters/817b1f6356368eb1/chapter-002.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox/chapters/817b1f6356368eb1/chapter-002.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/fotovox/fotovox-chapters/chapter-003.html",
+          "relativePath": "chapter-003.html",
+          "sha256": "379c939f25dd1b6a578a203f5c8bb564c4157e104888d1eacdf42424e14ad55e",
+          "size": 6480,
+          "pathname": "books/fotovox/chapters/817b1f6356368eb1/chapter-003.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox/chapters/817b1f6356368eb1/chapter-003.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/fotovox/fotovox-chapters/chapter-004.html",
+          "relativePath": "chapter-004.html",
+          "sha256": "750e989b6caeea025f36778829413b3f2d9658eb5d16aea400a09e9300aa25ae",
+          "size": 6676,
+          "pathname": "books/fotovox/chapters/817b1f6356368eb1/chapter-004.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox/chapters/817b1f6356368eb1/chapter-004.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/fotovox/fotovox-chapters/chapter-005.html",
+          "relativePath": "chapter-005.html",
+          "sha256": "ec75eb5a9a344c2a2e5adce9dae30628c5ec5135e884db12a08c88d94e9a9de9",
+          "size": 8848,
+          "pathname": "books/fotovox/chapters/817b1f6356368eb1/chapter-005.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox/chapters/817b1f6356368eb1/chapter-005.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/fotovox/fotovox-chapters/chapter-006.html",
+          "relativePath": "chapter-006.html",
+          "sha256": "fb7c3eeca789f2552b5e42b04f17a5d99b703bedae3650b988c4566beec8bed1",
+          "size": 7003,
+          "pathname": "books/fotovox/chapters/817b1f6356368eb1/chapter-006.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox/chapters/817b1f6356368eb1/chapter-006.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/fotovox/fotovox-chapters/chapter-007.html",
+          "relativePath": "chapter-007.html",
+          "sha256": "ff9f4ea5b8bbf1a63c22d448ab0ec8914efebf5a3ea64a84bdeada26c9c92f1e",
+          "size": 10129,
+          "pathname": "books/fotovox/chapters/817b1f6356368eb1/chapter-007.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox/chapters/817b1f6356368eb1/chapter-007.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/fotovox/fotovox-chapters/chapter-008.html",
+          "relativePath": "chapter-008.html",
+          "sha256": "75ea4d280461351094383515584e43ef56803c0306dd5d94940936a899e73e0e",
+          "size": 6403,
+          "pathname": "books/fotovox/chapters/817b1f6356368eb1/chapter-008.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox/chapters/817b1f6356368eb1/chapter-008.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/fotovox/fotovox-chapters/chapter-009.html",
+          "relativePath": "chapter-009.html",
+          "sha256": "3081f5dcd97c128d512190fba57482b4e9abbdcf26ba241aa590b1400524b5b5",
+          "size": 6299,
+          "pathname": "books/fotovox/chapters/817b1f6356368eb1/chapter-009.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox/chapters/817b1f6356368eb1/chapter-009.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/fotovox/fotovox-chapters/chapter-010.html",
+          "relativePath": "chapter-010.html",
+          "sha256": "f4d64a29b273fb3c8f51055ff83e27f1ac7d7582be2dc48bcb1d06d7a84fd6a7",
+          "size": 7462,
+          "pathname": "books/fotovox/chapters/817b1f6356368eb1/chapter-010.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox/chapters/817b1f6356368eb1/chapter-010.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/fotovox/fotovox-chapters/chapter-011.html",
+          "relativePath": "chapter-011.html",
+          "sha256": "6eb47f681fbe821963e1f0f18cb556a131433bc9b5417d4c66a10648d53fe070",
+          "size": 7150,
+          "pathname": "books/fotovox/chapters/817b1f6356368eb1/chapter-011.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox/chapters/817b1f6356368eb1/chapter-011.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/fotovox/fotovox-chapters/chapter-012.html",
+          "relativePath": "chapter-012.html",
+          "sha256": "feb69bea16592b771b3ce6a91bd836c3f7df623585e02fbd166e8d6e0d22dcb3",
+          "size": 10564,
+          "pathname": "books/fotovox/chapters/817b1f6356368eb1/chapter-012.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox/chapters/817b1f6356368eb1/chapter-012.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/fotovox/fotovox-chapters/chapter-013.html",
+          "relativePath": "chapter-013.html",
+          "sha256": "cea5a27e8b941de3c61e8f849b3e027f27dfa86d58d2f65f43ceb4acca2362fc",
+          "size": 7981,
+          "pathname": "books/fotovox/chapters/817b1f6356368eb1/chapter-013.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox/chapters/817b1f6356368eb1/chapter-013.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/fotovox/fotovox-chapters/chapter-014.html",
+          "relativePath": "chapter-014.html",
+          "sha256": "c260c753fffddb064b6905e4f9e2025bc42de43328e41c143336c88376acaac8",
+          "size": 9054,
+          "pathname": "books/fotovox/chapters/817b1f6356368eb1/chapter-014.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox/chapters/817b1f6356368eb1/chapter-014.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/fotovox/fotovox-chapters/chapter-015.html",
+          "relativePath": "chapter-015.html",
+          "sha256": "6b5aa3d36d64ea78cf1971d446770aa2d6d4c1d0fa5472bfab270020c0b9194e",
+          "size": 6217,
+          "pathname": "books/fotovox/chapters/817b1f6356368eb1/chapter-015.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox/chapters/817b1f6356368eb1/chapter-015.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/fotovox/fotovox-chapters/chapter-016.html",
+          "relativePath": "chapter-016.html",
+          "sha256": "3f3ea7acdcf55aaae1713e79a8fab8a3ceb0c1425ca4eefe0bbd62e483c344f9",
+          "size": 6473,
+          "pathname": "books/fotovox/chapters/817b1f6356368eb1/chapter-016.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox/chapters/817b1f6356368eb1/chapter-016.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/fotovox/fotovox-chapters/chapter-017.html",
+          "relativePath": "chapter-017.html",
+          "sha256": "76c6b81871a13ed2a11eb794f1c99ae9448efdeaf55b46e60da5ec2a0cf3962e",
+          "size": 7075,
+          "pathname": "books/fotovox/chapters/817b1f6356368eb1/chapter-017.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox/chapters/817b1f6356368eb1/chapter-017.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/fotovox/fotovox-chapters/chapter-018.html",
+          "relativePath": "chapter-018.html",
+          "sha256": "a2cd02b622fcc82cef95b9aff60fd661d25925a2b972019d18a2d628e66fec5d",
+          "size": 6127,
+          "pathname": "books/fotovox/chapters/817b1f6356368eb1/chapter-018.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox/chapters/817b1f6356368eb1/chapter-018.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/fotovox/fotovox-chapters/chapter-019.html",
+          "relativePath": "chapter-019.html",
+          "sha256": "bcfd9f08b64461b06dd3d3cfa6b0afcab5dbe979eca68ada14d48928f1f09a03",
+          "size": 9977,
+          "pathname": "books/fotovox/chapters/817b1f6356368eb1/chapter-019.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox/chapters/817b1f6356368eb1/chapter-019.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/fotovox/fotovox-chapters/chapter-020.html",
+          "relativePath": "chapter-020.html",
+          "sha256": "51d7940b7a833165b30f3fe97f831d4344dfec6bd229b0133952cc6b133604a2",
+          "size": 6046,
+          "pathname": "books/fotovox/chapters/817b1f6356368eb1/chapter-020.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox/chapters/817b1f6356368eb1/chapter-020.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/fotovox/fotovox-chapters/chapter-021.html",
+          "relativePath": "chapter-021.html",
+          "sha256": "7237b7d6ea1ec0e88b269e3ed71f4f39149f7613ce42a5324818845b63d44b11",
+          "size": 6341,
+          "pathname": "books/fotovox/chapters/817b1f6356368eb1/chapter-021.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox/chapters/817b1f6356368eb1/chapter-021.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/fotovox/fotovox-chapters/chapter-022.html",
+          "relativePath": "chapter-022.html",
+          "sha256": "37e26e34912a7a4ddac312a36d3304a30f8b4271b5e46b05e2013dba5e95890c",
+          "size": 9618,
+          "pathname": "books/fotovox/chapters/817b1f6356368eb1/chapter-022.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox/chapters/817b1f6356368eb1/chapter-022.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/fotovox/fotovox-chapters/index.html",
+          "relativePath": "index.html",
+          "sha256": "0a1bc404ea3d5c6db2f17311c01742dcbce7e5407a1642c903ddd9dcfc64f49a",
+          "size": 11298,
+          "pathname": "books/fotovox/chapters/817b1f6356368eb1/index.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox/chapters/817b1f6356368eb1/index.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/fotovox/fotovox-chapters/sitemap.json",
+          "relativePath": "sitemap.json",
+          "sha256": "ad8659ff8161b5503b630c48e000b438439a087535571d59b1964e7ba0c849d8",
+          "size": 6694,
+          "pathname": "books/fotovox/chapters/817b1f6356368eb1/sitemap.json",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox/chapters/817b1f6356368eb1/sitemap.json",
           "skipped": false
         }
       ]

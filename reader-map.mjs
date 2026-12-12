@@ -331,5 +331,11 @@ export const readerBooks = [
     "htmlChaptersBase": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox-code/chapters/353368e5f4bea3fe",
     "vaultGuideSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox-code/vault-guide/e0ef00a9cdc15bc2-fotovox-code-vault-guide%20%280.1.0-8ebe2b71%29.html",
     "emacsGuideSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox-code/emacs-guide/a5dad0fb9f82a1b2-fotovox-code-emacs-guide%20%280.1.0-8ebe2b71%29.html"
+  },
+  {
+    "slug": "fotovox",
+    "htmlSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox/html/de14302324d55599-fotovox.html",
+    "htmlChaptersSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox/chapters/817b1f6356368eb1/index.html",
+    "htmlChaptersBase": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox/chapters/817b1f6356368eb1"
   }
 ]

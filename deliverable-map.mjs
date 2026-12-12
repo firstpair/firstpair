@@ -375,5 +375,12 @@ export const deliverableBooks = [
     "mobileVault": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox-code/mobile-vault/a4dfe6adca164254-fotovox-code-full-mobile-vault%20%280.1.0-8ebe2b71%29.zip",
     "emacs": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox-code/emacs/0ac8c243b3c5b06a-fotovox-code-full-emacs%20%280.1.0-8ebe2b71%29.zip",
     "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox-code/cover/795ed5b0ea7f3958-fotovox-code-cover.png"
+  },
+  {
+    "slug": "fotovox",
+    "title": "The Fotovox Manual",
+    "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox/pdf/5f0771c0b84c9433-fotovox.pdf",
+    "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox/epub/7c46daf6744ac413-fotovox.epub",
+    "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox/cover/2f5c7448e08b2ff0-fotovox-cover.png"
   }
 ]
