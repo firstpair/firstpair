@@ -382,5 +382,12 @@ export const deliverableBooks = [
     "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox/pdf/5f0771c0b84c9433-fotovox.pdf",
     "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox/epub/7c46daf6744ac413-fotovox.epub",
     "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox/cover/2f5c7448e08b2ff0-fotovox-cover.png"
+  },
+  {
+    "slug": "talmud-name",
+    "title": "The Talmud",
+    "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/talmud-name/pdf/e2429e5290b308b2-talmud-name.pdf",
+    "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/talmud-name/epub/4f397f8a481e5826-talmud-name.epub",
+    "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/talmud-name/cover/d7066180208b38f7-talmud-name-cover.png"
   }
 ]
