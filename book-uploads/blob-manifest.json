@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T23:15:08.280Z",
+  "updatedAt": "2026-12-14T04:39:44.145Z",
   "books": {
     "typesec": {
       "updatedAt": "2026-07-15T08:19:45.316Z",
@@ -24668,6 +24668,238 @@
           ]
         }
       }
+    },
+    "fpilfp": {
+      "updatedAt": "2026-12-14T04:39:44.145Z",
+      "dryRun": false,
+      "units": {
+        "pdf": {
+          "kind": "pdf",
+          "localPath": "book-uploads/staging/fpilfp/fpilfp.pdf",
+          "sha256": "8473640a617ef2453e8364407b278b602b9f07807dcac802dce1b8eedc10dbe7",
+          "size": 3893938,
+          "pathname": "books/fpilfp/pdf/8473640a617ef245-fpilfp.pdf",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/pdf/8473640a617ef245-fpilfp.pdf",
+          "skipped": false
+        },
+        "epub": {
+          "kind": "epub",
+          "localPath": "book-uploads/staging/fpilfp/fpilfp.epub",
+          "sha256": "9690b252bca4248044dc627569e2e4f0babb98c679688d4ab1ec890b6f3d75f2",
+          "size": 3888968,
+          "pathname": "books/fpilfp/epub/9690b252bca42480-fpilfp.epub",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/epub/9690b252bca42480-fpilfp.epub",
+          "skipped": false
+        },
+        "html": {
+          "kind": "html",
+          "localPath": "book-uploads/staging/fpilfp/fpilfp.html",
+          "sha256": "4c5543c27cd5b778ece1ad1140a4317af68eef0747018404c96055b323cbe5db",
+          "size": 3282514,
+          "pathname": "books/fpilfp/html/4c5543c27cd5b778-fpilfp.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/html/4c5543c27cd5b778-fpilfp.html",
+          "skipped": false
+        },
+        "cover": {
+          "kind": "cover",
+          "localPath": "book-uploads/staging/fpilfp/fpilfp-cover.png",
+          "sha256": "0800529cb8d4069136d251b4c0856f6635b81238a36bde4f86c083462f7767e8",
+          "size": 1977967,
+          "pathname": "books/fpilfp/cover/0800529cb8d40691-fpilfp-cover.png",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/cover/0800529cb8d40691-fpilfp-cover.png",
+          "skipped": false
+        },
+        "headboard": {
+          "kind": "headboard",
+          "localPath": "book-uploads/staging/fpilfp/fpilfp-headboard.png",
+          "sha256": "cde1d32c6562b9a24db1d2f34b2466bf92ecb83e357a36759f6a0f34d348d40a",
+          "size": 1699028,
+          "pathname": "books/fpilfp/headboard/cde1d32c6562b9a2-fpilfp-headboard.png",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/headboard/cde1d32c6562b9a2-fpilfp-headboard.png",
+          "skipped": false
+        },
+        "vault": {
+          "kind": "vault",
+          "localPath": "book-uploads/staging/fpilfp/fpilfp-full-vault (1.0.0-eebaeb90).zip",
+          "sha256": "a575fcd5f4c1a6d7d19c4f189399b536b16d012719a2f43c5f16b1bd67e60caa",
+          "size": 2022392,
+          "pathname": "books/fpilfp/vault/a575fcd5f4c1a6d7-fpilfp-full-vault (1.0.0-eebaeb90).zip",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/vault/a575fcd5f4c1a6d7-fpilfp-full-vault%20%281.0.0-eebaeb90%29.zip",
+          "skipped": false
+        },
+        "vaultGuide": {
+          "kind": "vault-guide",
+          "localPath": "book-uploads/staging/fpilfp/fpilfp-vault-guide (1.0.0-eebaeb90).html",
+          "sha256": "673737f2fd7778da841c3eb6a5b3974b612fdb36f8f3cab8bbd066ccd8aae987",
+          "size": 5468,
+          "pathname": "books/fpilfp/vault-guide/673737f2fd7778da-fpilfp-vault-guide (1.0.0-eebaeb90).html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/vault-guide/673737f2fd7778da-fpilfp-vault-guide%20%281.0.0-eebaeb90%29.html",
+          "skipped": false
+        },
+        "htmlChapters": {
+          "kind": "htmlChapters",
+          "localPath": "book-uploads/staging/fpilfp/fpilfp-chapters",
+          "sha256": "e58e54ac17b1fe4542ade754023d31cb511ac3c292f342fb8aa0a29374a3ac50",
+          "pathnamePrefix": "books/fpilfp/chapters/e58e54ac17b1fe45",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/chapters/e58e54ac17b1fe45/index.html",
+          "skipped": false,
+          "files": [
+            {
+              "localPath": "book-uploads/staging/fpilfp/fpilfp-chapters/assets/0800529cb8d4-fpilfp-cover.png",
+              "relativePath": "assets/0800529cb8d4-fpilfp-cover.png",
+              "sha256": "0800529cb8d4069136d251b4c0856f6635b81238a36bde4f86c083462f7767e8",
+              "size": 1977967,
+              "pathname": "books/fpilfp/chapters/e58e54ac17b1fe45/assets/0800529cb8d4-fpilfp-cover.png",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/chapters/e58e54ac17b1fe45/assets/0800529cb8d4-fpilfp-cover.png",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/fpilfp/fpilfp-chapters/chapter-001.html",
+              "relativePath": "chapter-001.html",
+              "sha256": "da86031707566896f10591d9a41245e15fc1e45e5ab32802f85bb1002495e1df",
+              "size": 5936,
+              "pathname": "books/fpilfp/chapters/e58e54ac17b1fe45/chapter-001.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/chapters/e58e54ac17b1fe45/chapter-001.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/fpilfp/fpilfp-chapters/chapter-002.html",
+              "relativePath": "chapter-002.html",
+              "sha256": "b4e89d11c09fe3276887a19dcc4c296bc6d2f603d7584744b2e43a013e69be0a",
+              "size": 12189,
+              "pathname": "books/fpilfp/chapters/e58e54ac17b1fe45/chapter-002.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/chapters/e58e54ac17b1fe45/chapter-002.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/fpilfp/fpilfp-chapters/chapter-003.html",
+              "relativePath": "chapter-003.html",
+              "sha256": "b781366cfdbefc6b85c95fceaa6023d81afed9289b2beab548a760dabd284429",
+              "size": 67775,
+              "pathname": "books/fpilfp/chapters/e58e54ac17b1fe45/chapter-003.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/chapters/e58e54ac17b1fe45/chapter-003.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/fpilfp/fpilfp-chapters/chapter-004.html",
+              "relativePath": "chapter-004.html",
+              "sha256": "d644f4624227b9f77f5008c5e4956c168d7fad6e9b87378f5c52c83a40eb47ad",
+              "size": 68319,
+              "pathname": "books/fpilfp/chapters/e58e54ac17b1fe45/chapter-004.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/chapters/e58e54ac17b1fe45/chapter-004.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/fpilfp/fpilfp-chapters/chapter-005.html",
+              "relativePath": "chapter-005.html",
+              "sha256": "f1951ea73440f9b1ea35d4faf6dab87769d11050a48c939a40a17b24f87119b3",
+              "size": 55223,
+              "pathname": "books/fpilfp/chapters/e58e54ac17b1fe45/chapter-005.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/chapters/e58e54ac17b1fe45/chapter-005.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/fpilfp/fpilfp-chapters/chapter-006.html",
+              "relativePath": "chapter-006.html",
+              "sha256": "eb8934935047638da50764c5af87ca5b3ce98a9b0eccc545593e7b5dc2993e80",
+              "size": 55071,
+              "pathname": "books/fpilfp/chapters/e58e54ac17b1fe45/chapter-006.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/chapters/e58e54ac17b1fe45/chapter-006.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/fpilfp/fpilfp-chapters/chapter-007.html",
+              "relativePath": "chapter-007.html",
+              "sha256": "27e5889e2b267f59ebe5874e45d28eceac60823b678b787e87a2d95f7b1deb91",
+              "size": 67634,
+              "pathname": "books/fpilfp/chapters/e58e54ac17b1fe45/chapter-007.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/chapters/e58e54ac17b1fe45/chapter-007.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/fpilfp/fpilfp-chapters/chapter-008.html",
+              "relativePath": "chapter-008.html",
+              "sha256": "3aa6298895e866f8f4e6c28b4e46277f0a2ba084d8a7d26001f8e7e2c5e7db91",
+              "size": 73007,
+              "pathname": "books/fpilfp/chapters/e58e54ac17b1fe45/chapter-008.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/chapters/e58e54ac17b1fe45/chapter-008.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/fpilfp/fpilfp-chapters/chapter-009.html",
+              "relativePath": "chapter-009.html",
+              "sha256": "3412ac6a1587be939140012deb12af2ab1adc61257ec4731f637ca759c713fbf",
+              "size": 70448,
+              "pathname": "books/fpilfp/chapters/e58e54ac17b1fe45/chapter-009.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/chapters/e58e54ac17b1fe45/chapter-009.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/fpilfp/fpilfp-chapters/chapter-010.html",
+              "relativePath": "chapter-010.html",
+              "sha256": "163b4fbbd85ea1ebb319745e79ae6c2d2bf7e36c9ce0b079e40906817266b0d2",
+              "size": 75792,
+              "pathname": "books/fpilfp/chapters/e58e54ac17b1fe45/chapter-010.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/chapters/e58e54ac17b1fe45/chapter-010.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/fpilfp/fpilfp-chapters/chapter-011.html",
+              "relativePath": "chapter-011.html",
+              "sha256": "bf3780f3c19143b5aaa675995c2aa30165b1a3abc0523ba46b9ddbc993bdf101",
+              "size": 62859,
+              "pathname": "books/fpilfp/chapters/e58e54ac17b1fe45/chapter-011.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/chapters/e58e54ac17b1fe45/chapter-011.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/fpilfp/fpilfp-chapters/chapter-012.html",
+              "relativePath": "chapter-012.html",
+              "sha256": "151dbab506c30a7e7351b396e94dafc9e92658468aa3423357a4bd6bf483e74e",
+              "size": 86747,
+              "pathname": "books/fpilfp/chapters/e58e54ac17b1fe45/chapter-012.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/chapters/e58e54ac17b1fe45/chapter-012.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/fpilfp/fpilfp-chapters/chapter-013.html",
+              "relativePath": "chapter-013.html",
+              "sha256": "e4afca5348b8313b7708a320caea70b94ac9819eaa5fdf554e12dd31f6b89f4e",
+              "size": 10742,
+              "pathname": "books/fpilfp/chapters/e58e54ac17b1fe45/chapter-013.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/chapters/e58e54ac17b1fe45/chapter-013.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/fpilfp/fpilfp-chapters/chapter-014.html",
+              "relativePath": "chapter-014.html",
+              "sha256": "fdd688d4799bd53aa53600d7fdb7832c3637932628235bdcfce59aef2280b2ed",
+              "size": 8025,
+              "pathname": "books/fpilfp/chapters/e58e54ac17b1fe45/chapter-014.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/chapters/e58e54ac17b1fe45/chapter-014.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/fpilfp/fpilfp-chapters/index.html",
+              "relativePath": "index.html",
+              "sha256": "2c3ff8361929e2497e485646bf4e1483d64c1d45ace50871325d45524394d71b",
+              "size": 24193,
+              "pathname": "books/fpilfp/chapters/e58e54ac17b1fe45/index.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/chapters/e58e54ac17b1fe45/index.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/fpilfp/fpilfp-chapters/sitemap.json",
+              "relativePath": "sitemap.json",
+              "sha256": "309c6a25868a85556083f2fb2c78d5b65da2b5384a1aaab1c4282c3227b59a9a",
+              "size": 46029,
+              "pathname": "books/fpilfp/chapters/e58e54ac17b1fe45/sitemap.json",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/chapters/e58e54ac17b1fe45/sitemap.json",
+              "skipped": false
+            }
+          ]
+        }
+      }
     }
   },
   "objects": {
@@ -28480,6 +28712,41 @@
       "pathname": "books/talmud-name/headboard/b3451c31216aea4f-talmud-name-headboard.png",
       "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/talmud-name/headboard/b3451c31216aea4f-talmud-name-headboard.png",
       "size": 4024038
+    },
+    "8473640a617ef2453e8364407b278b602b9f07807dcac802dce1b8eedc10dbe7:3893938": {
+      "pathname": "books/fpilfp/pdf/8473640a617ef245-fpilfp.pdf",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/pdf/8473640a617ef245-fpilfp.pdf",
+      "size": 3893938
+    },
+    "9690b252bca4248044dc627569e2e4f0babb98c679688d4ab1ec890b6f3d75f2:3888968": {
+      "pathname": "books/fpilfp/epub/9690b252bca42480-fpilfp.epub",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/epub/9690b252bca42480-fpilfp.epub",
+      "size": 3888968
+    },
+    "4c5543c27cd5b778ece1ad1140a4317af68eef0747018404c96055b323cbe5db:3282514": {
+      "pathname": "books/fpilfp/html/4c5543c27cd5b778-fpilfp.html",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/html/4c5543c27cd5b778-fpilfp.html",
+      "size": 3282514
+    },
+    "0800529cb8d4069136d251b4c0856f6635b81238a36bde4f86c083462f7767e8:1977967": {
+      "pathname": "books/fpilfp/cover/0800529cb8d40691-fpilfp-cover.png",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/cover/0800529cb8d40691-fpilfp-cover.png",
+      "size": 1977967
+    },
+    "cde1d32c6562b9a24db1d2f34b2466bf92ecb83e357a36759f6a0f34d348d40a:1699028": {
+      "pathname": "books/fpilfp/headboard/cde1d32c6562b9a2-fpilfp-headboard.png",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/headboard/cde1d32c6562b9a2-fpilfp-headboard.png",
+      "size": 1699028
+    },
+    "a575fcd5f4c1a6d7d19c4f189399b536b16d012719a2f43c5f16b1bd67e60caa:2022392": {
+      "pathname": "books/fpilfp/vault/a575fcd5f4c1a6d7-fpilfp-full-vault (1.0.0-eebaeb90).zip",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/vault/a575fcd5f4c1a6d7-fpilfp-full-vault%20%281.0.0-eebaeb90%29.zip",
+      "size": 2022392
+    },
+    "673737f2fd7778da841c3eb6a5b3974b612fdb36f8f3cab8bbd066ccd8aae987:5468": {
+      "pathname": "books/fpilfp/vault-guide/673737f2fd7778da-fpilfp-vault-guide (1.0.0-eebaeb90).html",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/vault-guide/673737f2fd7778da-fpilfp-vault-guide%20%281.0.0-eebaeb90%29.html",
+      "size": 5468
     }
   },
   "chapterPackages": {
@@ -84075,6 +84342,165 @@
           "size": 4024038,
           "pathname": "books/talmud-name/chapters/cde90760cea69668/talmud-headboard.png",
           "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/talmud-name/chapters/cde90760cea69668/talmud-headboard.png",
+          "skipped": false
+        }
+      ]
+    },
+    "e58e54ac17b1fe4542ade754023d31cb511ac3c292f342fb8aa0a29374a3ac50": {
+      "pathnamePrefix": "books/fpilfp/chapters/e58e54ac17b1fe45",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/chapters/e58e54ac17b1fe45/index.html",
+      "files": [
+        {
+          "localPath": "book-uploads/staging/fpilfp/fpilfp-chapters/assets/0800529cb8d4-fpilfp-cover.png",
+          "relativePath": "assets/0800529cb8d4-fpilfp-cover.png",
+          "sha256": "0800529cb8d4069136d251b4c0856f6635b81238a36bde4f86c083462f7767e8",
+          "size": 1977967,
+          "pathname": "books/fpilfp/chapters/e58e54ac17b1fe45/assets/0800529cb8d4-fpilfp-cover.png",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/chapters/e58e54ac17b1fe45/assets/0800529cb8d4-fpilfp-cover.png",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/fpilfp/fpilfp-chapters/chapter-001.html",
+          "relativePath": "chapter-001.html",
+          "sha256": "da86031707566896f10591d9a41245e15fc1e45e5ab32802f85bb1002495e1df",
+          "size": 5936,
+          "pathname": "books/fpilfp/chapters/e58e54ac17b1fe45/chapter-001.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/chapters/e58e54ac17b1fe45/chapter-001.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/fpilfp/fpilfp-chapters/chapter-002.html",
+          "relativePath": "chapter-002.html",
+          "sha256": "b4e89d11c09fe3276887a19dcc4c296bc6d2f603d7584744b2e43a013e69be0a",
+          "size": 12189,
+          "pathname": "books/fpilfp/chapters/e58e54ac17b1fe45/chapter-002.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/chapters/e58e54ac17b1fe45/chapter-002.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/fpilfp/fpilfp-chapters/chapter-003.html",
+          "relativePath": "chapter-003.html",
+          "sha256": "b781366cfdbefc6b85c95fceaa6023d81afed9289b2beab548a760dabd284429",
+          "size": 67775,
+          "pathname": "books/fpilfp/chapters/e58e54ac17b1fe45/chapter-003.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/chapters/e58e54ac17b1fe45/chapter-003.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/fpilfp/fpilfp-chapters/chapter-004.html",
+          "relativePath": "chapter-004.html",
+          "sha256": "d644f4624227b9f77f5008c5e4956c168d7fad6e9b87378f5c52c83a40eb47ad",
+          "size": 68319,
+          "pathname": "books/fpilfp/chapters/e58e54ac17b1fe45/chapter-004.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/chapters/e58e54ac17b1fe45/chapter-004.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/fpilfp/fpilfp-chapters/chapter-005.html",
+          "relativePath": "chapter-005.html",
+          "sha256": "f1951ea73440f9b1ea35d4faf6dab87769d11050a48c939a40a17b24f87119b3",
+          "size": 55223,
+          "pathname": "books/fpilfp/chapters/e58e54ac17b1fe45/chapter-005.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/chapters/e58e54ac17b1fe45/chapter-005.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/fpilfp/fpilfp-chapters/chapter-006.html",
+          "relativePath": "chapter-006.html",
+          "sha256": "eb8934935047638da50764c5af87ca5b3ce98a9b0eccc545593e7b5dc2993e80",
+          "size": 55071,
+          "pathname": "books/fpilfp/chapters/e58e54ac17b1fe45/chapter-006.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/chapters/e58e54ac17b1fe45/chapter-006.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/fpilfp/fpilfp-chapters/chapter-007.html",
+          "relativePath": "chapter-007.html",
+          "sha256": "27e5889e2b267f59ebe5874e45d28eceac60823b678b787e87a2d95f7b1deb91",
+          "size": 67634,
+          "pathname": "books/fpilfp/chapters/e58e54ac17b1fe45/chapter-007.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/chapters/e58e54ac17b1fe45/chapter-007.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/fpilfp/fpilfp-chapters/chapter-008.html",
+          "relativePath": "chapter-008.html",
+          "sha256": "3aa6298895e866f8f4e6c28b4e46277f0a2ba084d8a7d26001f8e7e2c5e7db91",
+          "size": 73007,
+          "pathname": "books/fpilfp/chapters/e58e54ac17b1fe45/chapter-008.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/chapters/e58e54ac17b1fe45/chapter-008.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/fpilfp/fpilfp-chapters/chapter-009.html",
+          "relativePath": "chapter-009.html",
+          "sha256": "3412ac6a1587be939140012deb12af2ab1adc61257ec4731f637ca759c713fbf",
+          "size": 70448,
+          "pathname": "books/fpilfp/chapters/e58e54ac17b1fe45/chapter-009.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/chapters/e58e54ac17b1fe45/chapter-009.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/fpilfp/fpilfp-chapters/chapter-010.html",
+          "relativePath": "chapter-010.html",
+          "sha256": "163b4fbbd85ea1ebb319745e79ae6c2d2bf7e36c9ce0b079e40906817266b0d2",
+          "size": 75792,
+          "pathname": "books/fpilfp/chapters/e58e54ac17b1fe45/chapter-010.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/chapters/e58e54ac17b1fe45/chapter-010.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/fpilfp/fpilfp-chapters/chapter-011.html",
+          "relativePath": "chapter-011.html",
+          "sha256": "bf3780f3c19143b5aaa675995c2aa30165b1a3abc0523ba46b9ddbc993bdf101",
+          "size": 62859,
+          "pathname": "books/fpilfp/chapters/e58e54ac17b1fe45/chapter-011.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/chapters/e58e54ac17b1fe45/chapter-011.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/fpilfp/fpilfp-chapters/chapter-012.html",
+          "relativePath": "chapter-012.html",
+          "sha256": "151dbab506c30a7e7351b396e94dafc9e92658468aa3423357a4bd6bf483e74e",
+          "size": 86747,
+          "pathname": "books/fpilfp/chapters/e58e54ac17b1fe45/chapter-012.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/chapters/e58e54ac17b1fe45/chapter-012.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/fpilfp/fpilfp-chapters/chapter-013.html",
+          "relativePath": "chapter-013.html",
+          "sha256": "e4afca5348b8313b7708a320caea70b94ac9819eaa5fdf554e12dd31f6b89f4e",
+          "size": 10742,
+          "pathname": "books/fpilfp/chapters/e58e54ac17b1fe45/chapter-013.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/chapters/e58e54ac17b1fe45/chapter-013.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/fpilfp/fpilfp-chapters/chapter-014.html",
+          "relativePath": "chapter-014.html",
+          "sha256": "fdd688d4799bd53aa53600d7fdb7832c3637932628235bdcfce59aef2280b2ed",
+          "size": 8025,
+          "pathname": "books/fpilfp/chapters/e58e54ac17b1fe45/chapter-014.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/chapters/e58e54ac17b1fe45/chapter-014.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/fpilfp/fpilfp-chapters/index.html",
+          "relativePath": "index.html",
+          "sha256": "2c3ff8361929e2497e485646bf4e1483d64c1d45ace50871325d45524394d71b",
+          "size": 24193,
+          "pathname": "books/fpilfp/chapters/e58e54ac17b1fe45/index.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/chapters/e58e54ac17b1fe45/index.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/fpilfp/fpilfp-chapters/sitemap.json",
+          "relativePath": "sitemap.json",
+          "sha256": "309c6a25868a85556083f2fb2c78d5b65da2b5384a1aaab1c4282c3227b59a9a",
+          "size": 46029,
+          "pathname": "books/fpilfp/chapters/e58e54ac17b1fe45/sitemap.json",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/chapters/e58e54ac17b1fe45/sitemap.json",
           "skipped": false
         }
       ]

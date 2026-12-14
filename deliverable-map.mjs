@@ -389,5 +389,13 @@ export const deliverableBooks = [
     "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/talmud-name/pdf/e2429e5290b308b2-talmud-name.pdf",
     "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/talmud-name/epub/4f397f8a481e5826-talmud-name.epub",
     "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/talmud-name/cover/d7066180208b38f7-talmud-name-cover.png"
+  },
+  {
+    "slug": "fpilfp",
+    "title": "Functional Programming in Lean for Functional Programmers",
+    "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/pdf/8473640a617ef245-fpilfp.pdf",
+    "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/epub/9690b252bca42480-fpilfp.epub",
+    "vault": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/vault/a575fcd5f4c1a6d7-fpilfp-full-vault%20%281.0.0-eebaeb90%29.zip",
+    "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/cover/0800529cb8d40691-fpilfp-cover.png"
   }
 ]
