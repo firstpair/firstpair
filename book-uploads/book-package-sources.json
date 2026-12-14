@@ -472,7 +472,16 @@
       "headboard": "book-uploads/staging/fpilfp/fpilfp-headboard.png",
       "vault": "book-uploads/staging/fpilfp/fpilfp-full-vault (1.0.0-eebaeb90).zip",
       "vaultGuideMarkdown": "book-uploads/staging/fpilfp/fpilfp-vault-guide (1.0.0-eebaeb90).md",
-      "vaultGuideHtml": "book-uploads/staging/fpilfp/fpilfp-vault-guide (1.0.0-eebaeb90).html"
+      "vaultGuideHtml": "book-uploads/staging/fpilfp/fpilfp-vault-guide (1.0.0-eebaeb90).html",
+      "versions": {
+        "original": {
+          "pdf": "book-uploads/staging/fpilfp/original/fpilfp.pdf",
+          "epub": "book-uploads/staging/fpilfp/original/fpilfp.epub",
+          "html": "book-uploads/staging/fpilfp/original/fpilfp.html",
+          "htmlChapters": "book-uploads/staging/fpilfp/original/fpilfp-chapters",
+          "label": "Original by David Thrane Christiansen"
+        }
+      }
     }
   }
 }

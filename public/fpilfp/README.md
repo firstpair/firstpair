@@ -12,6 +12,11 @@ Lean 4 as a programming language, for readers who already program in Haskell, OC
 - [Download the Obsidian vault](/fpilfp/vault/)
 - [Read the Obsidian vault guide](/read/fpilfp/guide/)
 
+## Versions
+
+- Default edition: the links above
+- Original by David Thrane Christiansen: [PDF](/fpilfp/original/pdf/) · [EPUB](/fpilfp/original/epub/) · [Read online](/read/fpilfp/original/) · [Chapter reader](/read/fpilfp/original/chapters/)
+
 
 The source repository owns the manuscript, metadata, version manifest, build
 pipeline, and canonical generated artifacts:
