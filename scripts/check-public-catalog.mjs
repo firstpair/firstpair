@@ -215,6 +215,24 @@ for (const book of catalog.books) {
     }
   }
 
+  // A web edition is a full static site for the book: an https URL, or a path
+  // under public/ (see docs/PUBLIC-STATIC.md).
+  if (book.website !== undefined) {
+    if (typeof book.website === 'string' && book.website.startsWith('/')) {
+      try {
+        await stat(join(publicDir, book.website.replace(/^\/+/, ''), 'index.html'))
+      } catch {
+        missingLocalPaths.push({ slug: book.slug, field: 'website', path: book.website })
+      }
+    } else if (
+      typeof book.website !== 'string' ||
+      !URL.canParse(book.website) ||
+      new URL(book.website).protocol !== 'https:'
+    ) {
+      invalidSourceUrls.push({ slug: book.slug, field: 'website', url: book.website })
+    }
+  }
+
   if (
     book.post &&
     (!URL.canParse(book.post) || !validPostOrigins.has(new URL(book.post).origin))

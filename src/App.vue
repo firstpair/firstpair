@@ -96,6 +96,8 @@ type Book = {
   shelf?: LibraryShelfId
   shelves?: LibraryShelfId[]
   source?: string
+  // A full web edition of the book hosted outside the readers (a docs-style site).
+  website?: string
   homepage?: string
   pdf: string
   epub: string
@@ -483,6 +485,15 @@ const fragments = [
               <ExternalLink :size="14" />
             </a>
             <a
+              v-if="selectedBook.website"
+              :href="selectedBook.website"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Web edition
+              <ExternalLink :size="14" />
+            </a>
+            <a
               v-if="selectedBook.source"
               :href="selectedBook.source"
               target="_blank"
@@ -741,6 +752,10 @@ const fragments = [
                     >
                       <GraduationCap :size="15" />
                       Learn
+                    </a>
+                    <a v-if="book.website" :href="book.website" target="_blank" rel="noreferrer">
+                      Web edition
+                      <ExternalLink :size="14" />
                     </a>
                     <a v-if="book.source" :href="book.source" target="_blank" rel="noreferrer">
                       Source
