@@ -334,9 +334,9 @@ export const readerBooks = [
   },
   {
     "slug": "fotovox",
-    "htmlSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox/html/de14302324d55599-fotovox.html",
-    "htmlChaptersSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox/chapters/817b1f6356368eb1/index.html",
-    "htmlChaptersBase": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox/chapters/817b1f6356368eb1"
+    "htmlSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox/html/f8226c069da610c4-fotovox.html",
+    "htmlChaptersSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox/chapters/29af18bbf58732e4/index.html",
+    "htmlChaptersBase": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox/chapters/29af18bbf58732e4"
   },
   {
     "slug": "talmud-name",

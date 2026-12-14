@@ -379,8 +379,8 @@ export const deliverableBooks = [
   {
     "slug": "fotovox",
     "title": "The Fotovox Manual",
-    "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox/pdf/5f0771c0b84c9433-fotovox.pdf",
-    "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox/epub/7c46daf6744ac413-fotovox.epub",
+    "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox/pdf/dbeac862aab122c0-fotovox.pdf",
+    "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox/epub/078f4ab367975648-fotovox.epub",
     "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fotovox/cover/2f5c7448e08b2ff0-fotovox-cover.png"
   },
   {
