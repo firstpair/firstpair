@@ -63,7 +63,7 @@ predates every delivered textpack.
 | diskproxy | `diskproxy (0.3.0-c37552)` | live, older text | live, older text | Update on both |
 | photostack | `photostack (1.2.0-4c82f1)` | not live | not live | Publish on both, after the posts it links to |
 | fotovox | `fotovox (1.1.0-694a70)` | not live | not live | Publish on both |
-| fotovox-manual | `fotovox-manual (1.6.0-ac4e2d)` | live, older text (published 2026-12-09; App Store support URL) | not live | Update on firstpair.press; publish as new on chief.sc. Also a book at firstpair.org/fotovox/ since 2026-12-12 |
+| fotovox-manual | `fotovox-manual (1.6.1-40c884)` | live, older text (published 2026-12-09; App Store support URL) | not live | Update on firstpair.press; publish as new on chief.sc. Also a book at firstpair.org/fotovox/ since 2026-12-12, at 1.6.0; rebuild it at 1.6.1 |
 | fotovox-code | `fotovox-code (1.1.0-7b96df)` | not live | not live | Publish on both; announces the book at firstpair.org/fotovox-code/ |
 
 ## Suggested order
