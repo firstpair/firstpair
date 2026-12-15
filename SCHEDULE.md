@@ -61,7 +61,7 @@ firstpair.press, querygraph.ai and chief.sc.
 | dng-compare | `dng-compare (2.1.0-4fed9d)` | live at 1.0.0 | live at 1.0.0 | Update on both |
 | photostack | `photostack (1.2.0-4c82f1)` | not live | not live | Publish on both, after the posts it links to |
 | fotovox | `fotovox (1.1.0-694a70)` | not live | not live | Publish on both |
-| fotovox-manual | not built | live at 1.6.1 | live at 1.6.1 | The source has changed since 1.6.1 (the note screen's Substack switches and progress bar, mechanic 65bc44c): build 1.6.2, update on both and rebuild the book at firstpair.org/fotovox/ (now 1.6.1) |
+| fotovox-manual | `fotovox-manual (1.6.2-65bc44)` | live at 1.6.1 | live at 1.6.1 | Update on both. The book at firstpair.org/fotovox/ is at 1.6.2 since 2026-12-14 |
 | fotovox-code | `fotovox-code (1.1.0-7b96df)` | not live | not live | Publish on both; announces the book at firstpair.org/fotovox-code/ |
 
 ## Suggested order
