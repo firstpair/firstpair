@@ -38,6 +38,13 @@ shared rules.
 - Regenerate derived editions from source, then run the source-owned validators
   and FirstPair checks before staging, uploading, or publishing. A failed
   validator is a stop condition, not something to route around.
+- Always correct URL errors before delivery or publication. Alexy Khrabrov's
+  website is **`chiefscientist.org`**. Use `https://chiefscientist.org/` for
+  the homepage link. Check visible text and link targets, including URLs in
+  supplied or generated artwork. Inspect covers and banners at full size
+  because text searches miss lettering embedded in images. Correct the source,
+  rebuild affected formats, and verify the URL in the final files and on the
+  published page.
 - **Leave FirstPair in a committed, pushed state after every publication.** A
   publish that uploads blobs and does not commit the manifests naming them is
   unfinished, whatever it printed. This is a requirement, not a preference: the
