@@ -1343,7 +1343,7 @@
       "title": "Functional Programming in Lean for Functional Programmers",
       "author": "Alexy Khrabrov, Compiler",
       "kicker": "Finished book",
-      "description": "Can you break a program and still get Lean to accept its proof? The second edition opens with a one-line change to a sum. By Chapter 10 you’ll know how to catch every counterfeit. Both editions adapt David Thrane Christiansen’s Functional Programming in Lean for readers who already know functional programming.",
+      "description": "David Thrane Christiansen’s original teaches functional programming and Lean together. The First Edition is a brisk tour of Lean for experienced functional programmers. The Second Edition slows down for experiments. Can you break a sum and keep its proof? 2D adds 54 conversations to the Second Edition. D is for Dudley, a sharp, forgetful New Yorker who knows map and reduce, distrusts monads, and asks for the missing step.",
       "accent": "#6b5b95",
       "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/pdf/8473640a617ef245-fpilfp.pdf",
       "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/epub/9690b252bca42480-fpilfp.epub",
@@ -1381,6 +1381,21 @@
           "vault": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/second-edition/vault/304c7efd100be4cc-fpilfp-second-edition-full-vault%20%282.0.0-a38a683f%29.zip",
           "vaultGuide": "/read/fpilfp/second-edition/guide/",
           "vaultGuideSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/second-edition/vault-guide/81de10f7dc55e369-fpilfp-second-edition-vault-guide%20%282.0.0-a38a683f%29.html"
+        },
+        {
+          "id": "2d",
+          "label": "2D · Dudley",
+          "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/2d/pdf/450f7a1d55f2b0d1-fpilfp.pdf",
+          "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/2d/epub/ed85b52eb376dfb5-fpilfp.epub",
+          "html": "/read/fpilfp/2d/",
+          "htmlChapters": "/read/fpilfp/2d/chapters/",
+          "htmlSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/2d/html/c3041ddcba92756c-fpilfp.html",
+          "htmlChaptersSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/2d/chapters/2939422af70aa615/index.html",
+          "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/cover/0800529cb8d40691-fpilfp-cover.png",
+          "headboard": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/headboard/cde1d32c6562b9a2-fpilfp-headboard.png",
+          "vault": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/2d/vault/1ec3283a5e1563d8-fpilfp-2d-full-vault%20%282.1.0-734f0db7%29.zip",
+          "vaultGuide": "/read/fpilfp/2d/guide/",
+          "vaultGuideSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/2d/vault-guide/3f7c179b4158424a-fpilfp-2d-vault-guide%20%282.1.0-734f0db7%29.html"
         },
         {
           "id": "original",

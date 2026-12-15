@@ -1,6 +1,6 @@
 # Functional Programming in Lean for Functional Programmers
 
-Can you break a program and still get Lean to accept its proof? The second edition opens with a one-line change to a sum. By Chapter 10 you’ll know how to catch every counterfeit. Both editions adapt David Thrane Christiansen’s Functional Programming in Lean for readers who already know functional programming.
+David Thrane Christiansen’s original teaches functional programming and Lean together. The First Edition is a brisk tour of Lean for experienced functional programmers. The Second Edition slows down for experiments. Can you break a sum and keep its proof? 2D adds 54 conversations to the Second Edition. D is for Dudley, a sharp, forgetful New Yorker who knows map and reduce, distrusts monads, and asks for the missing step.
 
 ## First Edition
 
@@ -9,6 +9,10 @@ Can you break a program and still get Lean to accept its proof? The second editi
 ## Second Edition
 
 [PDF](/fpilfp/second-edition/pdf/) · [EPUB](/fpilfp/second-edition/epub/) · [Read online](/read/fpilfp/second-edition/) · [Chapter reader](/read/fpilfp/second-edition/chapters/) · [Obsidian vault](/fpilfp/second-edition/vault/) · [Vault guide](/read/fpilfp/second-edition/guide/)
+
+## 2D · Dudley
+
+[PDF](/fpilfp/2d/pdf/) · [EPUB](/fpilfp/2d/epub/) · [Read online](/read/fpilfp/2d/) · [Chapter reader](/read/fpilfp/2d/chapters/) · [Obsidian vault](/fpilfp/2d/vault/) · [Vault guide](/read/fpilfp/2d/guide/)
 
 ## Original by David Thrane Christiansen
 
