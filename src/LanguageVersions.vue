@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { computed, ref } from 'vue'
+import { computed } from 'vue'
 import { ChevronDown } from '@lucide/vue'
 
 // One language (or other) version of a title. The title's own deliverables are
@@ -12,6 +12,7 @@ export type LanguageRow = {
   epub: string
   html: string
   htmlChapters: string
+  cover?: string
   vault?: string
   mobileVault?: string
   vaultGuide?: string
@@ -19,7 +20,7 @@ export type LanguageRow = {
   emacsGuide?: string
 }
 
-type Format = 'pdf' | 'epub' | 'vault' | 'mobile-vault' | 'emacs'
+type Format = 'pdf' | 'epub' | 'vault' | 'mobile-vault' | 'emacs' | 'cover'
 
 const props = defineProps<{
   slug: string
@@ -28,7 +29,11 @@ const props = defineProps<{
   initiallyOpen?: boolean
 }>()
 
-const open = ref<string | null>(props.initiallyOpen && props.rows.length ? key(props.rows[0]) : null)
+// An explicit null means that the reader collapsed the panel.
+const selected = defineModel<string | null>()
+const open = computed(() => selected.value === undefined && props.initiallyOpen && props.rows.length
+  ? key(props.rows[0])
+  : selected.value)
 
 function key(row: LanguageRow): string {
   return row.id ?? 'default'
@@ -37,7 +42,7 @@ function key(row: LanguageRow): string {
 const openRow = computed(() => props.rows.find((row) => key(row) === open.value) ?? null)
 
 function toggle(row: LanguageRow) {
-  open.value = open.value === key(row) ? null : key(row)
+  selected.value = open.value === key(row) ? null : key(row)
 }
 
 function href(row: LanguageRow, format: Format): string {
@@ -50,7 +55,7 @@ const tabId = (row: LanguageRow) => `lang-tab-${props.slug}-${key(row)}`
 
 <template>
   <div class="language-versions">
-    <div class="language-versions__tabs" role="tablist" aria-label="Language versions">
+    <div class="language-versions__tabs" role="tablist" :aria-label="rows[0]?.lang ? 'Language versions' : 'Editions'">
       <button
         v-for="row in rows"
         :id="tabId(row)"
@@ -82,6 +87,7 @@ const tabId = (row: LanguageRow) => `lang-tab-${props.slug}-${key(row)}`
       <a :href="href(row, 'epub')">EPUB</a>
       <a :href="row.html" target="_blank" rel="noopener noreferrer">Read online</a>
       <a :href="row.htmlChapters" target="_blank" rel="noopener noreferrer">Chapters</a>
+      <a v-if="row.cover" :href="href(row, 'cover')" target="_blank" rel="noopener noreferrer">Cover</a>
       <a v-if="row.vault" :href="href(row, 'vault')" download>Obsidian Vault</a>
       <a v-if="row.mobileVault" :href="href(row, 'mobile-vault')" download>Mobile Vault</a>
       <a v-if="row.vaultGuide" :href="row.vaultGuide" target="_blank" rel="noopener noreferrer">Vault guide</a>

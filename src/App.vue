@@ -19,7 +19,7 @@ import { isPreviewBook } from './library-status.js'
 import { obsidianHandbookHtml } from './generated/obsidian-handbook.js'
 import { emacsHandbookHtml } from './generated/emacs-handbook.js'
 import NotebookLinks from './NotebookLinks.vue'
-import LanguageVersions from './LanguageVersions.vue'
+import LanguageVersions, { type LanguageRow } from './LanguageVersions.vue'
 
 const libraryShelfConfig = [
   {
@@ -127,19 +127,9 @@ type Book = {
 
 // A version of a title — a language edition, say — with its own deliverables
 // under /<slug>/<version>/… and /read/<slug>/<version>/…
-type BookVersion = {
+type BookVersion = LanguageRow & {
   id: string
-  label: string
-  lang?: string
-  pdf: string
-  epub: string
-  html: string
-  htmlChapters: string
-  vault?: string
-  mobileVault?: string
-  vaultGuide?: string
-  emacs?: string
-  emacsGuide?: string
+  headboard?: string
 }
 
 type Catalog = {
@@ -168,17 +158,20 @@ const filters = computed(() => [
 
 const bookDetailHref = (book: Book): string => `/books/${book.slug}/`
 const bookPageHref = (book: Book): string => bookDetailHref(book)
-const stableDeliverableHref = (book: Book, format: 'pdf' | 'epub' | 'vault' | 'mobile-vault' | 'emacs' | 'cover'): string =>
-  `/${book.slug}/${format}/`
-type VersionRow = { id: string | null; label: string; lang?: string; pdf: string; epub: string; html: string; htmlChapters: string; vault?: string; mobileVault?: string; vaultGuide?: string; emacs?: string; emacsGuide?: string }
-// The title's own deliverables listed as the first version, then the others.
-const bookVersions = (book: Book): VersionRow[] =>
+// Keep the chosen edition when moving between the shelf and the book page.
+const openVersions = ref<Record<string, string | null | undefined>>({})
+const activeVersion = (book: Book) =>
+  book.versions?.find((version) => version.id === openVersions.value[book.slug])
+const bookCover = (book: Book) => activeVersion(book)?.cover ?? book.cover
+const bookHeroImage = (book: Book) => activeVersion(book)?.headboard ?? book.headboard ?? ''
+const stableDeliverableHref = (book: Book, format: 'pdf' | 'epub' | 'vault' | 'mobile-vault' | 'emacs' | 'cover'): string => {
+  const version = activeVersion(book)
+  return version ? `/${book.slug}/${version.id}/${format}/` : `/${book.slug}/${format}/`
+}
+const bookVersions = (book: Book): LanguageRow[] =>
   book.versions?.length
-    ? [{ id: null, label: book.versionLabel ?? 'Default edition', lang: book.lang, pdf: book.pdf, epub: book.epub, html: book.html, htmlChapters: book.htmlChapters, vault: book.vault, mobileVault: book.mobileVault, vaultGuide: book.vaultGuide, emacs: book.emacs, emacsGuide: book.emacsGuide }, ...book.versions]
+    ? [{ ...book, id: null, label: book.versionLabel ?? 'Default edition' }, ...book.versions]
     : []
-const versionHref = (book: Book, version: VersionRow, format: 'pdf' | 'epub' | 'vault' | 'mobile-vault' | 'emacs'): string =>
-  version.id ? `/${book.slug}/${version.id}/${format}/` : stableDeliverableHref(book, format)
-const bookHeroImage = (book: Book): string => book.headboard ?? ''
 
 const knownLibraryShelfIds = new Set<string>(libraryShelfConfig.map((shelf) => shelf.id))
 
@@ -239,6 +232,17 @@ const selectedBookSlug = computed(() => {
 const selectedBook = computed(() =>
   selectedBookSlug.value ? books.value.find((book) => book.slug === selectedBookSlug.value) : null,
 )
+const selectedFormats = computed(() => {
+  const book = selectedBook.value
+  return book && (activeVersion(book) ?? book)
+})
+// Give alternate banners the full width so switching editions keeps the art in view.
+const editionBanner = computed(() => {
+  const book = selectedBook.value
+  return book?.versions?.some(v => v.headboard && v.headboard !== book.headboard)
+    ? bookHeroImage(book)
+    : ''
+})
 const isObsidianGuide = computed(() => /^\/obsidian\/?$/.test(routePath.value))
 const isEmacsGuide = computed(() => /^\/emacs\/?$/.test(routePath.value))
 
@@ -360,7 +364,7 @@ const fragments = [
     </section>
 
     <section
-      v-else-if="selectedBook"
+      v-else-if="selectedBook && selectedFormats"
       class="book-detail"
       :style="{ '--book-accent': selectedBook.accent }"
       :aria-labelledby="`book-detail-${selectedBook.slug}`"
@@ -371,25 +375,28 @@ const fragments = [
 
       <div
         class="book-detail__hero"
-        :class="{ 'book-detail__hero--image': bookHeroImage(selectedBook), 'book-detail__hero--cover': selectedBook.cover && !selectedBook.headboard }"
-        :style="bookHeroImage(selectedBook) ? { backgroundImage: `linear-gradient(90deg, rgba(12, 16, 19, 0.84), rgba(12, 16, 19, 0.54), rgba(12, 16, 19, 0.18)), url('${bookHeroImage(selectedBook)}')` } : undefined"
+        :class="{ 'book-detail__hero--banner': editionBanner, 'book-detail__hero--image': !editionBanner && bookHeroImage(selectedBook), 'book-detail__hero--cover': bookCover(selectedBook) && !bookHeroImage(selectedBook) }"
+        :style="!editionBanner && bookHeroImage(selectedBook) ? { backgroundImage: `linear-gradient(90deg, rgba(12, 16, 19, 0.84), rgba(12, 16, 19, 0.54), rgba(12, 16, 19, 0.18)), url('${bookHeroImage(selectedBook)}')` } : undefined"
       >
+        <img v-if="editionBanner" class="book-detail__banner" :src="editionBanner" alt="" />
         <img
-          v-if="selectedBook.cover && !selectedBook.headboard"
+          v-else-if="bookCover(selectedBook) && !bookHeroImage(selectedBook)"
           class="book-detail__cover-image"
-          :src="selectedBook.cover"
+          :src="bookCover(selectedBook)"
           :alt="`${selectedBook.title} cover`"
         />
         <div class="book-detail__copy">
-          <p class="eyebrow">{{ selectedBook.kicker }}</p>
-          <h1 :id="`book-detail-${selectedBook.slug}`">{{ selectedBook.title }}</h1>
-          <p v-if="selectedBook.author" class="book-detail__author">By {{ selectedBook.author }}</p>
+          <div class="book-detail__title">
+            <p class="eyebrow">{{ activeVersion(selectedBook)?.label ?? selectedBook.versionLabel ?? selectedBook.kicker }}</p>
+            <h1 :id="`book-detail-${selectedBook.slug}`">{{ selectedBook.title }}</h1>
+            <p v-if="selectedBook.author" class="book-detail__author">By {{ selectedBook.author }}</p>
+          </div>
           <p>{{ selectedBook.description }}</p>
           <div class="book-detail__primary">
             <a :href="stableDeliverableHref(selectedBook, 'pdf')">PDF</a>
             <a :href="stableDeliverableHref(selectedBook, 'epub')">EPUB</a>
-            <a :href="selectedBook.html" target="_blank" rel="noopener noreferrer">Read online</a>
-            <a :href="selectedBook.htmlChapters" target="_blank" rel="noopener noreferrer">Chapters</a>
+            <a :href="selectedFormats.html" target="_blank" rel="noopener noreferrer">Read online</a>
+            <a :href="selectedFormats.htmlChapters" target="_blank" rel="noopener noreferrer">Chapters</a>
           </div>
         </div>
       </div>
@@ -398,46 +405,46 @@ const fragments = [
         <section class="book-detail__section" aria-labelledby="book-detail-formats">
           <div>
             <p class="eyebrow">Formats</p>
-            <h2 id="book-detail-formats">Current public editions</h2>
+            <h2 id="book-detail-formats">{{ activeVersion(selectedBook)?.label ?? selectedBook.versionLabel ?? 'Current public editions' }}</h2>
           </div>
           <div class="book-detail__links">
             <a :href="stableDeliverableHref(selectedBook, 'pdf')">PDF</a>
             <a :href="stableDeliverableHref(selectedBook, 'epub')">EPUB</a>
-            <a :href="selectedBook.html" target="_blank" rel="noopener noreferrer">Hosted HTML</a>
-            <a :href="selectedBook.htmlChapters" target="_blank" rel="noopener noreferrer">Chapter HTML</a>
+            <a :href="selectedFormats.html" target="_blank" rel="noopener noreferrer">Hosted HTML</a>
+            <a :href="selectedFormats.htmlChapters" target="_blank" rel="noopener noreferrer">Chapter HTML</a>
             <NotebookLinks :notebooks="selectedBook.notebooks" />
             <a
-              v-if="selectedBook.vault"
+              v-if="selectedFormats.vault"
               :href="stableDeliverableHref(selectedBook, 'vault')"
               download
             >
               Obsidian Vault
             </a>
             <a
-              v-if="selectedBook.mobileVault"
+              v-if="selectedFormats.mobileVault"
               :href="stableDeliverableHref(selectedBook, 'mobile-vault')"
               download
             >
               Mobile Obsidian Vault
             </a>
             <a
-              v-if="selectedBook.vaultGuide"
-              :href="selectedBook.vaultGuide"
+              v-if="selectedFormats.vaultGuide"
+              :href="selectedFormats.vaultGuide"
               target="_blank"
               rel="noopener noreferrer"
             >
               Vault guide
             </a>
             <a
-              v-if="selectedBook.emacs"
+              v-if="selectedFormats.emacs"
               :href="stableDeliverableHref(selectedBook, 'emacs')"
               download
             >
               Emacs edition
             </a>
             <a
-              v-if="selectedBook.emacsGuide"
-              :href="selectedBook.emacsGuide"
+              v-if="selectedFormats.emacsGuide"
+              :href="selectedFormats.emacsGuide"
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -452,7 +459,7 @@ const fragments = [
               Learn
             </a>
             <a
-              v-if="selectedBook.cover"
+              v-if="selectedFormats.cover"
               :href="stableDeliverableHref(selectedBook, 'cover')"
               target="_blank"
               rel="noopener noreferrer"
@@ -464,9 +471,14 @@ const fragments = [
         <section v-if="bookVersions(selectedBook).length" class="book-detail__section" aria-labelledby="book-detail-versions">
           <div>
             <p class="eyebrow">Versions</p>
-            <h2 id="book-detail-versions">Language versions</h2>
+            <h2 id="book-detail-versions">{{ selectedBook.lang ? 'Language versions' : 'Editions' }}</h2>
           </div>
-          <LanguageVersions :slug="selectedBook.slug" :rows="bookVersions(selectedBook)" initially-open />
+          <LanguageVersions
+            v-model="openVersions[selectedBook.slug]"
+            :slug="selectedBook.slug"
+            :rows="bookVersions(selectedBook)"
+            initially-open
+          />
         </section>
 
         <section class="book-detail__section" aria-labelledby="book-detail-context">
@@ -686,11 +698,11 @@ const fragments = [
                 <component
                   :is="bookPageHref(book) ? 'a' : 'div'"
                   class="book-card__cover"
-                  :class="{ 'book-card__cover--image': book.cover }"
+                  :class="{ 'book-card__cover--image': bookCover(book) }"
                   :href="bookPageHref(book)"
                   @click="navigateInApp($event, bookPageHref(book))"
                 >
-                  <img v-if="book.cover" :src="book.cover" :alt="`${book.title} cover`" loading="lazy" />
+                  <img v-if="bookCover(book)" :src="bookCover(book)" :alt="`${book.title} cover`" loading="lazy" />
                   <template v-else>
                     <Sparkles :size="24" />
                     <span>{{ book.kicker }}</span>
@@ -735,6 +747,7 @@ const fragments = [
                     </template>
                     <LanguageVersions
                       v-else
+                      v-model="openVersions[book.slug]"
                       class="book-links__languages"
                       :slug="book.slug"
                       :rows="bookVersions(book)"

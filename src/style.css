@@ -594,6 +594,41 @@ h1 {
   background-size: cover;
 }
 
+.book-detail__hero--banner {
+  display: block;
+  background: #101e30;
+}
+
+.book-detail__banner {
+  display: block;
+  width: 100%;
+}
+
+.book-detail__hero--banner .book-detail__copy {
+  width: 100%;
+  padding: clamp(20px, 3.5vw, 44px);
+}
+
+.book-detail__hero--banner .book-detail__copy h1 {
+  font-size: clamp(1.75rem, 7.5vw, 3.5rem);
+}
+
+@media (min-width: 1000px) {
+  .book-detail__hero--banner .book-detail__copy {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 4vw;
+  }
+
+  .book-detail__hero--banner .book-detail__title {
+    grid-row: span 2;
+  }
+
+  .book-detail__hero--banner .book-detail__copy > p {
+    margin-top: 0;
+  }
+}
+
 .book-detail__hero--cover {
   display: grid;
   grid-template-columns: minmax(220px, 340px) minmax(0, 1fr);
