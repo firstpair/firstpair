@@ -398,6 +398,12 @@ export const deliverableBooks = [
     "vault": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/vault/a575fcd5f4c1a6d7-fpilfp-full-vault%20%281.0.0-eebaeb90%29.zip",
     "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/cover/0800529cb8d40691-fpilfp-cover.png",
     "versions": {
+      "second-edition": {
+        "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/second-edition/pdf/fc9a4739716d0fa3-fpilfp.pdf",
+        "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/second-edition/epub/45a1e14128c0db02-fpilfp.epub",
+        "vault": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/second-edition/vault/304c7efd100be4cc-fpilfp-second-edition-full-vault%20%282.0.0-a38a683f%29.zip",
+        "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/cover/0800529cb8d40691-fpilfp-cover.png"
+      },
       "original": {
         "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/original/pdf/3e5a12e056c02e1c-fpilfp.pdf",
         "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/original/epub/7a5ef2be7c0ea484-fpilfp.epub"

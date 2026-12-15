@@ -1,24 +1,17 @@
 # Functional Programming in Lean for Functional Programmers
 
-Lean 4 as a programming language, for readers who already program in Haskell, OCaml, Standard ML, Scala, Rust, Erlang, Elixir, Clojure or F#. An adaptation of Functional Programming in Lean by David Thrane Christiansen: totality, dependent types, propositions and proofs, tactics, and proofs about fast code.
+Can you break a program and still get Lean to accept its proof? The second edition opens with a one-line change to a sum. By Chapter 10 you’ll know how to catch every counterfeit. Both editions adapt David Thrane Christiansen’s Functional Programming in Lean for readers who already know functional programming.
 
-## Current Public Editions
+## First Edition
 
-- [PDF](/fpilfp/pdf/)
-- [EPUB](/fpilfp/epub/)
-- [Read online](/read/fpilfp/)
-- [Chapter reader](/read/fpilfp/chapters/)
+[PDF](/fpilfp/pdf/) · [EPUB](/fpilfp/epub/) · [Read online](/read/fpilfp/) · [Chapter reader](/read/fpilfp/chapters/) · [Obsidian vault](/fpilfp/vault/) · [Vault guide](/read/fpilfp/guide/)
 
-- [Download the Obsidian vault](/fpilfp/vault/)
-- [Read the Obsidian vault guide](/read/fpilfp/guide/)
+## Second Edition
 
-## Versions
+[PDF](/fpilfp/second-edition/pdf/) · [EPUB](/fpilfp/second-edition/epub/) · [Read online](/read/fpilfp/second-edition/) · [Chapter reader](/read/fpilfp/second-edition/chapters/) · [Obsidian vault](/fpilfp/second-edition/vault/) · [Vault guide](/read/fpilfp/second-edition/guide/)
 
-- Default edition: the links above
-- Original by David Thrane Christiansen: [PDF](/fpilfp/original/pdf/) · [EPUB](/fpilfp/original/epub/) · [Read online](/read/fpilfp/original/) · [Chapter reader](/read/fpilfp/original/chapters/)
+## Original by David Thrane Christiansen
 
+[PDF](/fpilfp/original/pdf/) · [EPUB](/fpilfp/original/epub/) · [Read online](/read/fpilfp/original/) · [Chapter reader](/read/fpilfp/original/chapters/)
 
-The source repository owns the manuscript, metadata, version manifest, build
-pipeline, and canonical generated artifacts:
-
-[https://github.com/firstpair/fpilfp](https://github.com/firstpair/fpilfp)
+[Source repository](https://github.com/firstpair/fpilfp) for the manuscript, metadata, version history and build scripts.
