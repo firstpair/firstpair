@@ -405,10 +405,10 @@ export const deliverableBooks = [
         "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/cover/0800529cb8d40691-fpilfp-cover.png"
       },
       "2d": {
-        "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/2d/pdf/450f7a1d55f2b0d1-fpilfp.pdf",
-        "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/2d/epub/ed85b52eb376dfb5-fpilfp.epub",
-        "vault": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/2d/vault/1ec3283a5e1563d8-fpilfp-2d-full-vault%20%282.1.0-734f0db7%29.zip",
-        "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/cover/0800529cb8d40691-fpilfp-cover.png"
+        "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/2d/pdf/59c8a0dea88f280e-fpilfp.pdf",
+        "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/2d/epub/9c4b50fcb319e6a4-fpilfp.epub",
+        "vault": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/2d/vault/e26cdedb8f4319b3-fpilfp-2d-full-vault%20%282.1.1-12c9f86b%29.zip",
+        "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/2d/cover/186030be9eea42d2-fpilfp-cover.png"
       },
       "original": {
         "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/original/pdf/3e5a12e056c02e1c-fpilfp.pdf",
