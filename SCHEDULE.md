@@ -1,6 +1,7 @@
 # Publication schedule
 
-What is prepared and not yet live, as of 2026-12-02. Remove a line when its post
+What is prepared and not yet live, as of 2026-12-02; the Unix and Photo tables
+rechecked on 2026-12-14. Remove a line when its post
 or book is live and verified.
 
 ## Where a post goes
@@ -21,7 +22,9 @@ the post is new on that blog.
 Textpacks are in `~/icloud/blogs`, and each is also committed in its source
 repository under `docs/blog/<slug>/dist/`. "Live" below was checked against each
 blog's `sitemap-posts.xml` on 2026-12-02, and for the Unix and Photo posts
-against the text of the live post as well.
+against the text of the live post as well. On 2026-12-14 the Unix and Photo
+posts were checked again the same way, paragraph by paragraph against their
+delivered textpacks.
 
 ## Books
 
@@ -44,12 +47,10 @@ Still open:
 | --- | --- | --- | --- | --- |
 | semantic-unison | `semantic-unison (1.5.0-18a3ce)` | not live | not live | Publish on both |
 | packdir | `packdir (1.0.0-9fa030)` | not live | not live | Publish on both |
-| diskproxy | `diskproxy (0.3.0-c37552)` | live, older text | live, older text | Update on both; also live on firstpair.press, see below |
 | tursolite | `tursolite (0.2.0-2de0ce)` | not live | not live | Publish on both |
 
-diskproxy is shelved under both Unix and Photography, and its textpack names
-firstpair.press, where it was first published. Its live text on all three blogs
-predates every delivered textpack.
+diskproxy, shelved under both Unix and Photography, is live at 0.3.0 on
+firstpair.press, querygraph.ai and chief.sc.
 
 ## Photo tools
 
@@ -57,19 +58,16 @@ predates every delivered textpack.
 | --- | --- | --- | --- | --- |
 | phindex | `phindex (0.7.0-aa7905)` | not live | not live | Publish on both |
 | tiffgraph | `tiffgraph (0.1.0-842cda)` | not live | not live | Publish on both |
-| dng-compare | `dng-compare (2.1.0-4fed9d)` | live at 1.0.0 | not live | Update on firstpair.press; publish as new on chief.sc |
-| phidentify | `phidentify (0.3.0-d5323a)` | live at 0.2.0 | live at 0.2.0 | Update on both |
-| lightroom-repair | `lightroom-repair (1.1.0-4a59cd)` | live at 1.0.0 | live at 1.0.0 | Update on both |
-| diskproxy | `diskproxy (0.3.0-c37552)` | live, older text | live, older text | Update on both |
+| dng-compare | `dng-compare (2.1.0-4fed9d)` | live at 1.0.0 | live at 1.0.0 | Update on both |
 | photostack | `photostack (1.2.0-4c82f1)` | not live | not live | Publish on both, after the posts it links to |
 | fotovox | `fotovox (1.1.0-694a70)` | not live | not live | Publish on both |
-| fotovox-manual | `fotovox-manual (1.6.1-40c884)` | live, older text (published 2026-12-09; App Store support URL) | not live | Update on firstpair.press; publish as new on chief.sc. Also a book at firstpair.org/fotovox/ since 2026-12-12, at 1.6.1 since 2026-12-14 |
+| fotovox-manual | not built | live at 1.6.1 | live at 1.6.1 | The source has changed since 1.6.1 (the note screen's Substack switches and progress bar, mechanic 65bc44c): build 1.6.2, update on both and rebuild the book at firstpair.org/fotovox/ (now 1.6.1) |
 | fotovox-code | `fotovox-code (1.1.0-7b96df)` | not live | not live | Publish on both; announces the book at firstpair.org/fotovox-code/ |
 
 ## Suggested order
 
-1. Update the four live posts whose text is behind: diskproxy,
-   lightroom-repair, phidentify, dng-compare.
+1. Update dng-compare, the last live post whose text is behind. (diskproxy,
+   lightroom-repair and phidentify are current on every blog.)
 2. Publish tiffgraph, then phindex, which builds on tiffgraph and phidentify.
 3. Publish packdir, then semantic-unison, which uses packdir.
 4. Publish tursolite, then photostack last, since it is the overview of the whole shelf.
