@@ -369,5 +369,11 @@ export const readerBooks = [
     "htmlSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/talmud-name/html/881e79f0c67b9b14-talmud-name.html",
     "htmlChaptersSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/talmud-name/chapters/cde90760cea69668/index.html",
     "htmlChaptersBase": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/talmud-name/chapters/cde90760cea69668"
+  },
+  {
+    "slug": "vermod",
+    "htmlSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vermod/html/56e437aa3bba0ed8-vermod.html",
+    "htmlChaptersSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vermod/chapters/ea1fb1e6c8f13c9f/index.html",
+    "htmlChaptersBase": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vermod/chapters/ea1fb1e6c8f13c9f"
   }
 ]

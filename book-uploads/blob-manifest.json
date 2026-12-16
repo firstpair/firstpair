@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T22:19:26.631Z",
+  "updatedAt": "2026-12-16T20:49:42.700Z",
   "books": {
     "typesec": {
       "updatedAt": "2026-07-15T08:19:45.316Z",
@@ -26181,6 +26181,238 @@
           ]
         }
       }
+    },
+    "vermod": {
+      "updatedAt": "2026-12-16T20:49:42.700Z",
+      "dryRun": false,
+      "units": {
+        "pdf": {
+          "kind": "pdf",
+          "localPath": "book-uploads/staging/vermod/vermod.pdf",
+          "sha256": "e14efdcae3641f7f816690a466f9b0ff2f6992bf3c4633cf26dd860726ac2b01",
+          "size": 4265569,
+          "pathname": "books/vermod/pdf/e14efdcae3641f7f-vermod.pdf",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vermod/pdf/e14efdcae3641f7f-vermod.pdf",
+          "skipped": false
+        },
+        "epub": {
+          "kind": "epub",
+          "localPath": "book-uploads/staging/vermod/vermod.epub",
+          "sha256": "19b97e3d017b35c6e4d1577724b12067a142709045bc8b992634710dc21401d9",
+          "size": 2722229,
+          "pathname": "books/vermod/epub/19b97e3d017b35c6-vermod.epub",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vermod/epub/19b97e3d017b35c6-vermod.epub",
+          "skipped": false
+        },
+        "html": {
+          "kind": "html",
+          "localPath": "book-uploads/staging/vermod/vermod.html",
+          "sha256": "56e437aa3bba0ed8b685c3c7fbdf3bec725a69224234c0dbaffd651a5e2328ab",
+          "size": 3692592,
+          "pathname": "books/vermod/html/56e437aa3bba0ed8-vermod.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vermod/html/56e437aa3bba0ed8-vermod.html",
+          "skipped": false
+        },
+        "cover": {
+          "kind": "cover",
+          "localPath": "book-uploads/staging/vermod/vermod-cover.png",
+          "sha256": "d2f380b6b781c4daddd302d0aee8d40e6a60c143ae2b55cfb2724336680fbdd1",
+          "size": 2722712,
+          "pathname": "books/vermod/cover/d2f380b6b781c4da-vermod-cover.png",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vermod/cover/d2f380b6b781c4da-vermod-cover.png",
+          "skipped": false
+        },
+        "headboard": {
+          "kind": "headboard",
+          "localPath": "book-uploads/staging/vermod/vermod-headboard.png",
+          "sha256": "e46eb1bd539e905b58d403c7f8700911236adb851b9660b67375155525a83063",
+          "size": 2784191,
+          "pathname": "books/vermod/headboard/e46eb1bd539e905b-vermod-headboard.png",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vermod/headboard/e46eb1bd539e905b-vermod-headboard.png",
+          "skipped": false
+        },
+        "htmlChapters": {
+          "kind": "htmlChapters",
+          "localPath": "book-uploads/staging/vermod/vermod-chapters",
+          "sha256": "ea1fb1e6c8f13c9f1d52eb2977f6de61e79d1a83ed2269186df5f2cdb281e6ea",
+          "pathnamePrefix": "books/vermod/chapters/ea1fb1e6c8f13c9f",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vermod/chapters/ea1fb1e6c8f13c9f/index.html",
+          "skipped": false,
+          "files": [
+            {
+              "localPath": "book-uploads/staging/vermod/vermod-chapters/book.css",
+              "relativePath": "book.css",
+              "sha256": "06af64f81396f540306647478055ccd18c5758b946242bc56c9971615a6ee59e",
+              "size": 1191,
+              "pathname": "books/vermod/chapters/ea1fb1e6c8f13c9f/book.css",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vermod/chapters/ea1fb1e6c8f13c9f/book.css",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/vermod/vermod-chapters/chapter-001.html",
+              "relativePath": "chapter-001.html",
+              "sha256": "baa9fd4ef0370b4b3aca908185568909d1fad52e2dea44f81f8bd7f5cfcfcbbf",
+              "size": 2447,
+              "pathname": "books/vermod/chapters/ea1fb1e6c8f13c9f/chapter-001.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vermod/chapters/ea1fb1e6c8f13c9f/chapter-001.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/vermod/vermod-chapters/chapter-002.html",
+              "relativePath": "chapter-002.html",
+              "sha256": "a8198c5b2bacd415ae2904f4b11c355eb56343e0a69f44879fa5bef632afefad",
+              "size": 4727,
+              "pathname": "books/vermod/chapters/ea1fb1e6c8f13c9f/chapter-002.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vermod/chapters/ea1fb1e6c8f13c9f/chapter-002.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/vermod/vermod-chapters/chapter-003.html",
+              "relativePath": "chapter-003.html",
+              "sha256": "b945035328a50ecbd93b3aa35bfb092bb11cd2831a6c4974c50b1e8ea5242426",
+              "size": 5308,
+              "pathname": "books/vermod/chapters/ea1fb1e6c8f13c9f/chapter-003.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vermod/chapters/ea1fb1e6c8f13c9f/chapter-003.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/vermod/vermod-chapters/chapter-004.html",
+              "relativePath": "chapter-004.html",
+              "sha256": "206e5be87715f9a28d8d1a9edb01c95e853e31b3d53f7e3ecfdad0c3557dd22a",
+              "size": 3479,
+              "pathname": "books/vermod/chapters/ea1fb1e6c8f13c9f/chapter-004.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vermod/chapters/ea1fb1e6c8f13c9f/chapter-004.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/vermod/vermod-chapters/chapter-005.html",
+              "relativePath": "chapter-005.html",
+              "sha256": "b8da11f6a7c9dbe692ddec99662f2a1fe3c5996ad705c8f67b30985ac1c390b9",
+              "size": 5075,
+              "pathname": "books/vermod/chapters/ea1fb1e6c8f13c9f/chapter-005.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vermod/chapters/ea1fb1e6c8f13c9f/chapter-005.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/vermod/vermod-chapters/chapter-006.html",
+              "relativePath": "chapter-006.html",
+              "sha256": "4e2c5c3e03c554c3a342c262176430eb3835d3d149f1f592e11a787ed9b7cd98",
+              "size": 6596,
+              "pathname": "books/vermod/chapters/ea1fb1e6c8f13c9f/chapter-006.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vermod/chapters/ea1fb1e6c8f13c9f/chapter-006.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/vermod/vermod-chapters/chapter-007.html",
+              "relativePath": "chapter-007.html",
+              "sha256": "d89b119b35f9e78bf4b44c6334cbbfa0db06a9bb0b6aadfec8e2448902175211",
+              "size": 10699,
+              "pathname": "books/vermod/chapters/ea1fb1e6c8f13c9f/chapter-007.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vermod/chapters/ea1fb1e6c8f13c9f/chapter-007.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/vermod/vermod-chapters/chapter-008.html",
+              "relativePath": "chapter-008.html",
+              "sha256": "530ff931fac5c77936581911cde671ad9c7b9455ed4f976846f2c919e78b9852",
+              "size": 13389,
+              "pathname": "books/vermod/chapters/ea1fb1e6c8f13c9f/chapter-008.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vermod/chapters/ea1fb1e6c8f13c9f/chapter-008.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/vermod/vermod-chapters/chapter-009.html",
+              "relativePath": "chapter-009.html",
+              "sha256": "bbc9a2e40fd19a2ab299a36cd67e86bf0cbc711b4943e9bbd1ed2bde663f7806",
+              "size": 10606,
+              "pathname": "books/vermod/chapters/ea1fb1e6c8f13c9f/chapter-009.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vermod/chapters/ea1fb1e6c8f13c9f/chapter-009.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/vermod/vermod-chapters/chapter-010.html",
+              "relativePath": "chapter-010.html",
+              "sha256": "829c7c93ac49c62763410687ba100742c61bc884808fc22c69b4c5483e2e04e3",
+              "size": 5663,
+              "pathname": "books/vermod/chapters/ea1fb1e6c8f13c9f/chapter-010.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vermod/chapters/ea1fb1e6c8f13c9f/chapter-010.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/vermod/vermod-chapters/chapter-011.html",
+              "relativePath": "chapter-011.html",
+              "sha256": "d7cbb6e71ef27199994ebf139c1cdd9a7b958b6fb23a28ab7c820b237dbe791e",
+              "size": 11393,
+              "pathname": "books/vermod/chapters/ea1fb1e6c8f13c9f/chapter-011.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vermod/chapters/ea1fb1e6c8f13c9f/chapter-011.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/vermod/vermod-chapters/chapter-012.html",
+              "relativePath": "chapter-012.html",
+              "sha256": "3ec806bbd7f11e7982d41232cb9fdb1ce329d74a0e6f83af2648ef4b0d25eefd",
+              "size": 11029,
+              "pathname": "books/vermod/chapters/ea1fb1e6c8f13c9f/chapter-012.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vermod/chapters/ea1fb1e6c8f13c9f/chapter-012.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/vermod/vermod-chapters/chapter-013.html",
+              "relativePath": "chapter-013.html",
+              "sha256": "f5b5f263591f40b12c2067b62db5d8f6a042db5e1d5ed9339b6cf6b08402d274",
+              "size": 5100,
+              "pathname": "books/vermod/chapters/ea1fb1e6c8f13c9f/chapter-013.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vermod/chapters/ea1fb1e6c8f13c9f/chapter-013.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/vermod/vermod-chapters/chapter-014.html",
+              "relativePath": "chapter-014.html",
+              "sha256": "79fc9ea1d81f8d17e4a87c359d21aa710a96851eb5c909bd16bd1408078ff966",
+              "size": 4911,
+              "pathname": "books/vermod/chapters/ea1fb1e6c8f13c9f/chapter-014.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vermod/chapters/ea1fb1e6c8f13c9f/chapter-014.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/vermod/vermod-chapters/chapter-015.html",
+              "relativePath": "chapter-015.html",
+              "sha256": "5da946d62d6a3f94bc60cb06c7ddfdbe839634bf120f6587d8119055a5e70102",
+              "size": 4270,
+              "pathname": "books/vermod/chapters/ea1fb1e6c8f13c9f/chapter-015.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vermod/chapters/ea1fb1e6c8f13c9f/chapter-015.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/vermod/vermod-chapters/cover/vermod-cover.png",
+              "relativePath": "cover/vermod-cover.png",
+              "sha256": "d2f380b6b781c4daddd302d0aee8d40e6a60c143ae2b55cfb2724336680fbdd1",
+              "size": 2722712,
+              "pathname": "books/vermod/chapters/ea1fb1e6c8f13c9f/cover/vermod-cover.png",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vermod/chapters/ea1fb1e6c8f13c9f/cover/vermod-cover.png",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/vermod/vermod-chapters/index.html",
+              "relativePath": "index.html",
+              "sha256": "cf4a55f3298fd734c4d96a6042d26369076d65de0d0c4ccf3dfba6f02833f5f7",
+              "size": 5746,
+              "pathname": "books/vermod/chapters/ea1fb1e6c8f13c9f/index.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vermod/chapters/ea1fb1e6c8f13c9f/index.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/vermod/vermod-chapters/sitemap.json",
+              "relativePath": "sitemap.json",
+              "sha256": "a7d7af279da3ddd4ed8ef10cb259b288ca6106690722a0c7c3a0ea7dcbdeec8b",
+              "size": 3789,
+              "pathname": "books/vermod/chapters/ea1fb1e6c8f13c9f/sitemap.json",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vermod/chapters/ea1fb1e6c8f13c9f/sitemap.json",
+              "skipped": false
+            }
+          ]
+        }
+      }
     }
   },
   "objects": {
@@ -30158,6 +30390,31 @@
       "pathname": "books/fpilfp/2d/vault-guide/5cee78dfd27b4745-fpilfp-2d-vault-guide (2.1.1-12c9f86b).html",
       "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/2d/vault-guide/5cee78dfd27b4745-fpilfp-2d-vault-guide%20%282.1.1-12c9f86b%29.html",
       "size": 5549
+    },
+    "e14efdcae3641f7f816690a466f9b0ff2f6992bf3c4633cf26dd860726ac2b01:4265569": {
+      "pathname": "books/vermod/pdf/e14efdcae3641f7f-vermod.pdf",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vermod/pdf/e14efdcae3641f7f-vermod.pdf",
+      "size": 4265569
+    },
+    "19b97e3d017b35c6e4d1577724b12067a142709045bc8b992634710dc21401d9:2722229": {
+      "pathname": "books/vermod/epub/19b97e3d017b35c6-vermod.epub",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vermod/epub/19b97e3d017b35c6-vermod.epub",
+      "size": 2722229
+    },
+    "56e437aa3bba0ed8b685c3c7fbdf3bec725a69224234c0dbaffd651a5e2328ab:3692592": {
+      "pathname": "books/vermod/html/56e437aa3bba0ed8-vermod.html",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vermod/html/56e437aa3bba0ed8-vermod.html",
+      "size": 3692592
+    },
+    "d2f380b6b781c4daddd302d0aee8d40e6a60c143ae2b55cfb2724336680fbdd1:2722712": {
+      "pathname": "books/vermod/cover/d2f380b6b781c4da-vermod-cover.png",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vermod/cover/d2f380b6b781c4da-vermod-cover.png",
+      "size": 2722712
+    },
+    "e46eb1bd539e905b58d403c7f8700911236adb851b9660b67375155525a83063:2784191": {
+      "pathname": "books/vermod/headboard/e46eb1bd539e905b-vermod-headboard.png",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vermod/headboard/e46eb1bd539e905b-vermod-headboard.png",
+      "size": 2784191
     }
   },
   "chapterPackages": {
@@ -87640,6 +87897,183 @@
           "size": 49771,
           "pathname": "books/fpilfp/2d/chapters/eb14cd1573f03d1a/sitemap.json",
           "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/2d/chapters/eb14cd1573f03d1a/sitemap.json",
+          "skipped": false
+        }
+      ]
+    },
+    "ea1fb1e6c8f13c9f1d52eb2977f6de61e79d1a83ed2269186df5f2cdb281e6ea": {
+      "pathnamePrefix": "books/vermod/chapters/ea1fb1e6c8f13c9f",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vermod/chapters/ea1fb1e6c8f13c9f/index.html",
+      "files": [
+        {
+          "localPath": "book-uploads/staging/vermod/vermod-chapters/book.css",
+          "relativePath": "book.css",
+          "sha256": "06af64f81396f540306647478055ccd18c5758b946242bc56c9971615a6ee59e",
+          "size": 1191,
+          "pathname": "books/vermod/chapters/ea1fb1e6c8f13c9f/book.css",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vermod/chapters/ea1fb1e6c8f13c9f/book.css",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vermod/vermod-chapters/chapter-001.html",
+          "relativePath": "chapter-001.html",
+          "sha256": "baa9fd4ef0370b4b3aca908185568909d1fad52e2dea44f81f8bd7f5cfcfcbbf",
+          "size": 2447,
+          "pathname": "books/vermod/chapters/ea1fb1e6c8f13c9f/chapter-001.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vermod/chapters/ea1fb1e6c8f13c9f/chapter-001.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vermod/vermod-chapters/chapter-002.html",
+          "relativePath": "chapter-002.html",
+          "sha256": "a8198c5b2bacd415ae2904f4b11c355eb56343e0a69f44879fa5bef632afefad",
+          "size": 4727,
+          "pathname": "books/vermod/chapters/ea1fb1e6c8f13c9f/chapter-002.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vermod/chapters/ea1fb1e6c8f13c9f/chapter-002.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vermod/vermod-chapters/chapter-003.html",
+          "relativePath": "chapter-003.html",
+          "sha256": "b945035328a50ecbd93b3aa35bfb092bb11cd2831a6c4974c50b1e8ea5242426",
+          "size": 5308,
+          "pathname": "books/vermod/chapters/ea1fb1e6c8f13c9f/chapter-003.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vermod/chapters/ea1fb1e6c8f13c9f/chapter-003.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vermod/vermod-chapters/chapter-004.html",
+          "relativePath": "chapter-004.html",
+          "sha256": "206e5be87715f9a28d8d1a9edb01c95e853e31b3d53f7e3ecfdad0c3557dd22a",
+          "size": 3479,
+          "pathname": "books/vermod/chapters/ea1fb1e6c8f13c9f/chapter-004.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vermod/chapters/ea1fb1e6c8f13c9f/chapter-004.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vermod/vermod-chapters/chapter-005.html",
+          "relativePath": "chapter-005.html",
+          "sha256": "b8da11f6a7c9dbe692ddec99662f2a1fe3c5996ad705c8f67b30985ac1c390b9",
+          "size": 5075,
+          "pathname": "books/vermod/chapters/ea1fb1e6c8f13c9f/chapter-005.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vermod/chapters/ea1fb1e6c8f13c9f/chapter-005.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vermod/vermod-chapters/chapter-006.html",
+          "relativePath": "chapter-006.html",
+          "sha256": "4e2c5c3e03c554c3a342c262176430eb3835d3d149f1f592e11a787ed9b7cd98",
+          "size": 6596,
+          "pathname": "books/vermod/chapters/ea1fb1e6c8f13c9f/chapter-006.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vermod/chapters/ea1fb1e6c8f13c9f/chapter-006.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vermod/vermod-chapters/chapter-007.html",
+          "relativePath": "chapter-007.html",
+          "sha256": "d89b119b35f9e78bf4b44c6334cbbfa0db06a9bb0b6aadfec8e2448902175211",
+          "size": 10699,
+          "pathname": "books/vermod/chapters/ea1fb1e6c8f13c9f/chapter-007.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vermod/chapters/ea1fb1e6c8f13c9f/chapter-007.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vermod/vermod-chapters/chapter-008.html",
+          "relativePath": "chapter-008.html",
+          "sha256": "530ff931fac5c77936581911cde671ad9c7b9455ed4f976846f2c919e78b9852",
+          "size": 13389,
+          "pathname": "books/vermod/chapters/ea1fb1e6c8f13c9f/chapter-008.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vermod/chapters/ea1fb1e6c8f13c9f/chapter-008.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vermod/vermod-chapters/chapter-009.html",
+          "relativePath": "chapter-009.html",
+          "sha256": "bbc9a2e40fd19a2ab299a36cd67e86bf0cbc711b4943e9bbd1ed2bde663f7806",
+          "size": 10606,
+          "pathname": "books/vermod/chapters/ea1fb1e6c8f13c9f/chapter-009.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vermod/chapters/ea1fb1e6c8f13c9f/chapter-009.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vermod/vermod-chapters/chapter-010.html",
+          "relativePath": "chapter-010.html",
+          "sha256": "829c7c93ac49c62763410687ba100742c61bc884808fc22c69b4c5483e2e04e3",
+          "size": 5663,
+          "pathname": "books/vermod/chapters/ea1fb1e6c8f13c9f/chapter-010.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vermod/chapters/ea1fb1e6c8f13c9f/chapter-010.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vermod/vermod-chapters/chapter-011.html",
+          "relativePath": "chapter-011.html",
+          "sha256": "d7cbb6e71ef27199994ebf139c1cdd9a7b958b6fb23a28ab7c820b237dbe791e",
+          "size": 11393,
+          "pathname": "books/vermod/chapters/ea1fb1e6c8f13c9f/chapter-011.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vermod/chapters/ea1fb1e6c8f13c9f/chapter-011.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vermod/vermod-chapters/chapter-012.html",
+          "relativePath": "chapter-012.html",
+          "sha256": "3ec806bbd7f11e7982d41232cb9fdb1ce329d74a0e6f83af2648ef4b0d25eefd",
+          "size": 11029,
+          "pathname": "books/vermod/chapters/ea1fb1e6c8f13c9f/chapter-012.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vermod/chapters/ea1fb1e6c8f13c9f/chapter-012.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vermod/vermod-chapters/chapter-013.html",
+          "relativePath": "chapter-013.html",
+          "sha256": "f5b5f263591f40b12c2067b62db5d8f6a042db5e1d5ed9339b6cf6b08402d274",
+          "size": 5100,
+          "pathname": "books/vermod/chapters/ea1fb1e6c8f13c9f/chapter-013.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vermod/chapters/ea1fb1e6c8f13c9f/chapter-013.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vermod/vermod-chapters/chapter-014.html",
+          "relativePath": "chapter-014.html",
+          "sha256": "79fc9ea1d81f8d17e4a87c359d21aa710a96851eb5c909bd16bd1408078ff966",
+          "size": 4911,
+          "pathname": "books/vermod/chapters/ea1fb1e6c8f13c9f/chapter-014.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vermod/chapters/ea1fb1e6c8f13c9f/chapter-014.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vermod/vermod-chapters/chapter-015.html",
+          "relativePath": "chapter-015.html",
+          "sha256": "5da946d62d6a3f94bc60cb06c7ddfdbe839634bf120f6587d8119055a5e70102",
+          "size": 4270,
+          "pathname": "books/vermod/chapters/ea1fb1e6c8f13c9f/chapter-015.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vermod/chapters/ea1fb1e6c8f13c9f/chapter-015.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vermod/vermod-chapters/cover/vermod-cover.png",
+          "relativePath": "cover/vermod-cover.png",
+          "sha256": "d2f380b6b781c4daddd302d0aee8d40e6a60c143ae2b55cfb2724336680fbdd1",
+          "size": 2722712,
+          "pathname": "books/vermod/chapters/ea1fb1e6c8f13c9f/cover/vermod-cover.png",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vermod/chapters/ea1fb1e6c8f13c9f/cover/vermod-cover.png",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vermod/vermod-chapters/index.html",
+          "relativePath": "index.html",
+          "sha256": "cf4a55f3298fd734c4d96a6042d26369076d65de0d0c4ccf3dfba6f02833f5f7",
+          "size": 5746,
+          "pathname": "books/vermod/chapters/ea1fb1e6c8f13c9f/index.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vermod/chapters/ea1fb1e6c8f13c9f/index.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vermod/vermod-chapters/sitemap.json",
+          "relativePath": "sitemap.json",
+          "sha256": "a7d7af279da3ddd4ed8ef10cb259b288ca6106690722a0c7c3a0ea7dcbdeec8b",
+          "size": 3789,
+          "pathname": "books/vermod/chapters/ea1fb1e6c8f13c9f/sitemap.json",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vermod/chapters/ea1fb1e6c8f13c9f/sitemap.json",
           "skipped": false
         }
       ]
