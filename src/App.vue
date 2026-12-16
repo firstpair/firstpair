@@ -23,6 +23,11 @@ import LanguageVersions, { type LanguageRow } from './LanguageVersions.vue'
 
 const libraryShelfConfig = [
   {
+    id: 'programming',
+    label: 'Programming',
+    deck: 'Learn a language by writing programs and proving what they do.',
+  },
+  {
     id: 'querygraph',
     label: 'QueryGraph',
     deck: 'The graph, catalog, security, and data systems bookshelf.',
@@ -142,7 +147,7 @@ const books = ref<Book[]>([])
 const catalogError = ref('')
 const activeFilter = ref<LibraryFilter>('all')
 const routePath = ref(window.location.pathname)
-const openShelfIds = ref<LibraryShelfId[]>(['querygraph'])
+const openShelfIds = ref<LibraryShelfId[]>(['programming'])
 
 const catalogUrl = computed(() => `${import.meta.env.BASE_URL}catalog.json`)
 const previewCount = computed(() => books.value.filter(isPreviewBook).length)
@@ -182,6 +187,10 @@ const bookShelves = (book: Book): LibraryShelfId[] => {
   )
   return known.length ? known : ['other']
 }
+
+// Keep the primary anchor stable and give each additional card its own controls.
+const cardId = (book: Book, shelf: LibraryShelfId) =>
+  bookShelves(book)[0] === shelf ? book.slug : `${book.slug}--${shelf}`
 
 const filteredBooks = computed(() => {
   switch (activeFilter.value) {
@@ -690,7 +699,7 @@ const fragments = [
             <div class="book-grid">
               <article
                 v-for="book in shelf.books"
-                :id="book.slug"
+                :id="cardId(book, shelf.id)"
                 :key="book.slug"
                 class="book-card"
                 :style="{ '--book-accent': book.accent }"
@@ -750,6 +759,7 @@ const fragments = [
                       v-model="openVersions[book.slug]"
                       class="book-links__languages"
                       :slug="book.slug"
+                      :card-id="cardId(book, shelf.id)"
                       :rows="bookVersions(book)"
                     />
                     <a v-if="book.post" :href="book.post" target="_blank" rel="noreferrer">

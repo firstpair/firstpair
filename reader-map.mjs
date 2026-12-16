@@ -34,6 +34,32 @@ export const readerBooks = [
     "htmlChaptersBase": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rio-grande/chapters/2fdb3feefb8c27fd"
   },
   {
+    "slug": "fpilfp",
+    "htmlSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/html/4c5543c27cd5b778-fpilfp.html",
+    "htmlChaptersSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/chapters/e58e54ac17b1fe45/index.html",
+    "htmlChaptersBase": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/chapters/e58e54ac17b1fe45",
+    "vaultGuideSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/vault-guide/673737f2fd7778da-fpilfp-vault-guide%20%281.0.0-eebaeb90%29.html",
+    "versions": {
+      "second-edition": {
+        "htmlSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/second-edition/html/e0242c92e1df7055-fpilfp.html",
+        "htmlChaptersSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/second-edition/chapters/91aa584f210fd520/index.html",
+        "htmlChaptersBase": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/second-edition/chapters/91aa584f210fd520",
+        "vaultGuideSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/second-edition/vault-guide/81de10f7dc55e369-fpilfp-second-edition-vault-guide%20%282.0.0-a38a683f%29.html"
+      },
+      "2d": {
+        "htmlSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/2d/html/06143741feca45fe-fpilfp.html",
+        "htmlChaptersSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/2d/chapters/eb14cd1573f03d1a/index.html",
+        "htmlChaptersBase": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/2d/chapters/eb14cd1573f03d1a",
+        "vaultGuideSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/2d/vault-guide/5cee78dfd27b4745-fpilfp-2d-vault-guide%20%282.1.1-12c9f86b%29.html"
+      },
+      "original": {
+        "htmlSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/original/html/3711e0245372240b-fpilfp.html",
+        "htmlChaptersSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/original/chapters/ca26983c8c530fb0/index.html",
+        "htmlChaptersBase": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/original/chapters/ca26983c8c530fb0"
+      }
+    }
+  },
+  {
     "slug": "typesec",
     "htmlSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/typesec/html/af902a44d60c39e3-typesec.html",
     "htmlChaptersSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/typesec/chapters/0a503d3489c8454f/index.html",
@@ -343,31 +369,5 @@ export const readerBooks = [
     "htmlSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/talmud-name/html/881e79f0c67b9b14-talmud-name.html",
     "htmlChaptersSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/talmud-name/chapters/cde90760cea69668/index.html",
     "htmlChaptersBase": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/talmud-name/chapters/cde90760cea69668"
-  },
-  {
-    "slug": "fpilfp",
-    "htmlSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/html/4c5543c27cd5b778-fpilfp.html",
-    "htmlChaptersSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/chapters/e58e54ac17b1fe45/index.html",
-    "htmlChaptersBase": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/chapters/e58e54ac17b1fe45",
-    "vaultGuideSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/vault-guide/673737f2fd7778da-fpilfp-vault-guide%20%281.0.0-eebaeb90%29.html",
-    "versions": {
-      "second-edition": {
-        "htmlSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/second-edition/html/e0242c92e1df7055-fpilfp.html",
-        "htmlChaptersSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/second-edition/chapters/91aa584f210fd520/index.html",
-        "htmlChaptersBase": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/second-edition/chapters/91aa584f210fd520",
-        "vaultGuideSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/second-edition/vault-guide/81de10f7dc55e369-fpilfp-second-edition-vault-guide%20%282.0.0-a38a683f%29.html"
-      },
-      "2d": {
-        "htmlSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/2d/html/06143741feca45fe-fpilfp.html",
-        "htmlChaptersSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/2d/chapters/eb14cd1573f03d1a/index.html",
-        "htmlChaptersBase": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/2d/chapters/eb14cd1573f03d1a",
-        "vaultGuideSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/2d/vault-guide/5cee78dfd27b4745-fpilfp-2d-vault-guide%20%282.1.1-12c9f86b%29.html"
-      },
-      "original": {
-        "htmlSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/original/html/3711e0245372240b-fpilfp.html",
-        "htmlChaptersSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/original/chapters/ca26983c8c530fb0/index.html",
-        "htmlChaptersBase": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/original/chapters/ca26983c8c530fb0"
-      }
-    }
   }
 ]

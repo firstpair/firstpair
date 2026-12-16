@@ -977,6 +977,20 @@ a.book-card__cover:hover strong {
   grid-template-rows: auto minmax(0, 1fr);
 }
 
+/* Keep the opening shelf compact while it has a single title. */
+@media (min-width: 820px) {
+  #library-shelf-content-programming .book-card:only-child {
+    grid-column: 1 / -1;
+    grid-template-columns: clamp(240px, 26vw, 340px) minmax(0, 1fr);
+    grid-template-rows: auto;
+    min-height: 0;
+  }
+
+  #library-shelf-content-programming .book-card:only-child .book-card__cover {
+    align-content: center;
+  }
+}
+
 .book-card__cover span {
   font-size: 12px;
   font-weight: 950;

@@ -18,6 +18,8 @@ await visit(target, '.book-card')
 await page.screenshot({ path: 'dist-prod/firstpair-site-smoke.png', fullPage: true })
 
 const checks = await page.evaluate(({ queryGraphStoryUrl, rosettaStoryUrl }) => {
+  const openShelves = [...document.querySelectorAll('.library-shelf__toggle[aria-expanded="true"]')]
+    .map((button) => button.getAttribute('aria-controls'))
   const links = [...document.querySelectorAll('a')].map((link) => link.getAttribute('href') ?? '')
   const readerLinks = [...document.querySelectorAll('a[href^="/read/"]')]
   const stage = document.querySelector('.press-stage')?.getBoundingClientRect()
@@ -39,6 +41,9 @@ const checks = await page.evaluate(({ queryGraphStoryUrl, rosettaStoryUrl }) => 
 
   return {
     title: document.title,
+    openShelves,
+    programmingHasFPILFP: Boolean(document.querySelector('#library-shelf-content-programming .book-card h3 a[href="/books/fpilfp/"]')),
+    queryGraphFirst: document.querySelector('#library-shelf-content-querygraph .book-card h3 a')?.getAttribute('href'),
     hasPdfLink: links.some((href) => /\/pdf\/?$/.test(href) || href.endsWith('.pdf')),
     hasEpubLink: links.some((href) => /\/epub\/?$/.test(href) || href.endsWith('.epub')),
     hasStablePdfLink: links.some((href) => /\/pdf\/?$/.test(href)),
@@ -256,6 +261,14 @@ const catalogChecks = {
 
 if (checks.title !== 'First Pair') {
   throw new Error(`Unexpected title: ${checks.title}`)
+}
+
+if (checks.openShelves.length !== 1 || checks.openShelves[0] !== 'library-shelf-content-programming') {
+  throw new Error(`Only Programming should open by default. Found ${checks.openShelves.join(', ')}`)
+}
+
+if (!checks.programmingHasFPILFP || checks.queryGraphFirst !== '/books/fpilfp/') {
+  throw new Error('FPILFP should appear on Programming and lead QueryGraph')
 }
 
 if (!checks.hasPdfLink || !checks.hasEpubLink || !checks.hasHostedHtmlLink || !checks.hasHostedChaptersLink) {

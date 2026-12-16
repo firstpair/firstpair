@@ -35,6 +35,32 @@ export const deliverableBooks = [
     "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rio-grande/cover/9db814bb2ab3f2ed-rio-grande-cover.png"
   },
   {
+    "slug": "fpilfp",
+    "title": "Functional Programming in Lean for Functional Programmers",
+    "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/pdf/8473640a617ef245-fpilfp.pdf",
+    "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/epub/9690b252bca42480-fpilfp.epub",
+    "vault": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/vault/a575fcd5f4c1a6d7-fpilfp-full-vault%20%281.0.0-eebaeb90%29.zip",
+    "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/cover/0800529cb8d40691-fpilfp-cover.png",
+    "versions": {
+      "second-edition": {
+        "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/second-edition/pdf/fc9a4739716d0fa3-fpilfp.pdf",
+        "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/second-edition/epub/45a1e14128c0db02-fpilfp.epub",
+        "vault": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/second-edition/vault/304c7efd100be4cc-fpilfp-second-edition-full-vault%20%282.0.0-a38a683f%29.zip",
+        "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/cover/0800529cb8d40691-fpilfp-cover.png"
+      },
+      "2d": {
+        "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/2d/pdf/59c8a0dea88f280e-fpilfp.pdf",
+        "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/2d/epub/9c4b50fcb319e6a4-fpilfp.epub",
+        "vault": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/2d/vault/e26cdedb8f4319b3-fpilfp-2d-full-vault%20%282.1.1-12c9f86b%29.zip",
+        "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/2d/cover/186030be9eea42d2-fpilfp-cover.png"
+      },
+      "original": {
+        "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/original/pdf/3e5a12e056c02e1c-fpilfp.pdf",
+        "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/original/epub/7a5ef2be7c0ea484-fpilfp.epub"
+      }
+    }
+  },
+  {
     "slug": "typesec",
     "title": "TypeSec",
     "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/typesec/pdf/8ed98e4de5d0e0ee-typesec.pdf",
@@ -389,31 +415,5 @@ export const deliverableBooks = [
     "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/talmud-name/pdf/e2429e5290b308b2-talmud-name.pdf",
     "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/talmud-name/epub/4f397f8a481e5826-talmud-name.epub",
     "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/talmud-name/cover/d7066180208b38f7-talmud-name-cover.png"
-  },
-  {
-    "slug": "fpilfp",
-    "title": "Functional Programming in Lean for Functional Programmers",
-    "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/pdf/8473640a617ef245-fpilfp.pdf",
-    "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/epub/9690b252bca42480-fpilfp.epub",
-    "vault": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/vault/a575fcd5f4c1a6d7-fpilfp-full-vault%20%281.0.0-eebaeb90%29.zip",
-    "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/cover/0800529cb8d40691-fpilfp-cover.png",
-    "versions": {
-      "second-edition": {
-        "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/second-edition/pdf/fc9a4739716d0fa3-fpilfp.pdf",
-        "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/second-edition/epub/45a1e14128c0db02-fpilfp.epub",
-        "vault": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/second-edition/vault/304c7efd100be4cc-fpilfp-second-edition-full-vault%20%282.0.0-a38a683f%29.zip",
-        "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/cover/0800529cb8d40691-fpilfp-cover.png"
-      },
-      "2d": {
-        "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/2d/pdf/59c8a0dea88f280e-fpilfp.pdf",
-        "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/2d/epub/9c4b50fcb319e6a4-fpilfp.epub",
-        "vault": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/2d/vault/e26cdedb8f4319b3-fpilfp-2d-full-vault%20%282.1.1-12c9f86b%29.zip",
-        "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/2d/cover/186030be9eea42d2-fpilfp-cover.png"
-      },
-      "original": {
-        "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/original/pdf/3e5a12e056c02e1c-fpilfp.pdf",
-        "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/original/epub/7a5ef2be7c0ea484-fpilfp.epub"
-      }
-    }
   }
 ]

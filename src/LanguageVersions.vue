@@ -24,6 +24,7 @@ type Format = 'pdf' | 'epub' | 'vault' | 'mobile-vault' | 'emacs' | 'cover'
 
 const props = defineProps<{
   slug: string
+  cardId?: string
   rows: LanguageRow[]
   // Card view opens nothing until a tab is chosen; the detail page opens the first.
   initiallyOpen?: boolean
@@ -49,8 +50,8 @@ function href(row: LanguageRow, format: Format): string {
   return row.id ? `/${props.slug}/${row.id}/${format}/` : `/${props.slug}/${format}/`
 }
 
-const panelId = (row: LanguageRow) => `lang-panel-${props.slug}-${key(row)}`
-const tabId = (row: LanguageRow) => `lang-tab-${props.slug}-${key(row)}`
+const panelId = (row: LanguageRow) => `lang-panel-${props.cardId ?? props.slug}-${key(row)}`
+const tabId = (row: LanguageRow) => `lang-tab-${props.cardId ?? props.slug}-${key(row)}`
 </script>
 
 <template>

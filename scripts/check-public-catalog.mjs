@@ -77,7 +77,7 @@ const validPostOrigins = new Set([
 ])
 const validShelves = new Set(['history', 'literature', 'music', 'howto', 'business', 'unix',
   'photography',
-  'publishing', 'querygraph', 'eigentimes', 'math', 'other'])
+  'publishing', 'programming', 'querygraph', 'eigentimes', 'math', 'other'])
 const invalidShelves = []
 const staleDeliverableMap = []
 

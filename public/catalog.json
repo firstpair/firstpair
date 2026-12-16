@@ -106,6 +106,83 @@
       "headboard": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rio-grande/headboard/bf89685da3dd5521-rio-grande-headboard.png"
     },
     {
+      "slug": "fpilfp",
+      "title": "Functional Programming in Lean for Functional Programmers",
+      "author": "Alexy Khrabrov, Compiler",
+      "kicker": "Finished book",
+      "description": "David Thrane Christiansen’s original teaches functional programming and Lean together. The First Edition is a brisk tour of Lean for experienced functional programmers. The Second Edition slows down for experiments. Can you break a sum and keep its proof? 2D adds 54 conversations to the Second Edition. D is for Dudley, a sharp, forgetful New Yorker who knows map and reduce, distrusts monads, and asks for the missing step.",
+      "accent": "#6b5b95",
+      "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/pdf/8473640a617ef245-fpilfp.pdf",
+      "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/epub/9690b252bca42480-fpilfp.epub",
+      "html": "/read/fpilfp/",
+      "htmlChapters": "/read/fpilfp/chapters/",
+      "htmlSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/html/4c5543c27cd5b778-fpilfp.html",
+      "htmlChaptersSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/chapters/e58e54ac17b1fe45/index.html",
+      "tags": [
+        "finished",
+        "lean",
+        "functional-programming",
+        "dependent-types",
+        "proofs"
+      ],
+      "shelf": "programming",
+      "source": "https://github.com/firstpair/fpilfp",
+      "website": "https://firstpair.github.io/fpilfp/",
+      "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/cover/0800529cb8d40691-fpilfp-cover.png",
+      "headboard": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/headboard/cde1d32c6562b9a2-fpilfp-headboard.png",
+      "vault": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/vault/a575fcd5f4c1a6d7-fpilfp-full-vault%20%281.0.0-eebaeb90%29.zip",
+      "vaultGuide": "/read/fpilfp/guide/",
+      "vaultGuideSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/vault-guide/673737f2fd7778da-fpilfp-vault-guide%20%281.0.0-eebaeb90%29.html",
+      "versions": [
+        {
+          "id": "second-edition",
+          "label": "Second Edition",
+          "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/second-edition/pdf/fc9a4739716d0fa3-fpilfp.pdf",
+          "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/second-edition/epub/45a1e14128c0db02-fpilfp.epub",
+          "html": "/read/fpilfp/second-edition/",
+          "htmlChapters": "/read/fpilfp/second-edition/chapters/",
+          "htmlSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/second-edition/html/e0242c92e1df7055-fpilfp.html",
+          "htmlChaptersSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/second-edition/chapters/91aa584f210fd520/index.html",
+          "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/cover/0800529cb8d40691-fpilfp-cover.png",
+          "headboard": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/headboard/cde1d32c6562b9a2-fpilfp-headboard.png",
+          "vault": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/second-edition/vault/304c7efd100be4cc-fpilfp-second-edition-full-vault%20%282.0.0-a38a683f%29.zip",
+          "vaultGuide": "/read/fpilfp/second-edition/guide/",
+          "vaultGuideSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/second-edition/vault-guide/81de10f7dc55e369-fpilfp-second-edition-vault-guide%20%282.0.0-a38a683f%29.html"
+        },
+        {
+          "id": "2d",
+          "label": "2D · Dudley",
+          "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/2d/pdf/59c8a0dea88f280e-fpilfp.pdf",
+          "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/2d/epub/9c4b50fcb319e6a4-fpilfp.epub",
+          "html": "/read/fpilfp/2d/",
+          "htmlChapters": "/read/fpilfp/2d/chapters/",
+          "htmlSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/2d/html/06143741feca45fe-fpilfp.html",
+          "htmlChaptersSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/2d/chapters/eb14cd1573f03d1a/index.html",
+          "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/2d/cover/186030be9eea42d2-fpilfp-cover.png",
+          "headboard": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/2d/headboard/a1e81b563777ffb3-fpilfp-headboard.png",
+          "vault": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/2d/vault/e26cdedb8f4319b3-fpilfp-2d-full-vault%20%282.1.1-12c9f86b%29.zip",
+          "vaultGuide": "/read/fpilfp/2d/guide/",
+          "vaultGuideSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/2d/vault-guide/5cee78dfd27b4745-fpilfp-2d-vault-guide%20%282.1.1-12c9f86b%29.html"
+        },
+        {
+          "id": "original",
+          "label": "Original by David Thrane Christiansen",
+          "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/original/pdf/3e5a12e056c02e1c-fpilfp.pdf",
+          "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/original/epub/7a5ef2be7c0ea484-fpilfp.epub",
+          "html": "/read/fpilfp/original/",
+          "htmlChapters": "/read/fpilfp/original/chapters/",
+          "htmlSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/original/html/3711e0245372240b-fpilfp.html",
+          "htmlChaptersSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/original/chapters/ca26983c8c530fb0/index.html",
+          "lang": "en"
+        }
+      ],
+      "versionLabel": "First Edition",
+      "shelves": [
+        "programming",
+        "querygraph"
+      ]
+    },
+    {
       "slug": "typesec",
       "title": "TypeSec",
       "kicker": "Finished book",
@@ -1337,79 +1414,6 @@
       "lang": "en",
       "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/talmud-name/cover/d7066180208b38f7-talmud-name-cover.png",
       "headboard": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/talmud-name/headboard/b3451c31216aea4f-talmud-name-headboard.png"
-    },
-    {
-      "slug": "fpilfp",
-      "title": "Functional Programming in Lean for Functional Programmers",
-      "author": "Alexy Khrabrov, Compiler",
-      "kicker": "Finished book",
-      "description": "David Thrane Christiansen’s original teaches functional programming and Lean together. The First Edition is a brisk tour of Lean for experienced functional programmers. The Second Edition slows down for experiments. Can you break a sum and keep its proof? 2D adds 54 conversations to the Second Edition. D is for Dudley, a sharp, forgetful New Yorker who knows map and reduce, distrusts monads, and asks for the missing step.",
-      "accent": "#6b5b95",
-      "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/pdf/8473640a617ef245-fpilfp.pdf",
-      "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/epub/9690b252bca42480-fpilfp.epub",
-      "html": "/read/fpilfp/",
-      "htmlChapters": "/read/fpilfp/chapters/",
-      "htmlSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/html/4c5543c27cd5b778-fpilfp.html",
-      "htmlChaptersSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/chapters/e58e54ac17b1fe45/index.html",
-      "tags": [
-        "finished",
-        "lean",
-        "functional-programming",
-        "dependent-types",
-        "proofs"
-      ],
-      "shelf": "querygraph",
-      "source": "https://github.com/firstpair/fpilfp",
-      "website": "https://firstpair.github.io/fpilfp/",
-      "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/cover/0800529cb8d40691-fpilfp-cover.png",
-      "headboard": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/headboard/cde1d32c6562b9a2-fpilfp-headboard.png",
-      "vault": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/vault/a575fcd5f4c1a6d7-fpilfp-full-vault%20%281.0.0-eebaeb90%29.zip",
-      "vaultGuide": "/read/fpilfp/guide/",
-      "vaultGuideSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/vault-guide/673737f2fd7778da-fpilfp-vault-guide%20%281.0.0-eebaeb90%29.html",
-      "versions": [
-        {
-          "id": "second-edition",
-          "label": "Second Edition",
-          "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/second-edition/pdf/fc9a4739716d0fa3-fpilfp.pdf",
-          "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/second-edition/epub/45a1e14128c0db02-fpilfp.epub",
-          "html": "/read/fpilfp/second-edition/",
-          "htmlChapters": "/read/fpilfp/second-edition/chapters/",
-          "htmlSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/second-edition/html/e0242c92e1df7055-fpilfp.html",
-          "htmlChaptersSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/second-edition/chapters/91aa584f210fd520/index.html",
-          "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/cover/0800529cb8d40691-fpilfp-cover.png",
-          "headboard": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/headboard/cde1d32c6562b9a2-fpilfp-headboard.png",
-          "vault": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/second-edition/vault/304c7efd100be4cc-fpilfp-second-edition-full-vault%20%282.0.0-a38a683f%29.zip",
-          "vaultGuide": "/read/fpilfp/second-edition/guide/",
-          "vaultGuideSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/second-edition/vault-guide/81de10f7dc55e369-fpilfp-second-edition-vault-guide%20%282.0.0-a38a683f%29.html"
-        },
-        {
-          "id": "2d",
-          "label": "2D · Dudley",
-          "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/2d/pdf/59c8a0dea88f280e-fpilfp.pdf",
-          "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/2d/epub/9c4b50fcb319e6a4-fpilfp.epub",
-          "html": "/read/fpilfp/2d/",
-          "htmlChapters": "/read/fpilfp/2d/chapters/",
-          "htmlSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/2d/html/06143741feca45fe-fpilfp.html",
-          "htmlChaptersSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/2d/chapters/eb14cd1573f03d1a/index.html",
-          "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/2d/cover/186030be9eea42d2-fpilfp-cover.png",
-          "headboard": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/2d/headboard/a1e81b563777ffb3-fpilfp-headboard.png",
-          "vault": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/2d/vault/e26cdedb8f4319b3-fpilfp-2d-full-vault%20%282.1.1-12c9f86b%29.zip",
-          "vaultGuide": "/read/fpilfp/2d/guide/",
-          "vaultGuideSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/2d/vault-guide/5cee78dfd27b4745-fpilfp-2d-vault-guide%20%282.1.1-12c9f86b%29.html"
-        },
-        {
-          "id": "original",
-          "label": "Original by David Thrane Christiansen",
-          "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/original/pdf/3e5a12e056c02e1c-fpilfp.pdf",
-          "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/original/epub/7a5ef2be7c0ea484-fpilfp.epub",
-          "html": "/read/fpilfp/original/",
-          "htmlChapters": "/read/fpilfp/original/chapters/",
-          "htmlSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/original/html/3711e0245372240b-fpilfp.html",
-          "htmlChaptersSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/fpilfp/original/chapters/ca26983c8c530fb0/index.html",
-          "lang": "en"
-        }
-      ],
-      "versionLabel": "First Edition"
     }
   ]
 }
