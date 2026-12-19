@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T03:33:20.817Z",
+  "updatedAt": "2026-12-19T03:46:58.386Z",
   "books": {
     "typesec": {
       "updatedAt": "2026-07-15T08:19:45.316Z",
@@ -26708,26 +26708,26 @@
       }
     },
     "rattle-eats-rust": {
-      "updatedAt": "2026-12-19T02:34:52.597Z",
+      "updatedAt": "2026-12-19T03:46:58.385Z",
       "dryRun": false,
       "units": {
         "pdf": {
           "kind": "pdf",
           "localPath": "book-uploads/staging/rattle-eats-rust/rattle-eats-rust.pdf",
-          "sha256": "69ff643660b3e2353196a6bb7f6ac76f5fcf0d59f35b0371037cdc673bb63080",
-          "size": 2238306,
-          "pathname": "books/rattle-eats-rust/pdf/69ff643660b3e235-rattle-eats-rust.pdf",
-          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/pdf/69ff643660b3e235-rattle-eats-rust.pdf",
-          "skipped": true
+          "sha256": "fd2a16860fb831914295cdbb2dc186965368c7595cf2ba195072242c12696da3",
+          "size": 2238442,
+          "pathname": "books/rattle-eats-rust/pdf/fd2a16860fb83191-rattle-eats-rust.pdf",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/pdf/fd2a16860fb83191-rattle-eats-rust.pdf",
+          "skipped": false
         },
         "epub": {
           "kind": "epub",
           "localPath": "book-uploads/staging/rattle-eats-rust/rattle-eats-rust.epub",
-          "sha256": "65c758d110dcf252d36dba4dd9751a830b7c33e37f6da7278b5b15f8075762b8",
-          "size": 1902934,
-          "pathname": "books/rattle-eats-rust/epub/65c758d110dcf252-rattle-eats-rust.epub",
-          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/epub/65c758d110dcf252-rattle-eats-rust.epub",
-          "skipped": true
+          "sha256": "f779d249cd557048104a8caeb3fbf5adfa773a4c31195b25750d53526a7d1650",
+          "size": 1903321,
+          "pathname": "books/rattle-eats-rust/epub/f779d249cd557048-rattle-eats-rust.epub",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/epub/f779d249cd557048-rattle-eats-rust.epub",
+          "skipped": false
         },
         "html": {
           "kind": "html",
@@ -26736,7 +26736,7 @@
           "size": 2572172,
           "pathname": "books/rattle-eats-rust/html/7862120f8d1a1c6e-rattle-eats-rust.html",
           "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/html/7862120f8d1a1c6e-rattle-eats-rust.html",
-          "skipped": false
+          "skipped": true
         },
         "tutorial": {
           "kind": "tutorial",
@@ -31235,6 +31235,16 @@
       "pathname": "books/rattle-guide/cover/7a431e9fb4243613-rattle-guide-cover.png",
       "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-guide/cover/7a431e9fb4243613-rattle-guide-cover.png",
       "size": 1673827
+    },
+    "fd2a16860fb831914295cdbb2dc186965368c7595cf2ba195072242c12696da3:2238442": {
+      "pathname": "books/rattle-eats-rust/pdf/fd2a16860fb83191-rattle-eats-rust.pdf",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/pdf/fd2a16860fb83191-rattle-eats-rust.pdf",
+      "size": 2238442
+    },
+    "f779d249cd557048104a8caeb3fbf5adfa773a4c31195b25750d53526a7d1650:1903321": {
+      "pathname": "books/rattle-eats-rust/epub/f779d249cd557048-rattle-eats-rust.epub",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/epub/f779d249cd557048-rattle-eats-rust.epub",
+      "size": 1903321
     }
   },
   "chapterPackages": {
