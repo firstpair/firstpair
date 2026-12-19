@@ -1,0 +1,126 @@
+# Publishing The Rattle Guide by hand
+
+Use one Programming shelf card. The Original Edition owns the base routes.
+The Dudley Edition is a named version under the same slug. Both are full
+books. Obtain explicit full-release approval before publishing either.
+
+## Prepare the workstation
+
+Use the press Mac with GitHub push access to both repositories, the linked
+First Pair production Vercel project, Blob access, and writable
+`~/icloud/books`. Keep credentials out of Git. Read First Pair's AGENTS.md
+and the book's FIRSTPAIR.md. Clone missing repositories into ~/src with
+`git clone https://github.com/firstpair/firstpair.git` and
+`git clone https://github.com/firstpair/rattle-guide.git` respectively.
+
+Run these blocks in the same shell. Stop on any failure. Check that each
+branch tracks main and has no edits. Resolve any local changes with their
+owner before pulling. The compiler checkout in ~/src/rattle is independent.
+
+```sh
+press="$HOME/src/firstpair"
+book="$HOME/src/rattle-guide"
+for repo in "$press" "$book"; do
+  git -C "$repo" rev-parse --show-toplevel
+  git -C "$repo" status -sb
+  git -C "$repo" remote -v
+done
+git -C "$press" pull --ff-only
+git -C "$book" pull --ff-only
+cd "$press"
+publishing/scripts/install-toolchain.sh
+git status -sb
+```
+
+The installer upgrades system tools and can change the lockfile and npm
+dependencies. Review, commit and push any intended updates before proceeding.
+For a revision, edit book/original.md or book/dudley.md in the book repository,
+retain attribution and license text, update the appropriate build configuration's
+literal version, and commit and push the reviewed changes. Both builds use
+the same Git revision. The loose Rattle-*.pdf and Rattle-*.epub drafts are
+excluded from publication.
+
+## Build and inspect
+
+```sh
+cd "$book"
+"$press/publishing/scripts/build-library-book.sh" --repo-root "$book"
+"$press/publishing/scripts/build-library-book.sh" --repo-root "$book" --config book.build.dudley.json
+git rev-parse HEAD
+for dir in dist dist-dudley; do
+  head -10 "$dir/VERSION.md"
+  stem=$(awk '/^title_stem:/ {print $2}' "$dir/VERSION.md")
+  pdftotext -f 2 -l 2 "$dir/$stem.pdf" -
+  unzip -tq "$dir/$stem.epub"
+done
+cd "$press"
+npm run check:catalog
+```
+
+Require both build verifiers to pass. Open the PDF and EPUB in each directory.
+Check the image cover first, then the correct title, firstpair.press, version
+and full Git commit. Inspect the cover and headboard at full size, including
+chiefscientist.org. Check the HTML and chapter indexes. The original starts
+with “A guide to Rattle” and Dudley opens in a café.
+
+## Publish one edition at a time
+
+Run the dry run first. Check the shelf, source, full edition, dist directory,
+artwork and versioned iCloud filenames. Run the second line only after review.
+
+```sh
+cd "$press"
+npm run library:publish -- ~/src/rattle-guide --full --version-label "Original Edition" --dry-run
+npm run library:publish -- ~/src/rattle-guide --full --version-label "Original Edition"
+```
+
+Verify the original using the checks below before continuing. On the first
+release even the Dudley dry run needs the original's source map entry.
+Keep both version flags on the Dudley command to protect the base routes.
+
+```sh
+npm run library:publish -- ~/src/rattle-guide/dist-dudley --full --slug rattle-guide --shelf programming --version dudley --version-label "Dudley Edition" --dry-run
+npm run library:publish -- ~/src/rattle-guide/dist-dudley --full --slug rattle-guide --shelf programming --version dudley --version-label "Dudley Edition"
+```
+
+The publisher checks both repositories against their upstreams, stages the
+package, uploads changed objects, records and pushes the manifests, copies
+versioned books to iCloud, runs site checks and deploys. Check the output
+through the live catalog verification.
+
+## Verify each release
+
+```sh
+verify_edition() {
+  local dir="$1" suffix="$2" name ext route
+  name=$(sed -n 's/^kindle_name: //p' "$dir/VERSION.md")
+  for ext in pdf epub; do
+    test -f "$HOME/icloud/books/$name.$ext" &&
+    test ! -L "$HOME/icloud/books/$name.$ext" &&
+    cmp "$dir/$name.$ext" "$HOME/icloud/books/$name.$ext" || return 1
+    curl -fsSL "https://firstpair.org/rattle-guide$suffix/$ext/" |
+      cmp "$dir/$name.$ext" - || return 1
+  done
+  for route in "" chapters/; do
+    curl -fsSL "https://firstpair.org/read/rattle-guide$suffix/$route" -o /dev/null || return 1
+  done
+  git -C "$press" status -sb
+  git -C "$book" status -sb
+}
+verify_edition "$book/dist" ""
+# After the Dudley release also run
+verify_edition "$book/dist-dudley" /dudley
+```
+
+Open [First Pair](https://firstpair.org/) and select Programming. Check each
+tab, its single-page reader, a chapter and the return link. Compare the
+rattle-guide entry in the [live catalog](https://firstpair.org/catalog.json)
+with public/catalog.json, including versions. Both Git trees should be clean
+and synchronized.
+
+If a push or deployment fails, inspect git status and git log first. Preserve
+uploaded Blob references. Review the catalog, both route maps, book-uploads
+manifests and public/rattle-guide before committing any missing metadata.
+Push the scoped commit. If the metadata already reached main, check production
+before retrying deployment from the linked press checkout with
+`vercel deploy --prod --yes`. Repeat verification before another upload.
