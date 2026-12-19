@@ -1032,7 +1032,7 @@ ${catalogEntry.description}
 - [EPUB](${stableDeliverablePath(plan.slug, 'epub')})
 - [Read online](/read/${plan.slug}/)
 - [Chapter reader](/read/${plan.slug}/chapters/)
-${plan.tutorial ? `- [Interactive tutorial](/learn/${plan.slug}/)\n` : ''}
+${catalogEntry.tutorial || plan.tutorial ? `- [Interactive tutorial](/learn/${plan.slug}/)\n` : ''}
 ${vaultLinks}${emacsLinks}${notebookLinks}${versionsReadme(plan, catalogEntry)}
 ${sourceText}`
 }

@@ -8,6 +8,7 @@ How much Rust survives the trip through a compiler that checks proofs? Count the
 - [EPUB](/rattle-eats-rust/epub/)
 - [Read online](/read/rattle-eats-rust/)
 - [Chapter reader](/read/rattle-eats-rust/chapters/)
+- [Interactive tutorial](/learn/rattle-eats-rust/)
 
 
 ## Versions

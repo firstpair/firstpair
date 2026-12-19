@@ -143,3 +143,35 @@ Push the scoped commit. If the metadata already reached main, check production
 before retrying the Git deployment. With an authenticated CLI and a linked
 production checkout, a manual fallback is
 `vercel deploy --prod --yes`. Repeat verification before another upload.
+
+## Dudley editions
+
+Introduce Dudley at the start of the reading text, after the cover and
+publication information. Use the original café portrait from
+[FPILFP Edition 2D](https://github.com/firstpair/fpilfp/blob/734f0db7/book/art/dudley.png).
+Keep it in the book’s source repository. The following commands assume
+the source root and a new destination.
+
+```sh
+mkdir -p cover
+curl -fsSL https://raw.githubusercontent.com/firstpair/fpilfp/734f0db7/book/art/dudley.png -o cover/dudley-cafe.png
+test "$(git hash-object cover/dudley-cafe.png)" = 0fbcc3d064f41aedee632d0de32f16b09864e1ac
+```
+
+Include descriptive alt text, a brief paragraph about the café regular who
+asks for the missing step, and a credit to the original edition. See the
+[portrait and introduction in Rattle Eats Rust](https://github.com/firstpair/rattle-eats-rust/blob/main/book/portrait.md).
+Use a path the manuscript renderer can resolve. A link-rewriting hook
+must preserve local image references. Check the image in the PDF, EPUB,
+single-page reader and the first chapter containing prose. Some books
+give the cover its own chapter file. Follow the table of contents to find
+the opening page and verify that its image URL returns the original PNG.
+
+For [Rattle Eats Rust](https://firstpair.org/books/rattle-eats-rust/), use
+[its release commands](https://github.com/firstpair/rattle-eats-rust/blob/main/FIRSTPAIR.md).
+The interactive introduction goes with the First Edition. Check that
+the staged HTML filenames differ even after case folding. Open both
+[the complete book](https://firstpair.org/read/rattle-eats-rust/) and
+[the interactive introduction](https://firstpair.org/learn/rattle-eats-rust/)
+after releasing the Dudley Edition. Check that the former reaches the
+acknowledgments and the latter responds to the dialect and build controls.
