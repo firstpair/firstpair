@@ -10,6 +10,11 @@ Anthropic’s original guide introduces ownership, contracts and proofs in Rattl
 - [Chapter reader](/read/rattle-guide/chapters/)
 
 
+## Versions
+
+- Original Edition: the links above
+- Dudley Edition: [PDF](/rattle-guide/dudley/pdf/) · [EPUB](/rattle-guide/dudley/epub/) · [Read online](/read/rattle-guide/dudley/) · [Chapter reader](/read/rattle-guide/dudley/chapters/)
+
 
 The source repository owns the manuscript, metadata, version manifest, build
 pipeline, and canonical generated artifacts:

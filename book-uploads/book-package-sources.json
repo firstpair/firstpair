@@ -521,7 +521,18 @@
       "html": "book-uploads/staging/rattle-guide/rattle-guide.html",
       "htmlChapters": "book-uploads/staging/rattle-guide/rattle-guide-chapters",
       "cover": "book-uploads/staging/rattle-guide/rattle-guide-cover.png",
-      "headboard": "book-uploads/staging/rattle-guide/rattle-guide-headboard.png"
+      "headboard": "book-uploads/staging/rattle-guide/rattle-guide-headboard.png",
+      "versions": {
+        "dudley": {
+          "pdf": "book-uploads/staging/rattle-guide/dudley/rattle-guide-dudley.pdf",
+          "epub": "book-uploads/staging/rattle-guide/dudley/rattle-guide-dudley.epub",
+          "html": "book-uploads/staging/rattle-guide/dudley/rattle-guide-dudley.html",
+          "htmlChapters": "book-uploads/staging/rattle-guide/dudley/rattle-guide-dudley-chapters",
+          "label": "Dudley Edition",
+          "cover": "book-uploads/staging/rattle-guide/dudley/rattle-guide-cover.png",
+          "headboard": "book-uploads/staging/rattle-guide/dudley/rattle-guide-headboard.png"
+        }
+      }
     }
   }
 }
