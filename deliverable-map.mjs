@@ -431,9 +431,9 @@ export const deliverableBooks = [
     "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-guide/cover/7a431e9fb4243613-rattle-guide-cover.png",
     "versions": {
       "dudley": {
-        "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-guide/dudley/pdf/4be319deb42298a1-rattle-guide-dudley.pdf",
-        "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-guide/dudley/epub/05b1dc60e6661aeb-rattle-guide-dudley.epub",
-        "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-guide/cover/77dc271b7ed70741-rattle-guide-cover.png"
+        "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-guide/dudley/pdf/16b6a67e5d1a7341-rattle-guide-dudley.pdf",
+        "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-guide/dudley/epub/4b1291391244e235-rattle-guide-dudley.epub",
+        "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-guide/dudley/cover/20610d9a82ffffd7-rattle-guide-cover.png"
       }
     }
   },

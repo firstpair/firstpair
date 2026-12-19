@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T03:49:07.913Z",
+  "updatedAt": "2026-12-19T07:10:33.170Z",
   "books": {
     "typesec": {
       "updatedAt": "2026-07-15T08:19:45.316Z",
@@ -26575,25 +26575,25 @@
       }
     },
     "rattle-guide/dudley": {
-      "updatedAt": "2026-12-19T03:49:07.913Z",
+      "updatedAt": "2026-12-19T07:10:33.170Z",
       "dryRun": false,
       "units": {
         "pdf": {
           "kind": "pdf",
           "localPath": "book-uploads/staging/rattle-guide/dudley/rattle-guide-dudley.pdf",
-          "sha256": "4be319deb42298a1c05ff91e227ea9472e108ae6e01a091947ede2d2480b6665",
-          "size": 2577133,
-          "pathname": "books/rattle-guide/dudley/pdf/4be319deb42298a1-rattle-guide-dudley.pdf",
-          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-guide/dudley/pdf/4be319deb42298a1-rattle-guide-dudley.pdf",
+          "sha256": "16b6a67e5d1a7341ffbb2f85e87e7fe7da0e5c512ab55d872f34864c06fcdd08",
+          "size": 2583786,
+          "pathname": "books/rattle-guide/dudley/pdf/16b6a67e5d1a7341-rattle-guide-dudley.pdf",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-guide/dudley/pdf/16b6a67e5d1a7341-rattle-guide-dudley.pdf",
           "skipped": false
         },
         "epub": {
           "kind": "epub",
           "localPath": "book-uploads/staging/rattle-guide/dudley/rattle-guide-dudley.epub",
-          "sha256": "05b1dc60e6661aebefbc42056f8d0fc9fb7725f14d2de8ee97778318095a6547",
-          "size": 2847678,
-          "pathname": "books/rattle-guide/dudley/epub/05b1dc60e6661aeb-rattle-guide-dudley.epub",
-          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-guide/dudley/epub/05b1dc60e6661aeb-rattle-guide-dudley.epub",
+          "sha256": "4b1291391244e235878907be8675d1209749ebfaf86983dce533cb0da6d513d4",
+          "size": 2932916,
+          "pathname": "books/rattle-guide/dudley/epub/4b1291391244e235-rattle-guide-dudley.epub",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-guide/dudley/epub/4b1291391244e235-rattle-guide-dudley.epub",
           "skipped": false
         },
         "html": {
@@ -26603,16 +26603,16 @@
           "size": 2869930,
           "pathname": "books/rattle-guide/dudley/html/127ff3d3988c24b6-rattle-guide-dudley.html",
           "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-guide/dudley/html/127ff3d3988c24b6-rattle-guide-dudley.html",
-          "skipped": false
+          "skipped": true
         },
         "cover": {
           "kind": "cover",
           "localPath": "book-uploads/staging/rattle-guide/dudley/rattle-guide-cover.png",
-          "sha256": "77dc271b7ed707410117acb18d3c0fa46ac7496a6d8802ff467ab0763bd94e16",
-          "size": 963531,
-          "pathname": "books/rattle-guide/cover/77dc271b7ed70741-rattle-guide-cover.png",
-          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-guide/cover/77dc271b7ed70741-rattle-guide-cover.png",
-          "skipped": true
+          "sha256": "20610d9a82ffffd700c0ad7da58f0420d96c671f87603c27faa3cd65ce21e156",
+          "size": 1057928,
+          "pathname": "books/rattle-guide/dudley/cover/20610d9a82ffffd7-rattle-guide-cover.png",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-guide/dudley/cover/20610d9a82ffffd7-rattle-guide-cover.png",
+          "skipped": false
         },
         "headboard": {
           "kind": "headboard",
@@ -26629,7 +26629,7 @@
           "sha256": "2670c4950f910fec38cb32a2cb962fc75400fe97c70ea453847de5996a84ee73",
           "pathnamePrefix": "books/rattle-guide/dudley/chapters/2670c4950f910fec",
           "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-guide/dudley/chapters/2670c4950f910fec/index.html",
-          "skipped": false,
+          "skipped": true,
           "files": [
             {
               "localPath": "book-uploads/staging/rattle-guide/dudley/rattle-guide-dudley-chapters/assets/45614d8a9f22-dudley-cafe.png",
@@ -31342,6 +31342,21 @@
       "pathname": "books/rattle-guide/dudley/html/127ff3d3988c24b6-rattle-guide-dudley.html",
       "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-guide/dudley/html/127ff3d3988c24b6-rattle-guide-dudley.html",
       "size": 2869930
+    },
+    "16b6a67e5d1a7341ffbb2f85e87e7fe7da0e5c512ab55d872f34864c06fcdd08:2583786": {
+      "pathname": "books/rattle-guide/dudley/pdf/16b6a67e5d1a7341-rattle-guide-dudley.pdf",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-guide/dudley/pdf/16b6a67e5d1a7341-rattle-guide-dudley.pdf",
+      "size": 2583786
+    },
+    "4b1291391244e235878907be8675d1209749ebfaf86983dce533cb0da6d513d4:2932916": {
+      "pathname": "books/rattle-guide/dudley/epub/4b1291391244e235-rattle-guide-dudley.epub",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-guide/dudley/epub/4b1291391244e235-rattle-guide-dudley.epub",
+      "size": 2932916
+    },
+    "20610d9a82ffffd700c0ad7da58f0420d96c671f87603c27faa3cd65ce21e156:1057928": {
+      "pathname": "books/rattle-guide/dudley/cover/20610d9a82ffffd7-rattle-guide-cover.png",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-guide/dudley/cover/20610d9a82ffffd7-rattle-guide-cover.png",
+      "size": 1057928
     }
   },
   "chapterPackages": {
