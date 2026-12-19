@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T02:35:55.628Z",
+  "updatedAt": "2026-12-19T03:33:20.817Z",
   "books": {
     "typesec": {
       "updatedAt": "2026-07-15T08:19:45.316Z",
@@ -26424,25 +26424,25 @@
       }
     },
     "rattle-guide": {
-      "updatedAt": "2026-12-19T01:38:30.012Z",
+      "updatedAt": "2026-12-19T03:33:20.817Z",
       "dryRun": false,
       "units": {
         "pdf": {
           "kind": "pdf",
           "localPath": "book-uploads/staging/rattle-guide/rattle-guide.pdf",
-          "sha256": "233f8c5e7ab0711f40d7d55ce56c309b5d27d4920ab4f6a31c8d041bb6a7171e",
-          "size": 891777,
-          "pathname": "books/rattle-guide/pdf/233f8c5e7ab0711f-rattle-guide.pdf",
-          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-guide/pdf/233f8c5e7ab0711f-rattle-guide.pdf",
+          "sha256": "d05b96b307a39af808686758ae65d762750189c0865aa200ca9159970ba9dc54",
+          "size": 2066634,
+          "pathname": "books/rattle-guide/pdf/d05b96b307a39af8-rattle-guide.pdf",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-guide/pdf/d05b96b307a39af8-rattle-guide.pdf",
           "skipped": false
         },
         "epub": {
           "kind": "epub",
           "localPath": "book-uploads/staging/rattle-guide/rattle-guide.epub",
-          "sha256": "f2caf3ed24a800865d7fb88a4ebdd77ae594129e22a9453590c7d6d31ba5de54",
-          "size": 963217,
-          "pathname": "books/rattle-guide/epub/f2caf3ed24a80086-rattle-guide.epub",
-          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-guide/epub/f2caf3ed24a80086-rattle-guide.epub",
+          "sha256": "d9fa317030aa0d8c5c24fe9eafea0866ea3fa6c63e916a76f72820a8fea862d5",
+          "size": 1561978,
+          "pathname": "books/rattle-guide/epub/d9fa317030aa0d8c-rattle-guide.epub",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-guide/epub/d9fa317030aa0d8c-rattle-guide.epub",
           "skipped": false
         },
         "html": {
@@ -26452,15 +26452,15 @@
           "size": 45303,
           "pathname": "books/rattle-guide/html/610527017d9f46f5-rattle-guide.html",
           "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-guide/html/610527017d9f46f5-rattle-guide.html",
-          "skipped": false
+          "skipped": true
         },
         "cover": {
           "kind": "cover",
           "localPath": "book-uploads/staging/rattle-guide/rattle-guide-cover.png",
-          "sha256": "77dc271b7ed707410117acb18d3c0fa46ac7496a6d8802ff467ab0763bd94e16",
-          "size": 963531,
-          "pathname": "books/rattle-guide/cover/77dc271b7ed70741-rattle-guide-cover.png",
-          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-guide/cover/77dc271b7ed70741-rattle-guide-cover.png",
+          "sha256": "7a431e9fb42436137a9a437d126121b58189176cb7afa1e7908cb0d2ebf0f5b0",
+          "size": 1673827,
+          "pathname": "books/rattle-guide/cover/7a431e9fb4243613-rattle-guide-cover.png",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-guide/cover/7a431e9fb4243613-rattle-guide-cover.png",
           "skipped": false
         },
         "headboard": {
@@ -26470,7 +26470,7 @@
           "size": 597641,
           "pathname": "books/rattle-guide/headboard/a8f86d902975180c-rattle-guide-headboard.png",
           "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-guide/headboard/a8f86d902975180c-rattle-guide-headboard.png",
-          "skipped": false
+          "skipped": true
         },
         "htmlChapters": {
           "kind": "htmlChapters",
@@ -26478,7 +26478,7 @@
           "sha256": "c6b25d6e9b2e3f81ff07f2ab428aa701d041f530642fe0e667caf036f8870696",
           "pathnamePrefix": "books/rattle-guide/chapters/c6b25d6e9b2e3f81",
           "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-guide/chapters/c6b25d6e9b2e3f81/index.html",
-          "skipped": false,
+          "skipped": true,
           "files": [
             {
               "localPath": "book-uploads/staging/rattle-guide/rattle-guide-chapters/chapter-001.html",
@@ -31220,6 +31220,21 @@
       "pathname": "books/rattle-eats-rust/dudley/cover/b8f85d694342b63f-rattle-eats-rust-cover.png",
       "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/dudley/cover/b8f85d694342b63f-rattle-eats-rust-cover.png",
       "size": 1860185
+    },
+    "d05b96b307a39af808686758ae65d762750189c0865aa200ca9159970ba9dc54:2066634": {
+      "pathname": "books/rattle-guide/pdf/d05b96b307a39af8-rattle-guide.pdf",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-guide/pdf/d05b96b307a39af8-rattle-guide.pdf",
+      "size": 2066634
+    },
+    "d9fa317030aa0d8c5c24fe9eafea0866ea3fa6c63e916a76f72820a8fea862d5:1561978": {
+      "pathname": "books/rattle-guide/epub/d9fa317030aa0d8c-rattle-guide.epub",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-guide/epub/d9fa317030aa0d8c-rattle-guide.epub",
+      "size": 1561978
+    },
+    "7a431e9fb42436137a9a437d126121b58189176cb7afa1e7908cb0d2ebf0f5b0:1673827": {
+      "pathname": "books/rattle-guide/cover/7a431e9fb4243613-rattle-guide-cover.png",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-guide/cover/7a431e9fb4243613-rattle-guide-cover.png",
+      "size": 1673827
     }
   },
   "chapterPackages": {

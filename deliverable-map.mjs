@@ -426,9 +426,9 @@ export const deliverableBooks = [
   {
     "slug": "rattle-guide",
     "title": "The Rattle Guide",
-    "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-guide/pdf/233f8c5e7ab0711f-rattle-guide.pdf",
-    "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-guide/epub/f2caf3ed24a80086-rattle-guide.epub",
-    "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-guide/cover/77dc271b7ed70741-rattle-guide-cover.png",
+    "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-guide/pdf/d05b96b307a39af8-rattle-guide.pdf",
+    "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-guide/epub/d9fa317030aa0d8c-rattle-guide.epub",
+    "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-guide/cover/7a431e9fb4243613-rattle-guide-cover.png",
     "versions": {
       "dudley": {
         "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-guide/dudley/pdf/1d7cc8dd2cc14eca-rattle-guide-dudley.pdf",
