@@ -34,7 +34,7 @@ git status -sb
 
 The installer upgrades system tools and can change the lockfile and npm
 dependencies. Review, commit and push any intended updates before proceeding.
-For a revision, edit book/original.md or book/dudley.md in the book repository,
+For a revision, edit book/original.md or the Dudley opening in book/dudley.md and its scenes in book/conversations.md,
 retain attribution and license text, update the appropriate build configuration's
 literal version, and commit and push the reviewed changes. Both builds use
 the same Git revision. The loose Rattle-*.pdf and Rattle-*.epub drafts are
@@ -46,6 +46,7 @@ excluded from publication.
 cd "$book"
 "$press/publishing/scripts/build-library-book.sh" --repo-root "$book"
 "$press/publishing/scripts/build-library-book.sh" --repo-root "$book" --config book.build.dudley.json
+cp metadata.dudley.yaml dist-dudley/metadata.yaml
 git rev-parse HEAD
 for dir in dist dist-dudley; do
   head -10 "$dir/VERSION.md"
@@ -82,6 +83,12 @@ Keep both version flags on the Dudley command to protect the base routes.
 npm run library:publish -- ~/src/rattle-guide/dist-dudley --full --slug rattle-guide --shelf programming --version dudley --version-label "Dudley Edition" --dry-run
 npm run library:publish -- ~/src/rattle-guide/dist-dudley --full --slug rattle-guide --shelf programming --version dudley --version-label "Dudley Edition" --no-deploy
 ```
+
+The Dudley build inserts the conversations throughout the complete original
+and checks that all original paragraphs remain in order. Copying its metadata
+into dist-dudley selects the correct art during publication. Confirm that the
+dry runs select rattle-guide-cover-team.png for Original and rattle-cover.png
+for Dudley.
 
 The publisher checks both repositories against their upstreams, stages the
 package, uploads changed objects, records and pushes the manifests, copies
