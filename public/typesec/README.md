@@ -1,6 +1,6 @@
 # TypeSec
 
-Type-Level Security for Agentic AI, delivered as stable public PDF, EPUB, and hosted web readers.
+Can an agent learn a secret from an empty search? Write capabilities and disclosure rules in Rust and OxCaml. Run a Vox vault, test its visible results and compare two proofs of the same policy.
 
 ## Current Public Editions
 

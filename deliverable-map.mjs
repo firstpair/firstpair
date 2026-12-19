@@ -63,8 +63,8 @@ export const deliverableBooks = [
   {
     "slug": "typesec",
     "title": "TypeSec",
-    "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/typesec/pdf/8ed98e4de5d0e0ee-typesec.pdf",
-    "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/typesec/epub/e0036e0c6988d707-typesec.epub",
+    "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/typesec/pdf/9090965e49c9909f-typesec.pdf",
+    "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/typesec/epub/f94125f8a16ebe6d-typesec.epub",
     "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/typesec/cover/6f32ffe53a48c2e0-typesec-cover.png"
   },
   {
