@@ -823,6 +823,7 @@ print("fixture source-owned vault validation passed")
     assert.match(responseHeaders.get('content-type'), /text\/html/)
     assert.match(response.body, /firstpair-library-link/)
     assert.match(response.body, /First Pair Library/)
+    assert.match(response.body, /:where\(p > img:only-child:not\(\[width\]\):not\(\[height\]\)\)\s*\{\s*max-width: 100%;/)
     assert.match(response.body, /@media \(max-width: 640px\)/)
     assert.match(response.body, /position: static/)
   } finally {

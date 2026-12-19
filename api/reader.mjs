@@ -12,7 +12,14 @@ const hopByHopHeaders = new Set([
   'transfer-encoding',
   'upgrade',
 ])
-const libraryLinkStyle = `<style id="firstpair-library-link-style">
+const readerStyle = `<style id="firstpair-library-link-style">
+/* Pandoc can embed a diagram at its full pixel width. Leave author sizing in charge. */
+@media screen {
+  :where(p > img:only-child:not([width]):not([height])) {
+    max-width: 100%;
+    height: auto;
+  }
+}
 .firstpair-library-link {
   position: fixed;
   top: 12px;
@@ -170,10 +177,10 @@ function injectLibraryLink(html) {
     return html
   }
 
-  let nextHtml = html.replace(/<\/head\s*>/i, `${libraryLinkStyle}\n</head>`)
+  let nextHtml = html.replace(/<\/head\s*>/i, `${readerStyle}\n</head>`)
 
   if (nextHtml === html) {
-    nextHtml = `${libraryLinkStyle}\n${nextHtml}`
+    nextHtml = `${readerStyle}\n${nextHtml}`
   }
 
   const withBodyLink = nextHtml.replace(/<body\b([^>]*)>/i, `<body$1>\n${libraryLink}`)
