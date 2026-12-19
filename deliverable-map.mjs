@@ -445,8 +445,8 @@ export const deliverableBooks = [
     "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/cover/4c5cdd799181da10-rattle-eats-rust-cover.png",
     "versions": {
       "dudley": {
-        "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/dudley/pdf/b4814b997760c1da-rattle-eats-rust-dudley.pdf",
-        "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/dudley/epub/519571e885aae6cc-rattle-eats-rust-dudley.epub",
+        "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/dudley/pdf/c8c9b57928ee6b1b-rattle-eats-rust-dudley.pdf",
+        "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/dudley/epub/cf142fb7fddff3f7-rattle-eats-rust-dudley.epub",
         "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/dudley/cover/b8f85d694342b63f-rattle-eats-rust-cover.png"
       }
     }

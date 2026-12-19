@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T03:46:58.386Z",
+  "updatedAt": "2026-12-19T03:47:53.867Z",
   "books": {
     "typesec": {
       "updatedAt": "2026-07-15T08:19:45.316Z",
@@ -26904,25 +26904,25 @@
       }
     },
     "rattle-eats-rust/dudley": {
-      "updatedAt": "2026-12-19T02:35:55.628Z",
+      "updatedAt": "2026-12-19T03:47:53.867Z",
       "dryRun": false,
       "units": {
         "pdf": {
           "kind": "pdf",
           "localPath": "book-uploads/staging/rattle-eats-rust/dudley/rattle-eats-rust-dudley.pdf",
-          "sha256": "b4814b997760c1da678c1331c99b2ad7e73956bb349c838824f57ccd100f8703",
-          "size": 3901440,
-          "pathname": "books/rattle-eats-rust/dudley/pdf/b4814b997760c1da-rattle-eats-rust-dudley.pdf",
-          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/dudley/pdf/b4814b997760c1da-rattle-eats-rust-dudley.pdf",
+          "sha256": "c8c9b57928ee6b1b4ddbdf9dcf49a266d8bd04a7c19780c28e7b726aa0d9626c",
+          "size": 3901529,
+          "pathname": "books/rattle-eats-rust/dudley/pdf/c8c9b57928ee6b1b-rattle-eats-rust-dudley.pdf",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/dudley/pdf/c8c9b57928ee6b1b-rattle-eats-rust-dudley.pdf",
           "skipped": false
         },
         "epub": {
           "kind": "epub",
           "localPath": "book-uploads/staging/rattle-eats-rust/dudley/rattle-eats-rust-dudley.epub",
-          "sha256": "519571e885aae6cc75c14509f43cdee7bd6ea785488227d96ca6a6b8de85913a",
-          "size": 3784892,
-          "pathname": "books/rattle-eats-rust/dudley/epub/519571e885aae6cc-rattle-eats-rust-dudley.epub",
-          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/dudley/epub/519571e885aae6cc-rattle-eats-rust-dudley.epub",
+          "sha256": "cf142fb7fddff3f7af8d7810abbea3beb28c093500d4ef3464783ebce8dfdfe6",
+          "size": 3785281,
+          "pathname": "books/rattle-eats-rust/dudley/epub/cf142fb7fddff3f7-rattle-eats-rust-dudley.epub",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/dudley/epub/cf142fb7fddff3f7-rattle-eats-rust-dudley.epub",
           "skipped": false
         },
         "html": {
@@ -26932,7 +26932,7 @@
           "size": 5387933,
           "pathname": "books/rattle-eats-rust/dudley/html/b6bcb2fff48889f3-rattle-eats-rust-dudley.html",
           "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/dudley/html/b6bcb2fff48889f3-rattle-eats-rust-dudley.html",
-          "skipped": false
+          "skipped": true
         },
         "cover": {
           "kind": "cover",
@@ -26941,7 +26941,7 @@
           "size": 1860185,
           "pathname": "books/rattle-eats-rust/dudley/cover/b8f85d694342b63f-rattle-eats-rust-cover.png",
           "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/dudley/cover/b8f85d694342b63f-rattle-eats-rust-cover.png",
-          "skipped": false
+          "skipped": true
         },
         "headboard": {
           "kind": "headboard",
@@ -26958,7 +26958,7 @@
           "sha256": "7c8f8932f928fff38b436e63346284ff6085b5a115d30ab49935362e3a30a943",
           "pathnamePrefix": "books/rattle-eats-rust/dudley/chapters/7c8f8932f928fff3",
           "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/dudley/chapters/7c8f8932f928fff3/index.html",
-          "skipped": false,
+          "skipped": true,
           "files": [
             {
               "localPath": "book-uploads/staging/rattle-eats-rust/dudley/rattle-eats-rust-dudley-chapters/book.css",
@@ -31245,6 +31245,16 @@
       "pathname": "books/rattle-eats-rust/epub/f779d249cd557048-rattle-eats-rust.epub",
       "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/epub/f779d249cd557048-rattle-eats-rust.epub",
       "size": 1903321
+    },
+    "c8c9b57928ee6b1b4ddbdf9dcf49a266d8bd04a7c19780c28e7b726aa0d9626c:3901529": {
+      "pathname": "books/rattle-eats-rust/dudley/pdf/c8c9b57928ee6b1b-rattle-eats-rust-dudley.pdf",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/dudley/pdf/c8c9b57928ee6b1b-rattle-eats-rust-dudley.pdf",
+      "size": 3901529
+    },
+    "cf142fb7fddff3f7af8d7810abbea3beb28c093500d4ef3464783ebce8dfdfe6:3785281": {
+      "pathname": "books/rattle-eats-rust/dudley/epub/cf142fb7fddff3f7-rattle-eats-rust-dudley.epub",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/dudley/epub/cf142fb7fddff3f7-rattle-eats-rust-dudley.epub",
+      "size": 3785281
     }
   },
   "chapterPackages": {
