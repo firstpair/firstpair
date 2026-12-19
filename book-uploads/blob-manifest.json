@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T20:49:42.700Z",
+  "updatedAt": "2026-12-19T01:38:30.012Z",
   "books": {
     "typesec": {
       "updatedAt": "2026-07-15T08:19:45.316Z",
@@ -26413,6 +26413,157 @@
           ]
         }
       }
+    },
+    "rattle-guide": {
+      "updatedAt": "2026-12-19T01:38:30.012Z",
+      "dryRun": false,
+      "units": {
+        "pdf": {
+          "kind": "pdf",
+          "localPath": "book-uploads/staging/rattle-guide/rattle-guide.pdf",
+          "sha256": "233f8c5e7ab0711f40d7d55ce56c309b5d27d4920ab4f6a31c8d041bb6a7171e",
+          "size": 891777,
+          "pathname": "books/rattle-guide/pdf/233f8c5e7ab0711f-rattle-guide.pdf",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-guide/pdf/233f8c5e7ab0711f-rattle-guide.pdf",
+          "skipped": false
+        },
+        "epub": {
+          "kind": "epub",
+          "localPath": "book-uploads/staging/rattle-guide/rattle-guide.epub",
+          "sha256": "f2caf3ed24a800865d7fb88a4ebdd77ae594129e22a9453590c7d6d31ba5de54",
+          "size": 963217,
+          "pathname": "books/rattle-guide/epub/f2caf3ed24a80086-rattle-guide.epub",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-guide/epub/f2caf3ed24a80086-rattle-guide.epub",
+          "skipped": false
+        },
+        "html": {
+          "kind": "html",
+          "localPath": "book-uploads/staging/rattle-guide/rattle-guide.html",
+          "sha256": "610527017d9f46f5c23f3c861a0a4c500808ebaabe5a3dfdcb80244f044226aa",
+          "size": 45303,
+          "pathname": "books/rattle-guide/html/610527017d9f46f5-rattle-guide.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-guide/html/610527017d9f46f5-rattle-guide.html",
+          "skipped": false
+        },
+        "cover": {
+          "kind": "cover",
+          "localPath": "book-uploads/staging/rattle-guide/rattle-guide-cover.png",
+          "sha256": "77dc271b7ed707410117acb18d3c0fa46ac7496a6d8802ff467ab0763bd94e16",
+          "size": 963531,
+          "pathname": "books/rattle-guide/cover/77dc271b7ed70741-rattle-guide-cover.png",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-guide/cover/77dc271b7ed70741-rattle-guide-cover.png",
+          "skipped": false
+        },
+        "headboard": {
+          "kind": "headboard",
+          "localPath": "book-uploads/staging/rattle-guide/rattle-guide-headboard.png",
+          "sha256": "a8f86d902975180cf7ac3b5480d60d11786fc3f3cb80cd26cfc16663b33dd281",
+          "size": 597641,
+          "pathname": "books/rattle-guide/headboard/a8f86d902975180c-rattle-guide-headboard.png",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-guide/headboard/a8f86d902975180c-rattle-guide-headboard.png",
+          "skipped": false
+        },
+        "htmlChapters": {
+          "kind": "htmlChapters",
+          "localPath": "book-uploads/staging/rattle-guide/rattle-guide-chapters",
+          "sha256": "c6b25d6e9b2e3f81ff07f2ab428aa701d041f530642fe0e667caf036f8870696",
+          "pathnamePrefix": "books/rattle-guide/chapters/c6b25d6e9b2e3f81",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-guide/chapters/c6b25d6e9b2e3f81/index.html",
+          "skipped": false,
+          "files": [
+            {
+              "localPath": "book-uploads/staging/rattle-guide/rattle-guide-chapters/chapter-001.html",
+              "relativePath": "chapter-001.html",
+              "sha256": "e285c80adfe4fb1cf01b23d77f91f94a5e064844022bce85e5c99e1155a6e65a",
+              "size": 6279,
+              "pathname": "books/rattle-guide/chapters/c6b25d6e9b2e3f81/chapter-001.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-guide/chapters/c6b25d6e9b2e3f81/chapter-001.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/rattle-guide/rattle-guide-chapters/chapter-002.html",
+              "relativePath": "chapter-002.html",
+              "sha256": "5356437d7699ab819d62909f45ebc134048de0c1d087cf659d1eaadbcc6334c4",
+              "size": 8322,
+              "pathname": "books/rattle-guide/chapters/c6b25d6e9b2e3f81/chapter-002.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-guide/chapters/c6b25d6e9b2e3f81/chapter-002.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/rattle-guide/rattle-guide-chapters/chapter-003.html",
+              "relativePath": "chapter-003.html",
+              "sha256": "4380ee1b1fd60d06cda5006417a466a8ecab504b675e14dca6ee5a31c47a5357",
+              "size": 6591,
+              "pathname": "books/rattle-guide/chapters/c6b25d6e9b2e3f81/chapter-003.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-guide/chapters/c6b25d6e9b2e3f81/chapter-003.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/rattle-guide/rattle-guide-chapters/chapter-004.html",
+              "relativePath": "chapter-004.html",
+              "sha256": "05877342b2b5e52fb0bc0d500e88868f445b9b55a2a2a174baa5992393b0b678",
+              "size": 13065,
+              "pathname": "books/rattle-guide/chapters/c6b25d6e9b2e3f81/chapter-004.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-guide/chapters/c6b25d6e9b2e3f81/chapter-004.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/rattle-guide/rattle-guide-chapters/chapter-005.html",
+              "relativePath": "chapter-005.html",
+              "sha256": "79c97a9b5b05188aadf00f28cef3228c50ec77980573e441ba71867574facbd3",
+              "size": 10278,
+              "pathname": "books/rattle-guide/chapters/c6b25d6e9b2e3f81/chapter-005.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-guide/chapters/c6b25d6e9b2e3f81/chapter-005.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/rattle-guide/rattle-guide-chapters/chapter-006.html",
+              "relativePath": "chapter-006.html",
+              "sha256": "e17fbeb05e0d88f2f5b4646a757e80002022a746e756eef3c0fd32dc9913ca7a",
+              "size": 14477,
+              "pathname": "books/rattle-guide/chapters/c6b25d6e9b2e3f81/chapter-006.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-guide/chapters/c6b25d6e9b2e3f81/chapter-006.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/rattle-guide/rattle-guide-chapters/chapter-007.html",
+              "relativePath": "chapter-007.html",
+              "sha256": "991a7be74e62744d264effa11210c4a330bae0e55def50466b90dad4f25dc13e",
+              "size": 7656,
+              "pathname": "books/rattle-guide/chapters/c6b25d6e9b2e3f81/chapter-007.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-guide/chapters/c6b25d6e9b2e3f81/chapter-007.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/rattle-guide/rattle-guide-chapters/chapter-008.html",
+              "relativePath": "chapter-008.html",
+              "sha256": "fe1209a8cd5b99f8120dd535299553ceceb48ce2e2d9f383b646fe40592cffc1",
+              "size": 16297,
+              "pathname": "books/rattle-guide/chapters/c6b25d6e9b2e3f81/chapter-008.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-guide/chapters/c6b25d6e9b2e3f81/chapter-008.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/rattle-guide/rattle-guide-chapters/index.html",
+              "relativePath": "index.html",
+              "sha256": "27ac3b380fa07acaa0e20c35dd749ecacc0c32592c19b1e3813f62fa15597aeb",
+              "size": 6404,
+              "pathname": "books/rattle-guide/chapters/c6b25d6e9b2e3f81/index.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-guide/chapters/c6b25d6e9b2e3f81/index.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/rattle-guide/rattle-guide-chapters/sitemap.json",
+              "relativePath": "sitemap.json",
+              "sha256": "2f76a9f1c38c9e75d93ba1bbef17a669c0e8203f72d840b57e6219a80ec8b3a3",
+              "size": 3038,
+              "pathname": "books/rattle-guide/chapters/c6b25d6e9b2e3f81/sitemap.json",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-guide/chapters/c6b25d6e9b2e3f81/sitemap.json",
+              "skipped": false
+            }
+          ]
+        }
+      }
     }
   },
   "objects": {
@@ -30415,6 +30566,31 @@
       "pathname": "books/vermod/headboard/e46eb1bd539e905b-vermod-headboard.png",
       "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vermod/headboard/e46eb1bd539e905b-vermod-headboard.png",
       "size": 2784191
+    },
+    "233f8c5e7ab0711f40d7d55ce56c309b5d27d4920ab4f6a31c8d041bb6a7171e:891777": {
+      "pathname": "books/rattle-guide/pdf/233f8c5e7ab0711f-rattle-guide.pdf",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-guide/pdf/233f8c5e7ab0711f-rattle-guide.pdf",
+      "size": 891777
+    },
+    "f2caf3ed24a800865d7fb88a4ebdd77ae594129e22a9453590c7d6d31ba5de54:963217": {
+      "pathname": "books/rattle-guide/epub/f2caf3ed24a80086-rattle-guide.epub",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-guide/epub/f2caf3ed24a80086-rattle-guide.epub",
+      "size": 963217
+    },
+    "610527017d9f46f5c23f3c861a0a4c500808ebaabe5a3dfdcb80244f044226aa:45303": {
+      "pathname": "books/rattle-guide/html/610527017d9f46f5-rattle-guide.html",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-guide/html/610527017d9f46f5-rattle-guide.html",
+      "size": 45303
+    },
+    "77dc271b7ed707410117acb18d3c0fa46ac7496a6d8802ff467ab0763bd94e16:963531": {
+      "pathname": "books/rattle-guide/cover/77dc271b7ed70741-rattle-guide-cover.png",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-guide/cover/77dc271b7ed70741-rattle-guide-cover.png",
+      "size": 963531
+    },
+    "a8f86d902975180cf7ac3b5480d60d11786fc3f3cb80cd26cfc16663b33dd281:597641": {
+      "pathname": "books/rattle-guide/headboard/a8f86d902975180c-rattle-guide-headboard.png",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-guide/headboard/a8f86d902975180c-rattle-guide-headboard.png",
+      "size": 597641
     }
   },
   "chapterPackages": {
@@ -88074,6 +88250,102 @@
           "size": 3789,
           "pathname": "books/vermod/chapters/ea1fb1e6c8f13c9f/sitemap.json",
           "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vermod/chapters/ea1fb1e6c8f13c9f/sitemap.json",
+          "skipped": false
+        }
+      ]
+    },
+    "c6b25d6e9b2e3f81ff07f2ab428aa701d041f530642fe0e667caf036f8870696": {
+      "pathnamePrefix": "books/rattle-guide/chapters/c6b25d6e9b2e3f81",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-guide/chapters/c6b25d6e9b2e3f81/index.html",
+      "files": [
+        {
+          "localPath": "book-uploads/staging/rattle-guide/rattle-guide-chapters/chapter-001.html",
+          "relativePath": "chapter-001.html",
+          "sha256": "e285c80adfe4fb1cf01b23d77f91f94a5e064844022bce85e5c99e1155a6e65a",
+          "size": 6279,
+          "pathname": "books/rattle-guide/chapters/c6b25d6e9b2e3f81/chapter-001.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-guide/chapters/c6b25d6e9b2e3f81/chapter-001.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/rattle-guide/rattle-guide-chapters/chapter-002.html",
+          "relativePath": "chapter-002.html",
+          "sha256": "5356437d7699ab819d62909f45ebc134048de0c1d087cf659d1eaadbcc6334c4",
+          "size": 8322,
+          "pathname": "books/rattle-guide/chapters/c6b25d6e9b2e3f81/chapter-002.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-guide/chapters/c6b25d6e9b2e3f81/chapter-002.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/rattle-guide/rattle-guide-chapters/chapter-003.html",
+          "relativePath": "chapter-003.html",
+          "sha256": "4380ee1b1fd60d06cda5006417a466a8ecab504b675e14dca6ee5a31c47a5357",
+          "size": 6591,
+          "pathname": "books/rattle-guide/chapters/c6b25d6e9b2e3f81/chapter-003.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-guide/chapters/c6b25d6e9b2e3f81/chapter-003.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/rattle-guide/rattle-guide-chapters/chapter-004.html",
+          "relativePath": "chapter-004.html",
+          "sha256": "05877342b2b5e52fb0bc0d500e88868f445b9b55a2a2a174baa5992393b0b678",
+          "size": 13065,
+          "pathname": "books/rattle-guide/chapters/c6b25d6e9b2e3f81/chapter-004.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-guide/chapters/c6b25d6e9b2e3f81/chapter-004.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/rattle-guide/rattle-guide-chapters/chapter-005.html",
+          "relativePath": "chapter-005.html",
+          "sha256": "79c97a9b5b05188aadf00f28cef3228c50ec77980573e441ba71867574facbd3",
+          "size": 10278,
+          "pathname": "books/rattle-guide/chapters/c6b25d6e9b2e3f81/chapter-005.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-guide/chapters/c6b25d6e9b2e3f81/chapter-005.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/rattle-guide/rattle-guide-chapters/chapter-006.html",
+          "relativePath": "chapter-006.html",
+          "sha256": "e17fbeb05e0d88f2f5b4646a757e80002022a746e756eef3c0fd32dc9913ca7a",
+          "size": 14477,
+          "pathname": "books/rattle-guide/chapters/c6b25d6e9b2e3f81/chapter-006.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-guide/chapters/c6b25d6e9b2e3f81/chapter-006.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/rattle-guide/rattle-guide-chapters/chapter-007.html",
+          "relativePath": "chapter-007.html",
+          "sha256": "991a7be74e62744d264effa11210c4a330bae0e55def50466b90dad4f25dc13e",
+          "size": 7656,
+          "pathname": "books/rattle-guide/chapters/c6b25d6e9b2e3f81/chapter-007.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-guide/chapters/c6b25d6e9b2e3f81/chapter-007.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/rattle-guide/rattle-guide-chapters/chapter-008.html",
+          "relativePath": "chapter-008.html",
+          "sha256": "fe1209a8cd5b99f8120dd535299553ceceb48ce2e2d9f383b646fe40592cffc1",
+          "size": 16297,
+          "pathname": "books/rattle-guide/chapters/c6b25d6e9b2e3f81/chapter-008.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-guide/chapters/c6b25d6e9b2e3f81/chapter-008.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/rattle-guide/rattle-guide-chapters/index.html",
+          "relativePath": "index.html",
+          "sha256": "27ac3b380fa07acaa0e20c35dd749ecacc0c32592c19b1e3813f62fa15597aeb",
+          "size": 6404,
+          "pathname": "books/rattle-guide/chapters/c6b25d6e9b2e3f81/index.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-guide/chapters/c6b25d6e9b2e3f81/index.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/rattle-guide/rattle-guide-chapters/sitemap.json",
+          "relativePath": "sitemap.json",
+          "sha256": "2f76a9f1c38c9e75d93ba1bbef17a669c0e8203f72d840b57e6219a80ec8b3a3",
+          "size": 3038,
+          "pathname": "books/rattle-guide/chapters/c6b25d6e9b2e3f81/sitemap.json",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-guide/chapters/c6b25d6e9b2e3f81/sitemap.json",
           "skipped": false
         }
       ]

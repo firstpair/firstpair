@@ -422,5 +422,12 @@ export const deliverableBooks = [
     "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vermod/pdf/e14efdcae3641f7f-vermod.pdf",
     "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vermod/epub/19b97e3d017b35c6-vermod.epub",
     "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vermod/cover/d2f380b6b781c4da-vermod-cover.png"
+  },
+  {
+    "slug": "rattle-guide",
+    "title": "The Rattle Guide",
+    "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-guide/pdf/233f8c5e7ab0711f-rattle-guide.pdf",
+    "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-guide/epub/f2caf3ed24a80086-rattle-guide.epub",
+    "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-guide/cover/77dc271b7ed70741-rattle-guide-cover.png"
   }
 ]

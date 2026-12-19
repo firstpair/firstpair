@@ -375,5 +375,11 @@ export const readerBooks = [
     "htmlSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vermod/html/56e437aa3bba0ed8-vermod.html",
     "htmlChaptersSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vermod/chapters/ea1fb1e6c8f13c9f/index.html",
     "htmlChaptersBase": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vermod/chapters/ea1fb1e6c8f13c9f"
+  },
+  {
+    "slug": "rattle-guide",
+    "htmlSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-guide/html/610527017d9f46f5-rattle-guide.html",
+    "htmlChaptersSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-guide/chapters/c6b25d6e9b2e3f81/index.html",
+    "htmlChaptersBase": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-guide/chapters/c6b25d6e9b2e3f81"
   }
 ]
