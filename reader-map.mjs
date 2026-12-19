@@ -383,9 +383,9 @@ export const readerBooks = [
     "htmlChaptersBase": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-guide/chapters/c6b25d6e9b2e3f81",
     "versions": {
       "dudley": {
-        "htmlSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-guide/dudley/html/563b3007f4142f8c-rattle-guide-dudley.html",
-        "htmlChaptersSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-guide/dudley/chapters/7d391930f5b7da2a/index.html",
-        "htmlChaptersBase": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-guide/dudley/chapters/7d391930f5b7da2a"
+        "htmlSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-guide/dudley/html/2a4b45f9c3b3e661-rattle-guide-dudley.html",
+        "htmlChaptersSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-guide/dudley/chapters/79fbfc3ea9aca846/index.html",
+        "htmlChaptersBase": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-guide/dudley/chapters/79fbfc3ea9aca846"
       }
     }
   }
