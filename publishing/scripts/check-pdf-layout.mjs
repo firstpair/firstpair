@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 
-import { spawnSync } from 'node:child_process'
+import { spawn, spawnSync } from 'node:child_process'
+import { once } from 'node:events'
 import { existsSync, mkdtempSync, readFileSync, rmSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { basename, join } from 'node:path'
@@ -90,18 +91,9 @@ const info = command('pdfinfo', [pdf])
 const pageCount = Number(/^Pages:\s+(\d+)/m.exec(info)?.[1])
 if (!pageCount) throw new Error(`pdfinfo reported no pages for ${pdf}`)
 
-const bbox = command('pdftotext', ['-bbox-layout', pdf, '-'])
-const pageMatches = [...bbox.matchAll(/<page\b([^>]*)>([\s\S]*?)<\/page>/g)]
 const failures = []
 
-if (pageMatches.length !== pageCount) {
-  failures.push(`geometry parser found ${pageMatches.length} pages; pdfinfo found ${pageCount}`)
-}
-
-for (let index = 0; index < pageMatches.length; index += 1) {
-  const pageNumber = index + 1
-  const pageBox = attributes(pageMatches[index][1])
-  const pageBody = pageMatches[index][2]
+function checkPage(pageNumber, pageBox, pageBody) {
   const words = [...pageBody.matchAll(/<word\b([^>]*)>/g)]
   const lines = [...pageBody.matchAll(/<line\b([^>]*)>([\s\S]*?)<\/line>/g)]
 
@@ -118,7 +110,7 @@ for (let index = 0; index < pageMatches.length; index += 1) {
     }
   }
 
-  if (words.length < 50 || lines.length < 20) continue
+  if (words.length < 50 || lines.length < 20) return
 
   const lineStats = lines.map((line) => {
     const box = attributes(line[1])
@@ -144,6 +136,39 @@ for (let index = 0; index < pageMatches.length; index += 1) {
     )
   }
 }
+
+// The bound English Talmud produces more than a gigabyte of geometry.
+// Poppler escapes the text inside each word, so only a real closing
+// element can delimit a page. A UTF-8 character or tag may span chunks.
+async function checkGeometry() {
+  const child = spawn('pdftotext', ['-bbox-layout', pdf, '-'], {
+    stdio: ['ignore', 'pipe', 'inherit'],
+  })
+  const finished = once(child, 'close').catch(error => [null, error.message])
+  const end = '</page>'
+  let pending = ''
+  let count = 0
+  for await (const chunk of child.stdout.setEncoding('utf8')) {
+    pending += chunk
+    let offset
+    while ((offset = pending.indexOf(end)) !== -1) {
+      const page = pending.slice(0, offset).match(/<page\b([^>]*)>([\s\S]*)$/)
+      pending = pending.slice(offset + end.length)
+      if (!page) {
+        failures.push(`missing page start after page ${count}`)
+        continue
+      }
+      checkPage(++count, attributes(page[1]), page[2])
+    }
+  }
+  const [status, signal] = await finished
+  if (status !== 0) throw new Error(`pdftotext failed (${signal ?? status})`)
+  if (count !== pageCount || /<page\b/.test(pending)) {
+    failures.push(`geometry parser found ${count} complete pages; pdfinfo found ${pageCount}`)
+  }
+}
+
+await checkGeometry()
 
 const requestedPages = (pagesArg?.split('=', 2)[1] ?? '1,2,middle,last').split(',')
 const renderPages = [...new Set(requestedPages.map((value) => {

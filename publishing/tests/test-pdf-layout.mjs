@@ -42,6 +42,9 @@ test('PDF integration retains narrow-column, overflow and blank-raster rejection
     const header = '#set page(width: 612pt, height: 792pt, margin: 72pt)\n#set text(size: 7pt)\n#set par(leading: 1pt)\n'
     const lines = (values) => `#for value in ${JSON.stringify(values).replace('[', '(').replace(/\]$/, ')')} { text(value); linebreak() }`
     const cases = [
+      ['multi-page', '#for i in range(5) { if i > 0 { pagebreak() }; lorem(380) }', null],
+      ['late-error', '#lorem(380)\n#pagebreak()\n#lorem(380)\n#pagebreak()\n' +
+        lines(Array(60).fill('narrow')), 'page 3 resembles a one-word column'],
       ['structured', lines(['dependencies = [', ...Array(60).fill('"arrow",'), ']']), null],
       ['prose', lines(Array(60).fill('narrow')), 'one-word column'],
       ['poem', lines(Array.from({ length: 60 }, (_, i) => ['soft', 'rain', 'falls'][i % 3])), 'one-word column'],
