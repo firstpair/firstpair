@@ -372,9 +372,9 @@ export const readerBooks = [
   },
   {
     "slug": "vermod",
-    "htmlSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vermod/html/723a99990966d48a-vermod.html",
-    "htmlChaptersSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vermod/chapters/617360b4f9c41204/index.html",
-    "htmlChaptersBase": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vermod/chapters/617360b4f9c41204"
+    "htmlSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vermod/html/f94f468f96c57528-vermod.html",
+    "htmlChaptersSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vermod/chapters/d36aecbbdb540764/index.html",
+    "htmlChaptersBase": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vermod/chapters/d36aecbbdb540764"
   },
   {
     "slug": "rattle-guide",
