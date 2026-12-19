@@ -1,6 +1,6 @@
 # Verified Modules in Lean, OCaml, and Rust
 
-Can an empty search result give away a secret? Follow Dudley from a four-case Lean proof to working Rust and OCaml programs, then test TypeSec’s memory vault from Python. For programmers who know how to map and fold.
+Can an empty search result give away a secret? Follow Dudley from a four-case Lean proof to working Rust and OCaml programs. Test TypeSec’s memory vault from Python, then combine Vermod decisions with Vox parallel arrays.
 
 ## Current Public Editions
 
