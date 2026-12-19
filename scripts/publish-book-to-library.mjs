@@ -2375,6 +2375,10 @@ async function buildPlan(inputDir, options) {
   })
   const chapters = await resolveChaptersDir(distDir, version, slug)
   const tutorial = await resolveTutorial(inputDir, distDir, options.tutorial ?? version.tutorial_file)
+  // Case-insensitive filesystems otherwise let the tutorial replace the book.
+  if (tutorial && tutorial.stableName.toLowerCase() === html.stableName.toLowerCase()) {
+    tutorial.stableName = 'tutorial-' + tutorial.stableName
+  }
   // Companion archives of a version carry the version in their names, so a
   // title's versions never overwrite one another in staging, Blob, or iCloud.
   const companionSlug = options.version ? `${slug}-${options.version}` : slug
