@@ -541,7 +541,18 @@
       "htmlChapters": "book-uploads/staging/rattle-eats-rust/rattle-eats-rust-chapters",
       "tutorial": "book-uploads/staging/rattle-eats-rust/tutorial-Rattle-eats-Rust.html",
       "cover": "book-uploads/staging/rattle-eats-rust/rattle-eats-rust-cover.png",
-      "headboard": "book-uploads/staging/rattle-eats-rust/rattle-eats-rust-headboard.png"
+      "headboard": "book-uploads/staging/rattle-eats-rust/rattle-eats-rust-headboard.png",
+      "versions": {
+        "dudley": {
+          "pdf": "book-uploads/staging/rattle-eats-rust/dudley/rattle-eats-rust-dudley.pdf",
+          "epub": "book-uploads/staging/rattle-eats-rust/dudley/rattle-eats-rust-dudley.epub",
+          "html": "book-uploads/staging/rattle-eats-rust/dudley/rattle-eats-rust-dudley.html",
+          "htmlChapters": "book-uploads/staging/rattle-eats-rust/dudley/rattle-eats-rust-dudley-chapters",
+          "label": "Dudley Edition",
+          "cover": "book-uploads/staging/rattle-eats-rust/dudley/rattle-eats-rust-cover.png",
+          "headboard": "book-uploads/staging/rattle-eats-rust/dudley/rattle-eats-rust-headboard.png"
+        }
+      }
     }
   }
 }

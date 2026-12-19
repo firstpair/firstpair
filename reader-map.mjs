@@ -394,6 +394,13 @@ export const readerBooks = [
     "htmlSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/html/7862120f8d1a1c6e-rattle-eats-rust.html",
     "htmlChaptersSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/chapters/77b249bc91b58ae4/index.html",
     "htmlChaptersBase": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/chapters/77b249bc91b58ae4",
-    "tutorialSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/html/bb87c8248dea6243-rattle-eats-rust.html"
+    "tutorialSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/html/bb87c8248dea6243-rattle-eats-rust.html",
+    "versions": {
+      "dudley": {
+        "htmlSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/dudley/html/b6bcb2fff48889f3-rattle-eats-rust-dudley.html",
+        "htmlChaptersSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/dudley/chapters/7c8f8932f928fff3/index.html",
+        "htmlChaptersBase": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/dudley/chapters/7c8f8932f928fff3"
+      }
+    }
   }
 ]

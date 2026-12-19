@@ -8,8 +8,12 @@ How much Rust survives the trip through a compiler that checks proofs? Count the
 - [EPUB](/rattle-eats-rust/epub/)
 - [Read online](/read/rattle-eats-rust/)
 - [Chapter reader](/read/rattle-eats-rust/chapters/)
-- [Interactive tutorial](/learn/rattle-eats-rust/)
 
+
+## Versions
+
+- First Edition: the links above
+- Dudley Edition: [PDF](/rattle-eats-rust/dudley/pdf/) · [EPUB](/rattle-eats-rust/dudley/epub/) · [Read online](/read/rattle-eats-rust/dudley/) · [Chapter reader](/read/rattle-eats-rust/dudley/chapters/)
 
 
 The source repository owns the manuscript, metadata, version manifest, build

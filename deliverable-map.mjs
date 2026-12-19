@@ -442,6 +442,13 @@ export const deliverableBooks = [
     "title": "Rattle Eats Rust",
     "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/pdf/69ff643660b3e235-rattle-eats-rust.pdf",
     "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/epub/65c758d110dcf252-rattle-eats-rust.epub",
-    "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/cover/4c5cdd799181da10-rattle-eats-rust-cover.png"
+    "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/cover/4c5cdd799181da10-rattle-eats-rust-cover.png",
+    "versions": {
+      "dudley": {
+        "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/dudley/pdf/b4814b997760c1da-rattle-eats-rust-dudley.pdf",
+        "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/dudley/epub/519571e885aae6cc-rattle-eats-rust-dudley.epub",
+        "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/dudley/cover/b8f85d694342b63f-rattle-eats-rust-cover.png"
+      }
+    }
   }
 ]

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T02:34:52.597Z",
+  "updatedAt": "2026-12-19T02:35:55.628Z",
   "books": {
     "typesec": {
       "updatedAt": "2026-07-15T08:19:45.316Z",
@@ -26902,6 +26902,202 @@
           ]
         }
       }
+    },
+    "rattle-eats-rust/dudley": {
+      "updatedAt": "2026-12-19T02:35:55.628Z",
+      "dryRun": false,
+      "units": {
+        "pdf": {
+          "kind": "pdf",
+          "localPath": "book-uploads/staging/rattle-eats-rust/dudley/rattle-eats-rust-dudley.pdf",
+          "sha256": "b4814b997760c1da678c1331c99b2ad7e73956bb349c838824f57ccd100f8703",
+          "size": 3901440,
+          "pathname": "books/rattle-eats-rust/dudley/pdf/b4814b997760c1da-rattle-eats-rust-dudley.pdf",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/dudley/pdf/b4814b997760c1da-rattle-eats-rust-dudley.pdf",
+          "skipped": false
+        },
+        "epub": {
+          "kind": "epub",
+          "localPath": "book-uploads/staging/rattle-eats-rust/dudley/rattle-eats-rust-dudley.epub",
+          "sha256": "519571e885aae6cc75c14509f43cdee7bd6ea785488227d96ca6a6b8de85913a",
+          "size": 3784892,
+          "pathname": "books/rattle-eats-rust/dudley/epub/519571e885aae6cc-rattle-eats-rust-dudley.epub",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/dudley/epub/519571e885aae6cc-rattle-eats-rust-dudley.epub",
+          "skipped": false
+        },
+        "html": {
+          "kind": "html",
+          "localPath": "book-uploads/staging/rattle-eats-rust/dudley/rattle-eats-rust-dudley.html",
+          "sha256": "b6bcb2fff48889f38c5102e8544bd6af6cb557324fd5a448fd954edee4378726",
+          "size": 5387933,
+          "pathname": "books/rattle-eats-rust/dudley/html/b6bcb2fff48889f3-rattle-eats-rust-dudley.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/dudley/html/b6bcb2fff48889f3-rattle-eats-rust-dudley.html",
+          "skipped": false
+        },
+        "cover": {
+          "kind": "cover",
+          "localPath": "book-uploads/staging/rattle-eats-rust/dudley/rattle-eats-rust-cover.png",
+          "sha256": "b8f85d694342b63fcf80437763a24a0848f45dbd6a2fabe567b2fc79f4693540",
+          "size": 1860185,
+          "pathname": "books/rattle-eats-rust/dudley/cover/b8f85d694342b63f-rattle-eats-rust-cover.png",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/dudley/cover/b8f85d694342b63f-rattle-eats-rust-cover.png",
+          "skipped": false
+        },
+        "headboard": {
+          "kind": "headboard",
+          "localPath": "book-uploads/staging/rattle-eats-rust/dudley/rattle-eats-rust-headboard.png",
+          "sha256": "ea73194006fa002be2e1768b207918ad19fdfd483f785e2a818cff3d19075307",
+          "size": 1837141,
+          "pathname": "books/rattle-eats-rust/headboard/ea73194006fa002b-rattle-eats-rust-headboard.png",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/headboard/ea73194006fa002b-rattle-eats-rust-headboard.png",
+          "skipped": true
+        },
+        "htmlChapters": {
+          "kind": "htmlChapters",
+          "localPath": "book-uploads/staging/rattle-eats-rust/dudley/rattle-eats-rust-dudley-chapters",
+          "sha256": "7c8f8932f928fff38b436e63346284ff6085b5a115d30ab49935362e3a30a943",
+          "pathnamePrefix": "books/rattle-eats-rust/dudley/chapters/7c8f8932f928fff3",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/dudley/chapters/7c8f8932f928fff3/index.html",
+          "skipped": false,
+          "files": [
+            {
+              "localPath": "book-uploads/staging/rattle-eats-rust/dudley/rattle-eats-rust-dudley-chapters/book.css",
+              "relativePath": "book.css",
+              "sha256": "f585eabb1df37b7b2ec5319f9c4cc284a5d3f40598100e3069c4836516090ffc",
+              "size": 1392,
+              "pathname": "books/rattle-eats-rust/dudley/chapters/7c8f8932f928fff3/book.css",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/dudley/chapters/7c8f8932f928fff3/book.css",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/rattle-eats-rust/dudley/rattle-eats-rust-dudley-chapters/chapter-001.html",
+              "relativePath": "chapter-001.html",
+              "sha256": "b5089501cd167f2cdb2b883f88433962f72b3025808f49af99d54a7640c7c8d2",
+              "size": 2633,
+              "pathname": "books/rattle-eats-rust/dudley/chapters/7c8f8932f928fff3/chapter-001.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/dudley/chapters/7c8f8932f928fff3/chapter-001.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/rattle-eats-rust/dudley/rattle-eats-rust-dudley-chapters/chapter-002.html",
+              "relativePath": "chapter-002.html",
+              "sha256": "e470accca5e610446e674d7005ab8f4e8d959542850ec6b4c707c2c5583286dd",
+              "size": 13972,
+              "pathname": "books/rattle-eats-rust/dudley/chapters/7c8f8932f928fff3/chapter-002.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/dudley/chapters/7c8f8932f928fff3/chapter-002.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/rattle-eats-rust/dudley/rattle-eats-rust-dudley-chapters/chapter-003.html",
+              "relativePath": "chapter-003.html",
+              "sha256": "51fb8fb6d77c20db43d2e3438025285cffb836141965eb2d577adff98b8e802d",
+              "size": 15610,
+              "pathname": "books/rattle-eats-rust/dudley/chapters/7c8f8932f928fff3/chapter-003.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/dudley/chapters/7c8f8932f928fff3/chapter-003.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/rattle-eats-rust/dudley/rattle-eats-rust-dudley-chapters/chapter-004.html",
+              "relativePath": "chapter-004.html",
+              "sha256": "f3157cbcee841fec84c05bfa3a89e6d55c9f343eb08ffb3918f7339987ef3f00",
+              "size": 14957,
+              "pathname": "books/rattle-eats-rust/dudley/chapters/7c8f8932f928fff3/chapter-004.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/dudley/chapters/7c8f8932f928fff3/chapter-004.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/rattle-eats-rust/dudley/rattle-eats-rust-dudley-chapters/chapter-005.html",
+              "relativePath": "chapter-005.html",
+              "sha256": "d5fa1bd4242d99db035f521c5035c3f9552d336ef139d584b9e4d235c2f417cc",
+              "size": 15528,
+              "pathname": "books/rattle-eats-rust/dudley/chapters/7c8f8932f928fff3/chapter-005.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/dudley/chapters/7c8f8932f928fff3/chapter-005.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/rattle-eats-rust/dudley/rattle-eats-rust-dudley-chapters/chapter-006.html",
+              "relativePath": "chapter-006.html",
+              "sha256": "5c8ac9eb1c329d2b44b27247407cb67870c997f9dcf745e81baef49f33627fb8",
+              "size": 17875,
+              "pathname": "books/rattle-eats-rust/dudley/chapters/7c8f8932f928fff3/chapter-006.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/dudley/chapters/7c8f8932f928fff3/chapter-006.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/rattle-eats-rust/dudley/rattle-eats-rust-dudley-chapters/chapter-007.html",
+              "relativePath": "chapter-007.html",
+              "sha256": "12e532e900fc5ceb2b8abdb529c1543d5bcf3d1c1b6c00eb143632ac8e07384f",
+              "size": 17668,
+              "pathname": "books/rattle-eats-rust/dudley/chapters/7c8f8932f928fff3/chapter-007.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/dudley/chapters/7c8f8932f928fff3/chapter-007.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/rattle-eats-rust/dudley/rattle-eats-rust-dudley-chapters/chapter-008.html",
+              "relativePath": "chapter-008.html",
+              "sha256": "0e2fe199bfcb6db0be0d5d2339dc7d03b0e2bd55814862dcc1690201ff6f479b",
+              "size": 17911,
+              "pathname": "books/rattle-eats-rust/dudley/chapters/7c8f8932f928fff3/chapter-008.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/dudley/chapters/7c8f8932f928fff3/chapter-008.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/rattle-eats-rust/dudley/rattle-eats-rust-dudley-chapters/chapter-009.html",
+              "relativePath": "chapter-009.html",
+              "sha256": "f135e7b4e69b7ff07a67c909ad11ab1819351219da2f667365d3543b053f420c",
+              "size": 9527,
+              "pathname": "books/rattle-eats-rust/dudley/chapters/7c8f8932f928fff3/chapter-009.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/dudley/chapters/7c8f8932f928fff3/chapter-009.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/rattle-eats-rust/dudley/rattle-eats-rust-dudley-chapters/chapter-010.html",
+              "relativePath": "chapter-010.html",
+              "sha256": "5e2381b1729f99a717e013ffb352f24926161dc37576cd9c6e67dfeb0af1d6a4",
+              "size": 10472,
+              "pathname": "books/rattle-eats-rust/dudley/chapters/7c8f8932f928fff3/chapter-010.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/dudley/chapters/7c8f8932f928fff3/chapter-010.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/rattle-eats-rust/dudley/rattle-eats-rust-dudley-chapters/cover/dudley-cafe.png",
+              "relativePath": "cover/dudley-cafe.png",
+              "sha256": "45614d8a9f22b33acfdf1fd153108df506766afd64fa9f00b5624cb3824c3ef2",
+              "size": 2101844,
+              "pathname": "books/rattle-eats-rust/dudley/chapters/7c8f8932f928fff3/cover/dudley-cafe.png",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/dudley/chapters/7c8f8932f928fff3/cover/dudley-cafe.png",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/rattle-eats-rust/dudley/rattle-eats-rust-dudley-chapters/cover/dudley.png",
+              "relativePath": "cover/dudley.png",
+              "sha256": "b8f85d694342b63fcf80437763a24a0848f45dbd6a2fabe567b2fc79f4693540",
+              "size": 1860185,
+              "pathname": "books/rattle-eats-rust/dudley/chapters/7c8f8932f928fff3/cover/dudley.png",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/dudley/chapters/7c8f8932f928fff3/cover/dudley.png",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/rattle-eats-rust/dudley/rattle-eats-rust-dudley-chapters/index.html",
+              "relativePath": "index.html",
+              "sha256": "8b9e7eb7962ca1c5ffa45fe27486ee3c8023ca3a2f3570e45283aef3dba6efb7",
+              "size": 11212,
+              "pathname": "books/rattle-eats-rust/dudley/chapters/7c8f8932f928fff3/index.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/dudley/chapters/7c8f8932f928fff3/index.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/rattle-eats-rust/dudley/rattle-eats-rust-dudley-chapters/sitemap.json",
+              "relativePath": "sitemap.json",
+              "sha256": "3e2f422d2776b70a07cc83e6378c1e4af157f6f9481301b114c6f92ce11a1ad5",
+              "size": 11042,
+              "pathname": "books/rattle-eats-rust/dudley/chapters/7c8f8932f928fff3/sitemap.json",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/dudley/chapters/7c8f8932f928fff3/sitemap.json",
+              "skipped": false
+            }
+          ]
+        }
+      }
     }
   },
   "objects": {
@@ -31004,6 +31200,26 @@
       "pathname": "books/rattle-eats-rust/html/7862120f8d1a1c6e-rattle-eats-rust.html",
       "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/html/7862120f8d1a1c6e-rattle-eats-rust.html",
       "size": 2572172
+    },
+    "b4814b997760c1da678c1331c99b2ad7e73956bb349c838824f57ccd100f8703:3901440": {
+      "pathname": "books/rattle-eats-rust/dudley/pdf/b4814b997760c1da-rattle-eats-rust-dudley.pdf",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/dudley/pdf/b4814b997760c1da-rattle-eats-rust-dudley.pdf",
+      "size": 3901440
+    },
+    "519571e885aae6cc75c14509f43cdee7bd6ea785488227d96ca6a6b8de85913a:3784892": {
+      "pathname": "books/rattle-eats-rust/dudley/epub/519571e885aae6cc-rattle-eats-rust-dudley.epub",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/dudley/epub/519571e885aae6cc-rattle-eats-rust-dudley.epub",
+      "size": 3784892
+    },
+    "b6bcb2fff48889f38c5102e8544bd6af6cb557324fd5a448fd954edee4378726:5387933": {
+      "pathname": "books/rattle-eats-rust/dudley/html/b6bcb2fff48889f3-rattle-eats-rust-dudley.html",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/dudley/html/b6bcb2fff48889f3-rattle-eats-rust-dudley.html",
+      "size": 5387933
+    },
+    "b8f85d694342b63fcf80437763a24a0848f45dbd6a2fabe567b2fc79f4693540:1860185": {
+      "pathname": "books/rattle-eats-rust/dudley/cover/b8f85d694342b63f-rattle-eats-rust-cover.png",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/dudley/cover/b8f85d694342b63f-rattle-eats-rust-cover.png",
+      "size": 1860185
     }
   },
   "chapterPackages": {
@@ -89224,6 +89440,147 @@
           "size": 9620,
           "pathname": "books/rattle-eats-rust/chapters/77b249bc91b58ae4/sitemap.json",
           "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/chapters/77b249bc91b58ae4/sitemap.json",
+          "skipped": false
+        }
+      ]
+    },
+    "7c8f8932f928fff38b436e63346284ff6085b5a115d30ab49935362e3a30a943": {
+      "pathnamePrefix": "books/rattle-eats-rust/dudley/chapters/7c8f8932f928fff3",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/dudley/chapters/7c8f8932f928fff3/index.html",
+      "files": [
+        {
+          "localPath": "book-uploads/staging/rattle-eats-rust/dudley/rattle-eats-rust-dudley-chapters/book.css",
+          "relativePath": "book.css",
+          "sha256": "f585eabb1df37b7b2ec5319f9c4cc284a5d3f40598100e3069c4836516090ffc",
+          "size": 1392,
+          "pathname": "books/rattle-eats-rust/dudley/chapters/7c8f8932f928fff3/book.css",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/dudley/chapters/7c8f8932f928fff3/book.css",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/rattle-eats-rust/dudley/rattle-eats-rust-dudley-chapters/chapter-001.html",
+          "relativePath": "chapter-001.html",
+          "sha256": "b5089501cd167f2cdb2b883f88433962f72b3025808f49af99d54a7640c7c8d2",
+          "size": 2633,
+          "pathname": "books/rattle-eats-rust/dudley/chapters/7c8f8932f928fff3/chapter-001.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/dudley/chapters/7c8f8932f928fff3/chapter-001.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/rattle-eats-rust/dudley/rattle-eats-rust-dudley-chapters/chapter-002.html",
+          "relativePath": "chapter-002.html",
+          "sha256": "e470accca5e610446e674d7005ab8f4e8d959542850ec6b4c707c2c5583286dd",
+          "size": 13972,
+          "pathname": "books/rattle-eats-rust/dudley/chapters/7c8f8932f928fff3/chapter-002.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/dudley/chapters/7c8f8932f928fff3/chapter-002.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/rattle-eats-rust/dudley/rattle-eats-rust-dudley-chapters/chapter-003.html",
+          "relativePath": "chapter-003.html",
+          "sha256": "51fb8fb6d77c20db43d2e3438025285cffb836141965eb2d577adff98b8e802d",
+          "size": 15610,
+          "pathname": "books/rattle-eats-rust/dudley/chapters/7c8f8932f928fff3/chapter-003.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/dudley/chapters/7c8f8932f928fff3/chapter-003.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/rattle-eats-rust/dudley/rattle-eats-rust-dudley-chapters/chapter-004.html",
+          "relativePath": "chapter-004.html",
+          "sha256": "f3157cbcee841fec84c05bfa3a89e6d55c9f343eb08ffb3918f7339987ef3f00",
+          "size": 14957,
+          "pathname": "books/rattle-eats-rust/dudley/chapters/7c8f8932f928fff3/chapter-004.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/dudley/chapters/7c8f8932f928fff3/chapter-004.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/rattle-eats-rust/dudley/rattle-eats-rust-dudley-chapters/chapter-005.html",
+          "relativePath": "chapter-005.html",
+          "sha256": "d5fa1bd4242d99db035f521c5035c3f9552d336ef139d584b9e4d235c2f417cc",
+          "size": 15528,
+          "pathname": "books/rattle-eats-rust/dudley/chapters/7c8f8932f928fff3/chapter-005.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/dudley/chapters/7c8f8932f928fff3/chapter-005.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/rattle-eats-rust/dudley/rattle-eats-rust-dudley-chapters/chapter-006.html",
+          "relativePath": "chapter-006.html",
+          "sha256": "5c8ac9eb1c329d2b44b27247407cb67870c997f9dcf745e81baef49f33627fb8",
+          "size": 17875,
+          "pathname": "books/rattle-eats-rust/dudley/chapters/7c8f8932f928fff3/chapter-006.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/dudley/chapters/7c8f8932f928fff3/chapter-006.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/rattle-eats-rust/dudley/rattle-eats-rust-dudley-chapters/chapter-007.html",
+          "relativePath": "chapter-007.html",
+          "sha256": "12e532e900fc5ceb2b8abdb529c1543d5bcf3d1c1b6c00eb143632ac8e07384f",
+          "size": 17668,
+          "pathname": "books/rattle-eats-rust/dudley/chapters/7c8f8932f928fff3/chapter-007.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/dudley/chapters/7c8f8932f928fff3/chapter-007.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/rattle-eats-rust/dudley/rattle-eats-rust-dudley-chapters/chapter-008.html",
+          "relativePath": "chapter-008.html",
+          "sha256": "0e2fe199bfcb6db0be0d5d2339dc7d03b0e2bd55814862dcc1690201ff6f479b",
+          "size": 17911,
+          "pathname": "books/rattle-eats-rust/dudley/chapters/7c8f8932f928fff3/chapter-008.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/dudley/chapters/7c8f8932f928fff3/chapter-008.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/rattle-eats-rust/dudley/rattle-eats-rust-dudley-chapters/chapter-009.html",
+          "relativePath": "chapter-009.html",
+          "sha256": "f135e7b4e69b7ff07a67c909ad11ab1819351219da2f667365d3543b053f420c",
+          "size": 9527,
+          "pathname": "books/rattle-eats-rust/dudley/chapters/7c8f8932f928fff3/chapter-009.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/dudley/chapters/7c8f8932f928fff3/chapter-009.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/rattle-eats-rust/dudley/rattle-eats-rust-dudley-chapters/chapter-010.html",
+          "relativePath": "chapter-010.html",
+          "sha256": "5e2381b1729f99a717e013ffb352f24926161dc37576cd9c6e67dfeb0af1d6a4",
+          "size": 10472,
+          "pathname": "books/rattle-eats-rust/dudley/chapters/7c8f8932f928fff3/chapter-010.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/dudley/chapters/7c8f8932f928fff3/chapter-010.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/rattle-eats-rust/dudley/rattle-eats-rust-dudley-chapters/cover/dudley-cafe.png",
+          "relativePath": "cover/dudley-cafe.png",
+          "sha256": "45614d8a9f22b33acfdf1fd153108df506766afd64fa9f00b5624cb3824c3ef2",
+          "size": 2101844,
+          "pathname": "books/rattle-eats-rust/dudley/chapters/7c8f8932f928fff3/cover/dudley-cafe.png",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/dudley/chapters/7c8f8932f928fff3/cover/dudley-cafe.png",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/rattle-eats-rust/dudley/rattle-eats-rust-dudley-chapters/cover/dudley.png",
+          "relativePath": "cover/dudley.png",
+          "sha256": "b8f85d694342b63fcf80437763a24a0848f45dbd6a2fabe567b2fc79f4693540",
+          "size": 1860185,
+          "pathname": "books/rattle-eats-rust/dudley/chapters/7c8f8932f928fff3/cover/dudley.png",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/dudley/chapters/7c8f8932f928fff3/cover/dudley.png",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/rattle-eats-rust/dudley/rattle-eats-rust-dudley-chapters/index.html",
+          "relativePath": "index.html",
+          "sha256": "8b9e7eb7962ca1c5ffa45fe27486ee3c8023ca3a2f3570e45283aef3dba6efb7",
+          "size": 11212,
+          "pathname": "books/rattle-eats-rust/dudley/chapters/7c8f8932f928fff3/index.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/dudley/chapters/7c8f8932f928fff3/index.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/rattle-eats-rust/dudley/rattle-eats-rust-dudley-chapters/sitemap.json",
+          "relativePath": "sitemap.json",
+          "sha256": "3e2f422d2776b70a07cc83e6378c1e4af157f6f9481301b114c6f92ce11a1ad5",
+          "size": 11042,
+          "pathname": "books/rattle-eats-rust/dudley/chapters/7c8f8932f928fff3/sitemap.json",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/dudley/chapters/7c8f8932f928fff3/sitemap.json",
           "skipped": false
         }
       ]
