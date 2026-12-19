@@ -45,6 +45,10 @@ shared rules.
   because text searches miss lettering embedded in images. Correct the source,
   rebuild affected formats, and verify the URL in the final files and on the
   published page.
+- When correcting a cover, replace its original in `~/icloud/art` under the
+  same filename. Match the book and edition before replacing it. Check that
+  the corrected source image and its iCloud copy agree byte for byte. Keep
+  only the corrected artwork in both locations.
 - **Leave FirstPair in a committed, pushed state after every publication.** A
   publish that uploads blobs and does not commit the manifests naming them is
   unfinished, whatever it printed. This is a requirement, not a preference: the
