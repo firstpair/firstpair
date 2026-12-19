@@ -6,8 +6,8 @@ books. Obtain explicit full-release approval before publishing either.
 
 ## Prepare the workstation
 
-Use the press Mac with GitHub push access to both repositories, the linked
-First Pair production Vercel project, Blob access, and writable
+Use the press Mac with GitHub push access to both repositories, the First Pair
+Git integration for production deployments, Blob access, and writable
 `~/icloud/books`. Keep credentials out of Git. Read First Pair's AGENTS.md
 and the book's FIRSTPAIR.md. Clone missing repositories into ~/src with
 `git clone https://github.com/firstpair/firstpair.git` and
@@ -71,7 +71,7 @@ artwork and versioned iCloud filenames. Run the second line only after review.
 ```sh
 cd "$press"
 npm run library:publish -- ~/src/rattle-guide --full --version-label "Original Edition" --dry-run
-npm run library:publish -- ~/src/rattle-guide --full --version-label "Original Edition"
+npm run library:publish -- ~/src/rattle-guide --full --version-label "Original Edition" --no-deploy
 ```
 
 Verify the original using the checks below before continuing. On the first
@@ -80,13 +80,31 @@ Keep both version flags on the Dudley command to protect the base routes.
 
 ```sh
 npm run library:publish -- ~/src/rattle-guide/dist-dudley --full --slug rattle-guide --shelf programming --version dudley --version-label "Dudley Edition" --dry-run
-npm run library:publish -- ~/src/rattle-guide/dist-dudley --full --slug rattle-guide --shelf programming --version dudley --version-label "Dudley Edition"
+npm run library:publish -- ~/src/rattle-guide/dist-dudley --full --slug rattle-guide --shelf programming --version dudley --version-label "Dudley Edition" --no-deploy
 ```
 
 The publisher checks both repositories against their upstreams, stages the
 package, uploads changed objects, records and pushes the manifests, copies
-versioned books to iCloud, runs site checks and deploys. Check the output
-through the live catalog verification.
+versioned books to iCloud and runs site checks. The push to main triggers
+production through Vercel’s Git integration. The flag `--no-deploy` skips
+the separate CLI deployment and its live check. **The push still publishes
+the book.** No local Vercel login is needed for this path. Wait for the
+production catalog to match before checking downloads. From the press root,
+repeat this check after each publish until it prints “Catalog matches”.
+If it stays stale, inspect the deployment for the pushed commit.
+
+```sh
+node --input-type=module <<'JS'
+import { readFileSync } from 'node:fs'
+import assert from 'node:assert/strict'
+const entry = catalog => catalog.books.find(b => b.slug === 'rattle-guide')
+const local = entry(JSON.parse(readFileSync('public/catalog.json', 'utf8')))
+const live = await fetch('https://firstpair.org/catalog.json?t=' + Date.now())
+assert.ok(local && live.ok)
+assert.deepEqual(entry(await live.json()), local)
+console.log('Catalog matches')
+JS
+```
 
 ## Verify each release
 
@@ -112,7 +130,7 @@ verify_edition "$book/dist" ""
 verify_edition "$book/dist-dudley" /dudley
 ```
 
-Open [First Pair](https://firstpair.org/) and select Programming. Check each
+Open [First Pair](https://firstpair.org/) and [the book page](https://firstpair.org/books/rattle-guide/) and select Programming. Check each
 tab, its single-page reader, a chapter and the return link. Compare the
 rattle-guide entry in the [live catalog](https://firstpair.org/catalog.json)
 with public/catalog.json, including versions. Both Git trees should be clean
@@ -122,5 +140,6 @@ If a push or deployment fails, inspect git status and git log first. Preserve
 uploaded Blob references. Review the catalog, both route maps, book-uploads
 manifests and public/rattle-guide before committing any missing metadata.
 Push the scoped commit. If the metadata already reached main, check production
-before retrying deployment from the linked press checkout with
+before retrying the Git deployment. With an authenticated CLI and a linked
+production checkout, a manual fallback is
 `vercel deploy --prod --yes`. Repeat verification before another upload.
