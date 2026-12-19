@@ -419,8 +419,8 @@ export const deliverableBooks = [
   {
     "slug": "vermod",
     "title": "Verified Modules in Lean, OCaml, and Rust",
-    "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vermod/pdf/28a0804d327a834d-vermod.pdf",
-    "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vermod/epub/425ee61ddba9f824-vermod.epub",
+    "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vermod/pdf/7576989ff4987874-vermod.pdf",
+    "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vermod/epub/a8d54b6ee98f256f-vermod.epub",
     "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vermod/cover/d2f380b6b781c4da-vermod-cover.png"
   },
   {
