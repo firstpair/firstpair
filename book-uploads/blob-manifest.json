@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T02:31:47.659Z",
+  "updatedAt": "2026-12-19T02:33:39.132Z",
   "books": {
     "typesec": {
       "updatedAt": "2026-07-15T08:19:45.316Z",
@@ -26706,6 +26706,202 @@
           ]
         }
       }
+    },
+    "rattle-eats-rust": {
+      "updatedAt": "2026-12-19T02:33:39.132Z",
+      "dryRun": false,
+      "units": {
+        "pdf": {
+          "kind": "pdf",
+          "localPath": "book-uploads/staging/rattle-eats-rust/rattle-eats-rust.pdf",
+          "sha256": "69ff643660b3e2353196a6bb7f6ac76f5fcf0d59f35b0371037cdc673bb63080",
+          "size": 2238306,
+          "pathname": "books/rattle-eats-rust/pdf/69ff643660b3e235-rattle-eats-rust.pdf",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/pdf/69ff643660b3e235-rattle-eats-rust.pdf",
+          "skipped": false
+        },
+        "epub": {
+          "kind": "epub",
+          "localPath": "book-uploads/staging/rattle-eats-rust/rattle-eats-rust.epub",
+          "sha256": "65c758d110dcf252d36dba4dd9751a830b7c33e37f6da7278b5b15f8075762b8",
+          "size": 1902934,
+          "pathname": "books/rattle-eats-rust/epub/65c758d110dcf252-rattle-eats-rust.epub",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/epub/65c758d110dcf252-rattle-eats-rust.epub",
+          "skipped": false
+        },
+        "html": {
+          "kind": "html",
+          "localPath": "book-uploads/staging/rattle-eats-rust/rattle-eats-rust.html",
+          "sha256": "bb87c8248dea624373666f2e7e8b2d717f27c78e5024ea0dec508662f1bb0785",
+          "size": 2465909,
+          "pathname": "books/rattle-eats-rust/html/bb87c8248dea6243-rattle-eats-rust.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/html/bb87c8248dea6243-rattle-eats-rust.html",
+          "skipped": false
+        },
+        "tutorial": {
+          "kind": "tutorial",
+          "localPath": "book-uploads/staging/rattle-eats-rust/Rattle-eats-Rust.html",
+          "sha256": "bb87c8248dea624373666f2e7e8b2d717f27c78e5024ea0dec508662f1bb0785",
+          "size": 2465909,
+          "pathname": "books/rattle-eats-rust/html/bb87c8248dea6243-rattle-eats-rust.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/html/bb87c8248dea6243-rattle-eats-rust.html",
+          "skipped": true
+        },
+        "cover": {
+          "kind": "cover",
+          "localPath": "book-uploads/staging/rattle-eats-rust/rattle-eats-rust-cover.png",
+          "sha256": "4c5cdd799181da10bc3dfdb750c7bda1bc4db05f1bbbf909b45a9d0184e78221",
+          "size": 1858169,
+          "pathname": "books/rattle-eats-rust/cover/4c5cdd799181da10-rattle-eats-rust-cover.png",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/cover/4c5cdd799181da10-rattle-eats-rust-cover.png",
+          "skipped": false
+        },
+        "headboard": {
+          "kind": "headboard",
+          "localPath": "book-uploads/staging/rattle-eats-rust/rattle-eats-rust-headboard.png",
+          "sha256": "ea73194006fa002be2e1768b207918ad19fdfd483f785e2a818cff3d19075307",
+          "size": 1837141,
+          "pathname": "books/rattle-eats-rust/headboard/ea73194006fa002b-rattle-eats-rust-headboard.png",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/headboard/ea73194006fa002b-rattle-eats-rust-headboard.png",
+          "skipped": false
+        },
+        "htmlChapters": {
+          "kind": "htmlChapters",
+          "localPath": "book-uploads/staging/rattle-eats-rust/rattle-eats-rust-chapters",
+          "sha256": "77b249bc91b58ae44ae3d424b119f42470fdf841e807c702663d039f44734819",
+          "pathnamePrefix": "books/rattle-eats-rust/chapters/77b249bc91b58ae4",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/chapters/77b249bc91b58ae4/index.html",
+          "skipped": false,
+          "files": [
+            {
+              "localPath": "book-uploads/staging/rattle-eats-rust/rattle-eats-rust-chapters/book.css",
+              "relativePath": "book.css",
+              "sha256": "f585eabb1df37b7b2ec5319f9c4cc284a5d3f40598100e3069c4836516090ffc",
+              "size": 1392,
+              "pathname": "books/rattle-eats-rust/chapters/77b249bc91b58ae4/book.css",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/chapters/77b249bc91b58ae4/book.css",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/rattle-eats-rust/rattle-eats-rust-chapters/chapter-001.html",
+              "relativePath": "chapter-001.html",
+              "sha256": "c5ce6e89c92fbdf350312605da3f4279c03d6b2d91abfbb1feff6ac4606ba51c",
+              "size": 2550,
+              "pathname": "books/rattle-eats-rust/chapters/77b249bc91b58ae4/chapter-001.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/chapters/77b249bc91b58ae4/chapter-001.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/rattle-eats-rust/rattle-eats-rust-chapters/chapter-002.html",
+              "relativePath": "chapter-002.html",
+              "sha256": "05f9a3f596825305db3bf266032e15ddcbca650c11d051f8e108e5dbd1b4abad",
+              "size": 12019,
+              "pathname": "books/rattle-eats-rust/chapters/77b249bc91b58ae4/chapter-002.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/chapters/77b249bc91b58ae4/chapter-002.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/rattle-eats-rust/rattle-eats-rust-chapters/chapter-003.html",
+              "relativePath": "chapter-003.html",
+              "sha256": "02a51af0a6fac8c29dc3ca07d6109c059589cfecc62f915f55ff9db27be113dc",
+              "size": 14153,
+              "pathname": "books/rattle-eats-rust/chapters/77b249bc91b58ae4/chapter-003.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/chapters/77b249bc91b58ae4/chapter-003.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/rattle-eats-rust/rattle-eats-rust-chapters/chapter-004.html",
+              "relativePath": "chapter-004.html",
+              "sha256": "d7cfc442fdef7360fd8397cfb5eb19de92b312cd72af5b98cbb3201ef807e5b0",
+              "size": 13548,
+              "pathname": "books/rattle-eats-rust/chapters/77b249bc91b58ae4/chapter-004.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/chapters/77b249bc91b58ae4/chapter-004.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/rattle-eats-rust/rattle-eats-rust-chapters/chapter-005.html",
+              "relativePath": "chapter-005.html",
+              "sha256": "457863336a0972b2ee6c0cb2d095d1bc31456072c36c6eb06ed23f6a77937ccc",
+              "size": 14289,
+              "pathname": "books/rattle-eats-rust/chapters/77b249bc91b58ae4/chapter-005.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/chapters/77b249bc91b58ae4/chapter-005.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/rattle-eats-rust/rattle-eats-rust-chapters/chapter-006.html",
+              "relativePath": "chapter-006.html",
+              "sha256": "b5d1aa0e1083ca30f147b8ac0726e731d39305dc5133d70f25b9b2a7c31a13f1",
+              "size": 16575,
+              "pathname": "books/rattle-eats-rust/chapters/77b249bc91b58ae4/chapter-006.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/chapters/77b249bc91b58ae4/chapter-006.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/rattle-eats-rust/rattle-eats-rust-chapters/chapter-007.html",
+              "relativePath": "chapter-007.html",
+              "sha256": "25cd8e0282e3f9cef1b20dce40dc718a39e0ddb84972d6e582d2ea8b04efc668",
+              "size": 16425,
+              "pathname": "books/rattle-eats-rust/chapters/77b249bc91b58ae4/chapter-007.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/chapters/77b249bc91b58ae4/chapter-007.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/rattle-eats-rust/rattle-eats-rust-chapters/chapter-008.html",
+              "relativePath": "chapter-008.html",
+              "sha256": "e7630e523ebe8e622fe90b5b19531d1d01174abdda72bf21ead27522cbe4136d",
+              "size": 16600,
+              "pathname": "books/rattle-eats-rust/chapters/77b249bc91b58ae4/chapter-008.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/chapters/77b249bc91b58ae4/chapter-008.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/rattle-eats-rust/rattle-eats-rust-chapters/chapter-009.html",
+              "relativePath": "chapter-009.html",
+              "sha256": "368f0c029c77f9481e6c924524a12718125b06ecaac2b0dc254bb62c9327213e",
+              "size": 8589,
+              "pathname": "books/rattle-eats-rust/chapters/77b249bc91b58ae4/chapter-009.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/chapters/77b249bc91b58ae4/chapter-009.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/rattle-eats-rust/rattle-eats-rust-chapters/chapter-010.html",
+              "relativePath": "chapter-010.html",
+              "sha256": "9df426c22c76ecbe063f347231073567b51a7b3b3e62afe5c9dfe887305ab451",
+              "size": 10438,
+              "pathname": "books/rattle-eats-rust/chapters/77b249bc91b58ae4/chapter-010.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/chapters/77b249bc91b58ae4/chapter-010.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/rattle-eats-rust/rattle-eats-rust-chapters/cover/original.png",
+              "relativePath": "cover/original.png",
+              "sha256": "4c5cdd799181da10bc3dfdb750c7bda1bc4db05f1bbbf909b45a9d0184e78221",
+              "size": 1858169,
+              "pathname": "books/rattle-eats-rust/chapters/77b249bc91b58ae4/cover/original.png",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/chapters/77b249bc91b58ae4/cover/original.png",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/rattle-eats-rust/rattle-eats-rust-chapters/index.html",
+              "relativePath": "index.html",
+              "sha256": "208f9f955070d54580709bd27d9cc9d9845ef70f63932555245bcbcf998e4f0f",
+              "size": 11161,
+              "pathname": "books/rattle-eats-rust/chapters/77b249bc91b58ae4/index.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/chapters/77b249bc91b58ae4/index.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/rattle-eats-rust/rattle-eats-rust-chapters/sitemap.json",
+              "relativePath": "sitemap.json",
+              "sha256": "a54e54599c18ffdc05ce989e048e8e1338e73a19dbe797574a6dc70b8f2e2192",
+              "size": 9620,
+              "pathname": "books/rattle-eats-rust/chapters/77b249bc91b58ae4/sitemap.json",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/chapters/77b249bc91b58ae4/sitemap.json",
+              "skipped": false
+            }
+          ]
+        }
+      }
     }
   },
   "objects": {
@@ -30778,6 +30974,31 @@
       "pathname": "books/vermod/html/a4275ebd8cd566ea-vermod.html",
       "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vermod/html/a4275ebd8cd566ea-vermod.html",
       "size": 6495813
+    },
+    "69ff643660b3e2353196a6bb7f6ac76f5fcf0d59f35b0371037cdc673bb63080:2238306": {
+      "pathname": "books/rattle-eats-rust/pdf/69ff643660b3e235-rattle-eats-rust.pdf",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/pdf/69ff643660b3e235-rattle-eats-rust.pdf",
+      "size": 2238306
+    },
+    "65c758d110dcf252d36dba4dd9751a830b7c33e37f6da7278b5b15f8075762b8:1902934": {
+      "pathname": "books/rattle-eats-rust/epub/65c758d110dcf252-rattle-eats-rust.epub",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/epub/65c758d110dcf252-rattle-eats-rust.epub",
+      "size": 1902934
+    },
+    "bb87c8248dea624373666f2e7e8b2d717f27c78e5024ea0dec508662f1bb0785:2465909": {
+      "pathname": "books/rattle-eats-rust/html/bb87c8248dea6243-rattle-eats-rust.html",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/html/bb87c8248dea6243-rattle-eats-rust.html",
+      "size": 2465909
+    },
+    "4c5cdd799181da10bc3dfdb750c7bda1bc4db05f1bbbf909b45a9d0184e78221:1858169": {
+      "pathname": "books/rattle-eats-rust/cover/4c5cdd799181da10-rattle-eats-rust-cover.png",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/cover/4c5cdd799181da10-rattle-eats-rust-cover.png",
+      "size": 1858169
+    },
+    "ea73194006fa002be2e1768b207918ad19fdfd483f785e2a818cff3d19075307:1837141": {
+      "pathname": "books/rattle-eats-rust/headboard/ea73194006fa002b-rattle-eats-rust-headboard.png",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/headboard/ea73194006fa002b-rattle-eats-rust-headboard.png",
+      "size": 1837141
     }
   },
   "chapterPackages": {
@@ -88866,6 +89087,138 @@
           "size": 3789,
           "pathname": "books/vermod/chapters/3cb2c6019c173598/sitemap.json",
           "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vermod/chapters/3cb2c6019c173598/sitemap.json",
+          "skipped": false
+        }
+      ]
+    },
+    "77b249bc91b58ae44ae3d424b119f42470fdf841e807c702663d039f44734819": {
+      "pathnamePrefix": "books/rattle-eats-rust/chapters/77b249bc91b58ae4",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/chapters/77b249bc91b58ae4/index.html",
+      "files": [
+        {
+          "localPath": "book-uploads/staging/rattle-eats-rust/rattle-eats-rust-chapters/book.css",
+          "relativePath": "book.css",
+          "sha256": "f585eabb1df37b7b2ec5319f9c4cc284a5d3f40598100e3069c4836516090ffc",
+          "size": 1392,
+          "pathname": "books/rattle-eats-rust/chapters/77b249bc91b58ae4/book.css",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/chapters/77b249bc91b58ae4/book.css",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/rattle-eats-rust/rattle-eats-rust-chapters/chapter-001.html",
+          "relativePath": "chapter-001.html",
+          "sha256": "c5ce6e89c92fbdf350312605da3f4279c03d6b2d91abfbb1feff6ac4606ba51c",
+          "size": 2550,
+          "pathname": "books/rattle-eats-rust/chapters/77b249bc91b58ae4/chapter-001.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/chapters/77b249bc91b58ae4/chapter-001.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/rattle-eats-rust/rattle-eats-rust-chapters/chapter-002.html",
+          "relativePath": "chapter-002.html",
+          "sha256": "05f9a3f596825305db3bf266032e15ddcbca650c11d051f8e108e5dbd1b4abad",
+          "size": 12019,
+          "pathname": "books/rattle-eats-rust/chapters/77b249bc91b58ae4/chapter-002.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/chapters/77b249bc91b58ae4/chapter-002.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/rattle-eats-rust/rattle-eats-rust-chapters/chapter-003.html",
+          "relativePath": "chapter-003.html",
+          "sha256": "02a51af0a6fac8c29dc3ca07d6109c059589cfecc62f915f55ff9db27be113dc",
+          "size": 14153,
+          "pathname": "books/rattle-eats-rust/chapters/77b249bc91b58ae4/chapter-003.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/chapters/77b249bc91b58ae4/chapter-003.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/rattle-eats-rust/rattle-eats-rust-chapters/chapter-004.html",
+          "relativePath": "chapter-004.html",
+          "sha256": "d7cfc442fdef7360fd8397cfb5eb19de92b312cd72af5b98cbb3201ef807e5b0",
+          "size": 13548,
+          "pathname": "books/rattle-eats-rust/chapters/77b249bc91b58ae4/chapter-004.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/chapters/77b249bc91b58ae4/chapter-004.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/rattle-eats-rust/rattle-eats-rust-chapters/chapter-005.html",
+          "relativePath": "chapter-005.html",
+          "sha256": "457863336a0972b2ee6c0cb2d095d1bc31456072c36c6eb06ed23f6a77937ccc",
+          "size": 14289,
+          "pathname": "books/rattle-eats-rust/chapters/77b249bc91b58ae4/chapter-005.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/chapters/77b249bc91b58ae4/chapter-005.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/rattle-eats-rust/rattle-eats-rust-chapters/chapter-006.html",
+          "relativePath": "chapter-006.html",
+          "sha256": "b5d1aa0e1083ca30f147b8ac0726e731d39305dc5133d70f25b9b2a7c31a13f1",
+          "size": 16575,
+          "pathname": "books/rattle-eats-rust/chapters/77b249bc91b58ae4/chapter-006.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/chapters/77b249bc91b58ae4/chapter-006.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/rattle-eats-rust/rattle-eats-rust-chapters/chapter-007.html",
+          "relativePath": "chapter-007.html",
+          "sha256": "25cd8e0282e3f9cef1b20dce40dc718a39e0ddb84972d6e582d2ea8b04efc668",
+          "size": 16425,
+          "pathname": "books/rattle-eats-rust/chapters/77b249bc91b58ae4/chapter-007.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/chapters/77b249bc91b58ae4/chapter-007.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/rattle-eats-rust/rattle-eats-rust-chapters/chapter-008.html",
+          "relativePath": "chapter-008.html",
+          "sha256": "e7630e523ebe8e622fe90b5b19531d1d01174abdda72bf21ead27522cbe4136d",
+          "size": 16600,
+          "pathname": "books/rattle-eats-rust/chapters/77b249bc91b58ae4/chapter-008.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/chapters/77b249bc91b58ae4/chapter-008.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/rattle-eats-rust/rattle-eats-rust-chapters/chapter-009.html",
+          "relativePath": "chapter-009.html",
+          "sha256": "368f0c029c77f9481e6c924524a12718125b06ecaac2b0dc254bb62c9327213e",
+          "size": 8589,
+          "pathname": "books/rattle-eats-rust/chapters/77b249bc91b58ae4/chapter-009.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/chapters/77b249bc91b58ae4/chapter-009.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/rattle-eats-rust/rattle-eats-rust-chapters/chapter-010.html",
+          "relativePath": "chapter-010.html",
+          "sha256": "9df426c22c76ecbe063f347231073567b51a7b3b3e62afe5c9dfe887305ab451",
+          "size": 10438,
+          "pathname": "books/rattle-eats-rust/chapters/77b249bc91b58ae4/chapter-010.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/chapters/77b249bc91b58ae4/chapter-010.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/rattle-eats-rust/rattle-eats-rust-chapters/cover/original.png",
+          "relativePath": "cover/original.png",
+          "sha256": "4c5cdd799181da10bc3dfdb750c7bda1bc4db05f1bbbf909b45a9d0184e78221",
+          "size": 1858169,
+          "pathname": "books/rattle-eats-rust/chapters/77b249bc91b58ae4/cover/original.png",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/chapters/77b249bc91b58ae4/cover/original.png",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/rattle-eats-rust/rattle-eats-rust-chapters/index.html",
+          "relativePath": "index.html",
+          "sha256": "208f9f955070d54580709bd27d9cc9d9845ef70f63932555245bcbcf998e4f0f",
+          "size": 11161,
+          "pathname": "books/rattle-eats-rust/chapters/77b249bc91b58ae4/index.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/chapters/77b249bc91b58ae4/index.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/rattle-eats-rust/rattle-eats-rust-chapters/sitemap.json",
+          "relativePath": "sitemap.json",
+          "sha256": "a54e54599c18ffdc05ce989e048e8e1338e73a19dbe797574a6dc70b8f2e2192",
+          "size": 9620,
+          "pathname": "books/rattle-eats-rust/chapters/77b249bc91b58ae4/sitemap.json",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/chapters/77b249bc91b58ae4/sitemap.json",
           "skipped": false
         }
       ]

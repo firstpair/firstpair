@@ -436,5 +436,12 @@ export const deliverableBooks = [
         "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-guide/cover/77dc271b7ed70741-rattle-guide-cover.png"
       }
     }
+  },
+  {
+    "slug": "rattle-eats-rust",
+    "title": "Rattle Eats Rust",
+    "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/pdf/69ff643660b3e235-rattle-eats-rust.pdf",
+    "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/epub/65c758d110dcf252-rattle-eats-rust.epub",
+    "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/cover/4c5cdd799181da10-rattle-eats-rust-cover.png"
   }
 ]
