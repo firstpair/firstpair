@@ -412,9 +412,9 @@ export const deliverableBooks = [
   {
     "slug": "talmud-name",
     "title": "The Talmud",
-    "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/talmud-name/pdf/e2429e5290b308b2-talmud-name.pdf",
-    "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/talmud-name/epub/4f397f8a481e5826-talmud-name.epub",
-    "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/talmud-name/cover/d7066180208b38f7-talmud-name-cover.png"
+    "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/talmud-name/pdf/d2b226a778a2b76d-talmud-name.pdf",
+    "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/talmud-name/epub/13699e1f27ad63d6-talmud-name.epub",
+    "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/talmud-name/cover/44a1db7630531165-talmud-name-cover.png"
   },
   {
     "slug": "vermod",
