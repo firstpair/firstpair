@@ -1519,6 +1519,39 @@
           "headboard": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/headboard/ea73194006fa002b-rattle-eats-rust-headboard.png"
         }
       ]
+    },
+    {
+      "slug": "vox",
+      "title": "The Vox Guide",
+      "author": "Alexy Khrabrov",
+      "kicker": "Verified OxCaml with AnTT",
+      "description": "If two parallel workers fail, which error does the caller see? Build a parallel array, reuse its workers and count bytes in OxCaml. Break a bound on purpose, then replay the proofs with AnTT and Lean. Includes the Vox design and build plan.",
+      "accent": "#085978",
+      "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/pdf/7aa753ea9daffcae-vox.pdf",
+      "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/epub/fed7be4be4c27b35-vox.epub",
+      "html": "/read/vox/",
+      "htmlChapters": "/read/vox/chapters/",
+      "htmlSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/html/dbca4c20b653317d-vox.html",
+      "htmlChaptersSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/fea5830f65db9578/index.html",
+      "tags": [
+        "Vox",
+        "OxCaml",
+        "OCaml",
+        "Aurox",
+        "AnTT",
+        "Lean",
+        "Parallel programming",
+        "Formal verification"
+      ],
+      "shelf": "programming",
+      "shelves": [
+        "programming",
+        "querygraph"
+      ],
+      "source": "https://github.com/querygraph/vox",
+      "lang": "en",
+      "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/cover/c296df0550ed0f6e-vox-cover.png",
+      "headboard": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/headboard/acbeddd7b34fdbd9-vox-headboard.png"
     }
   ]
 }

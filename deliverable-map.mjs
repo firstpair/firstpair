@@ -450,5 +450,12 @@ export const deliverableBooks = [
         "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/dudley/cover/b8f85d694342b63f-rattle-eats-rust-cover.png"
       }
     }
+  },
+  {
+    "slug": "vox",
+    "title": "The Vox Guide",
+    "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/pdf/7aa753ea9daffcae-vox.pdf",
+    "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/epub/fed7be4be4c27b35-vox.epub",
+    "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/cover/c296df0550ed0f6e-vox-cover.png"
   }
 ]

@@ -402,5 +402,11 @@ export const readerBooks = [
         "htmlChaptersBase": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/dudley/chapters/7c8f8932f928fff3"
       }
     }
+  },
+  {
+    "slug": "vox",
+    "htmlSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/html/dbca4c20b653317d-vox.html",
+    "htmlChaptersSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/fea5830f65db9578/index.html",
+    "htmlChaptersBase": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/fea5830f65db9578"
   }
 ]
