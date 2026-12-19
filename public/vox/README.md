@@ -1,6 +1,6 @@
 # The Vox Guide
 
-If two parallel workers fail, which error does the caller see? Build a parallel array, reuse its workers and count bytes in OxCaml. Break a bound on purpose, then replay the proofs with AnTT and Lean. Includes the Vox design and build plan.
+If two parallel workers fail, which error does the caller see? Build a parallel array, reuse its workers and count bytes in OxCaml. Follow a hidden TypeSec match through a search. Break a bound on purpose and replay proofs with AnTT and Lean. Includes the Vox design and build plan.
 
 ## Current Public Editions
 

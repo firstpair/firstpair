@@ -405,8 +405,8 @@ export const readerBooks = [
   },
   {
     "slug": "vox",
-    "htmlSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/html/dbca4c20b653317d-vox.html",
-    "htmlChaptersSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/fea5830f65db9578/index.html",
-    "htmlChaptersBase": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/fea5830f65db9578"
+    "htmlSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/html/8a8f7f34d32825cb-vox.html",
+    "htmlChaptersSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/203e575819bbb1d4/index.html",
+    "htmlChaptersBase": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/203e575819bbb1d4"
   }
 ]
