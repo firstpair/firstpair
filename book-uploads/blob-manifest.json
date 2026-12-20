@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T22:51:43.101Z",
+  "updatedAt": "2026-12-20T00:17:20.735Z",
   "books": {
     "typesec": {
       "updatedAt": "2026-12-19T22:08:54.343Z",
@@ -27501,6 +27501,220 @@
           ]
         }
       }
+    },
+    "antt-eats-lean": {
+      "updatedAt": "2026-12-20T00:17:20.735Z",
+      "dryRun": false,
+      "units": {
+        "pdf": {
+          "kind": "pdf",
+          "localPath": "book-uploads/staging/antt-eats-lean/antt-eats-lean.pdf",
+          "sha256": "bfc35337d0cdce08d9e8027e467574e5b7dac1bbe2890c33779d3c057749222e",
+          "size": 1902812,
+          "pathname": "books/antt-eats-lean/pdf/bfc35337d0cdce08-antt-eats-lean.pdf",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/pdf/bfc35337d0cdce08-antt-eats-lean.pdf",
+          "skipped": false
+        },
+        "epub": {
+          "kind": "epub",
+          "localPath": "book-uploads/staging/antt-eats-lean/antt-eats-lean.epub",
+          "sha256": "c4fe03983c2494703b3619a1b138b8b7b404ccfa242e904b327446da61001dd7",
+          "size": 1481163,
+          "pathname": "books/antt-eats-lean/epub/c4fe03983c249470-antt-eats-lean.epub",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/epub/c4fe03983c249470-antt-eats-lean.epub",
+          "skipped": false
+        },
+        "html": {
+          "kind": "html",
+          "localPath": "book-uploads/staging/antt-eats-lean/antt-eats-lean.html",
+          "sha256": "33ab35f3455a06ffe833d94ec180c9c11207d223317ff4849c28e07cd6883f5c",
+          "size": 2227837,
+          "pathname": "books/antt-eats-lean/html/33ab35f3455a06ff-antt-eats-lean.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/html/33ab35f3455a06ff-antt-eats-lean.html",
+          "skipped": false
+        },
+        "cover": {
+          "kind": "cover",
+          "localPath": "book-uploads/staging/antt-eats-lean/antt-eats-lean-cover.png",
+          "sha256": "a80173778a2ea42d8a20567b6c0a0a99fd60e57a605ef362abb67822870df381",
+          "size": 1607445,
+          "pathname": "books/antt-eats-lean/cover/a80173778a2ea42d-antt-eats-lean-cover.png",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/cover/a80173778a2ea42d-antt-eats-lean-cover.png",
+          "skipped": false
+        },
+        "headboard": {
+          "kind": "headboard",
+          "localPath": "book-uploads/staging/antt-eats-lean/antt-eats-lean-headboard.png",
+          "sha256": "4a7f73f1cbbe854ee88c50696bb275c8d9b3fe1e4f4e68da1f719a42a1b842e0",
+          "size": 1259009,
+          "pathname": "books/antt-eats-lean/headboard/4a7f73f1cbbe854e-antt-eats-lean-headboard.png",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/headboard/4a7f73f1cbbe854e-antt-eats-lean-headboard.png",
+          "skipped": false
+        },
+        "htmlChapters": {
+          "kind": "htmlChapters",
+          "localPath": "book-uploads/staging/antt-eats-lean/antt-eats-lean-chapters",
+          "sha256": "3269d805731b24c50652fc0fd4fefd0aa0d6c3d426613594ef0649ad096315d1",
+          "pathnamePrefix": "books/antt-eats-lean/chapters/3269d805731b24c5",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/chapters/3269d805731b24c5/index.html",
+          "skipped": false,
+          "files": [
+            {
+              "localPath": "book-uploads/staging/antt-eats-lean/antt-eats-lean-chapters/book.css",
+              "relativePath": "book.css",
+              "sha256": "420ab2648127f42bb9bb363bbd68c130f13517981be9383abe551dded2e66847",
+              "size": 2351,
+              "pathname": "books/antt-eats-lean/chapters/3269d805731b24c5/book.css",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/chapters/3269d805731b24c5/book.css",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/antt-eats-lean/antt-eats-lean-chapters/chapter-001.html",
+              "relativePath": "chapter-001.html",
+              "sha256": "01367043a2a72d9e968cd3c69a0f1eeea064c480a33cdec928cb7f4716e5670a",
+              "size": 2472,
+              "pathname": "books/antt-eats-lean/chapters/3269d805731b24c5/chapter-001.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/chapters/3269d805731b24c5/chapter-001.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/antt-eats-lean/antt-eats-lean-chapters/chapter-002.html",
+              "relativePath": "chapter-002.html",
+              "sha256": "d101032c3bf3438dfa903df15fa74a945f7fd8905fd443f5b05a2ba4cf6075c0",
+              "size": 7554,
+              "pathname": "books/antt-eats-lean/chapters/3269d805731b24c5/chapter-002.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/chapters/3269d805731b24c5/chapter-002.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/antt-eats-lean/antt-eats-lean-chapters/chapter-003.html",
+              "relativePath": "chapter-003.html",
+              "sha256": "5e1e0ebf3c93c231719e8b8946ec7dd994d62b0be91eff65ad2aa0021bbbd1ca",
+              "size": 13108,
+              "pathname": "books/antt-eats-lean/chapters/3269d805731b24c5/chapter-003.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/chapters/3269d805731b24c5/chapter-003.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/antt-eats-lean/antt-eats-lean-chapters/chapter-004.html",
+              "relativePath": "chapter-004.html",
+              "sha256": "52cd3d352c7e27b4465cf1d4cd374e6441d285bb3d8f77fcddb5d67f50980f66",
+              "size": 7244,
+              "pathname": "books/antt-eats-lean/chapters/3269d805731b24c5/chapter-004.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/chapters/3269d805731b24c5/chapter-004.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/antt-eats-lean/antt-eats-lean-chapters/chapter-005.html",
+              "relativePath": "chapter-005.html",
+              "sha256": "8d416f62d964c2a4a05446fe1c57aa37b816696bef33b0a7783c18fb86df1c8a",
+              "size": 7811,
+              "pathname": "books/antt-eats-lean/chapters/3269d805731b24c5/chapter-005.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/chapters/3269d805731b24c5/chapter-005.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/antt-eats-lean/antt-eats-lean-chapters/chapter-006.html",
+              "relativePath": "chapter-006.html",
+              "sha256": "baa468d1a28ac63b88468dd9f230f92fd56375ea850e24f3a030276c8c19b95b",
+              "size": 8042,
+              "pathname": "books/antt-eats-lean/chapters/3269d805731b24c5/chapter-006.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/chapters/3269d805731b24c5/chapter-006.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/antt-eats-lean/antt-eats-lean-chapters/chapter-007.html",
+              "relativePath": "chapter-007.html",
+              "sha256": "341886befa549dfa7f00131903a4d46d6eda532007ed8e66e5e8685af8cda758",
+              "size": 6621,
+              "pathname": "books/antt-eats-lean/chapters/3269d805731b24c5/chapter-007.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/chapters/3269d805731b24c5/chapter-007.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/antt-eats-lean/antt-eats-lean-chapters/chapter-008.html",
+              "relativePath": "chapter-008.html",
+              "sha256": "5626b2ca66a7f4afe26ce96966c2d356e01397181b97133661c2df73734d0d30",
+              "size": 7402,
+              "pathname": "books/antt-eats-lean/chapters/3269d805731b24c5/chapter-008.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/chapters/3269d805731b24c5/chapter-008.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/antt-eats-lean/antt-eats-lean-chapters/chapter-009.html",
+              "relativePath": "chapter-009.html",
+              "sha256": "f8347928ded44d051930dd101cdefd1f7235d3cbe9cc9b09a2d5dd470affb312",
+              "size": 7385,
+              "pathname": "books/antt-eats-lean/chapters/3269d805731b24c5/chapter-009.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/chapters/3269d805731b24c5/chapter-009.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/antt-eats-lean/antt-eats-lean-chapters/chapter-010.html",
+              "relativePath": "chapter-010.html",
+              "sha256": "90abd7a08f3e083b0309320d66c7ab882a159cc003444a11d54a41a7ed4c05b5",
+              "size": 10265,
+              "pathname": "books/antt-eats-lean/chapters/3269d805731b24c5/chapter-010.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/chapters/3269d805731b24c5/chapter-010.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/antt-eats-lean/antt-eats-lean-chapters/chapter-011.html",
+              "relativePath": "chapter-011.html",
+              "sha256": "0e4d55ae6a14e786190d9a08c23082342fda5397b3b697354ff0cd698778613f",
+              "size": 8501,
+              "pathname": "books/antt-eats-lean/chapters/3269d805731b24c5/chapter-011.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/chapters/3269d805731b24c5/chapter-011.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/antt-eats-lean/antt-eats-lean-chapters/chapter-012.html",
+              "relativePath": "chapter-012.html",
+              "sha256": "b5e56892670f643e35484a469d8dc1d27818be85ab0916169ba8ba1f741a0679",
+              "size": 13402,
+              "pathname": "books/antt-eats-lean/chapters/3269d805731b24c5/chapter-012.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/chapters/3269d805731b24c5/chapter-012.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/antt-eats-lean/antt-eats-lean-chapters/chapter-013.html",
+              "relativePath": "chapter-013.html",
+              "sha256": "63e7975c747fe7c9c2f9a0bd27bfc914aedc19693bd5c4719b6e40c61ac4265f",
+              "size": 7338,
+              "pathname": "books/antt-eats-lean/chapters/3269d805731b24c5/chapter-013.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/chapters/3269d805731b24c5/chapter-013.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/antt-eats-lean/antt-eats-lean-chapters/cover/antt-eats-lean-cover.png",
+              "relativePath": "cover/antt-eats-lean-cover.png",
+              "sha256": "a80173778a2ea42d8a20567b6c0a0a99fd60e57a605ef362abb67822870df381",
+              "size": 1607445,
+              "pathname": "books/antt-eats-lean/chapters/3269d805731b24c5/cover/antt-eats-lean-cover.png",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/chapters/3269d805731b24c5/cover/antt-eats-lean-cover.png",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/antt-eats-lean/antt-eats-lean-chapters/index.html",
+              "relativePath": "index.html",
+              "sha256": "7117bdf1048d2fe3c098415958934aa3188b10bce61bbcd5668fdcbc25394507",
+              "size": 11651,
+              "pathname": "books/antt-eats-lean/chapters/3269d805731b24c5/index.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/chapters/3269d805731b24c5/index.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/antt-eats-lean/antt-eats-lean-chapters/sitemap.json",
+              "relativePath": "sitemap.json",
+              "sha256": "145ce30e9118d595fae6ec2acef675d667677c7d2050ba553126c782edbcdc2a",
+              "size": 9773,
+              "pathname": "books/antt-eats-lean/chapters/3269d805731b24c5/sitemap.json",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/chapters/3269d805731b24c5/sitemap.json",
+              "skipped": false
+            }
+          ]
+        }
+      }
     }
   },
   "objects": {
@@ -31833,6 +32047,31 @@
       "pathname": "books/vox/html/55ab8c56065c8fb5-vox.html",
       "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/html/55ab8c56065c8fb5-vox.html",
       "size": 3711727
+    },
+    "bfc35337d0cdce08d9e8027e467574e5b7dac1bbe2890c33779d3c057749222e:1902812": {
+      "pathname": "books/antt-eats-lean/pdf/bfc35337d0cdce08-antt-eats-lean.pdf",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/pdf/bfc35337d0cdce08-antt-eats-lean.pdf",
+      "size": 1902812
+    },
+    "c4fe03983c2494703b3619a1b138b8b7b404ccfa242e904b327446da61001dd7:1481163": {
+      "pathname": "books/antt-eats-lean/epub/c4fe03983c249470-antt-eats-lean.epub",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/epub/c4fe03983c249470-antt-eats-lean.epub",
+      "size": 1481163
+    },
+    "33ab35f3455a06ffe833d94ec180c9c11207d223317ff4849c28e07cd6883f5c:2227837": {
+      "pathname": "books/antt-eats-lean/html/33ab35f3455a06ff-antt-eats-lean.html",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/html/33ab35f3455a06ff-antt-eats-lean.html",
+      "size": 2227837
+    },
+    "a80173778a2ea42d8a20567b6c0a0a99fd60e57a605ef362abb67822870df381:1607445": {
+      "pathname": "books/antt-eats-lean/cover/a80173778a2ea42d-antt-eats-lean-cover.png",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/cover/a80173778a2ea42d-antt-eats-lean-cover.png",
+      "size": 1607445
+    },
+    "4a7f73f1cbbe854ee88c50696bb275c8d9b3fe1e4f4e68da1f719a42a1b842e0:1259009": {
+      "pathname": "books/antt-eats-lean/headboard/4a7f73f1cbbe854e-antt-eats-lean-headboard.png",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/headboard/4a7f73f1cbbe854e-antt-eats-lean-headboard.png",
+      "size": 1259009
     }
   },
   "chapterPackages": {
@@ -97328,6 +97567,165 @@
           "size": 15591,
           "pathname": "books/vox/chapters/d0a5b68f08bb8999/sitemap.json",
           "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/d0a5b68f08bb8999/sitemap.json",
+          "skipped": false
+        }
+      ]
+    },
+    "3269d805731b24c50652fc0fd4fefd0aa0d6c3d426613594ef0649ad096315d1": {
+      "pathnamePrefix": "books/antt-eats-lean/chapters/3269d805731b24c5",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/chapters/3269d805731b24c5/index.html",
+      "files": [
+        {
+          "localPath": "book-uploads/staging/antt-eats-lean/antt-eats-lean-chapters/book.css",
+          "relativePath": "book.css",
+          "sha256": "420ab2648127f42bb9bb363bbd68c130f13517981be9383abe551dded2e66847",
+          "size": 2351,
+          "pathname": "books/antt-eats-lean/chapters/3269d805731b24c5/book.css",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/chapters/3269d805731b24c5/book.css",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/antt-eats-lean/antt-eats-lean-chapters/chapter-001.html",
+          "relativePath": "chapter-001.html",
+          "sha256": "01367043a2a72d9e968cd3c69a0f1eeea064c480a33cdec928cb7f4716e5670a",
+          "size": 2472,
+          "pathname": "books/antt-eats-lean/chapters/3269d805731b24c5/chapter-001.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/chapters/3269d805731b24c5/chapter-001.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/antt-eats-lean/antt-eats-lean-chapters/chapter-002.html",
+          "relativePath": "chapter-002.html",
+          "sha256": "d101032c3bf3438dfa903df15fa74a945f7fd8905fd443f5b05a2ba4cf6075c0",
+          "size": 7554,
+          "pathname": "books/antt-eats-lean/chapters/3269d805731b24c5/chapter-002.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/chapters/3269d805731b24c5/chapter-002.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/antt-eats-lean/antt-eats-lean-chapters/chapter-003.html",
+          "relativePath": "chapter-003.html",
+          "sha256": "5e1e0ebf3c93c231719e8b8946ec7dd994d62b0be91eff65ad2aa0021bbbd1ca",
+          "size": 13108,
+          "pathname": "books/antt-eats-lean/chapters/3269d805731b24c5/chapter-003.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/chapters/3269d805731b24c5/chapter-003.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/antt-eats-lean/antt-eats-lean-chapters/chapter-004.html",
+          "relativePath": "chapter-004.html",
+          "sha256": "52cd3d352c7e27b4465cf1d4cd374e6441d285bb3d8f77fcddb5d67f50980f66",
+          "size": 7244,
+          "pathname": "books/antt-eats-lean/chapters/3269d805731b24c5/chapter-004.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/chapters/3269d805731b24c5/chapter-004.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/antt-eats-lean/antt-eats-lean-chapters/chapter-005.html",
+          "relativePath": "chapter-005.html",
+          "sha256": "8d416f62d964c2a4a05446fe1c57aa37b816696bef33b0a7783c18fb86df1c8a",
+          "size": 7811,
+          "pathname": "books/antt-eats-lean/chapters/3269d805731b24c5/chapter-005.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/chapters/3269d805731b24c5/chapter-005.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/antt-eats-lean/antt-eats-lean-chapters/chapter-006.html",
+          "relativePath": "chapter-006.html",
+          "sha256": "baa468d1a28ac63b88468dd9f230f92fd56375ea850e24f3a030276c8c19b95b",
+          "size": 8042,
+          "pathname": "books/antt-eats-lean/chapters/3269d805731b24c5/chapter-006.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/chapters/3269d805731b24c5/chapter-006.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/antt-eats-lean/antt-eats-lean-chapters/chapter-007.html",
+          "relativePath": "chapter-007.html",
+          "sha256": "341886befa549dfa7f00131903a4d46d6eda532007ed8e66e5e8685af8cda758",
+          "size": 6621,
+          "pathname": "books/antt-eats-lean/chapters/3269d805731b24c5/chapter-007.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/chapters/3269d805731b24c5/chapter-007.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/antt-eats-lean/antt-eats-lean-chapters/chapter-008.html",
+          "relativePath": "chapter-008.html",
+          "sha256": "5626b2ca66a7f4afe26ce96966c2d356e01397181b97133661c2df73734d0d30",
+          "size": 7402,
+          "pathname": "books/antt-eats-lean/chapters/3269d805731b24c5/chapter-008.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/chapters/3269d805731b24c5/chapter-008.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/antt-eats-lean/antt-eats-lean-chapters/chapter-009.html",
+          "relativePath": "chapter-009.html",
+          "sha256": "f8347928ded44d051930dd101cdefd1f7235d3cbe9cc9b09a2d5dd470affb312",
+          "size": 7385,
+          "pathname": "books/antt-eats-lean/chapters/3269d805731b24c5/chapter-009.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/chapters/3269d805731b24c5/chapter-009.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/antt-eats-lean/antt-eats-lean-chapters/chapter-010.html",
+          "relativePath": "chapter-010.html",
+          "sha256": "90abd7a08f3e083b0309320d66c7ab882a159cc003444a11d54a41a7ed4c05b5",
+          "size": 10265,
+          "pathname": "books/antt-eats-lean/chapters/3269d805731b24c5/chapter-010.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/chapters/3269d805731b24c5/chapter-010.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/antt-eats-lean/antt-eats-lean-chapters/chapter-011.html",
+          "relativePath": "chapter-011.html",
+          "sha256": "0e4d55ae6a14e786190d9a08c23082342fda5397b3b697354ff0cd698778613f",
+          "size": 8501,
+          "pathname": "books/antt-eats-lean/chapters/3269d805731b24c5/chapter-011.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/chapters/3269d805731b24c5/chapter-011.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/antt-eats-lean/antt-eats-lean-chapters/chapter-012.html",
+          "relativePath": "chapter-012.html",
+          "sha256": "b5e56892670f643e35484a469d8dc1d27818be85ab0916169ba8ba1f741a0679",
+          "size": 13402,
+          "pathname": "books/antt-eats-lean/chapters/3269d805731b24c5/chapter-012.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/chapters/3269d805731b24c5/chapter-012.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/antt-eats-lean/antt-eats-lean-chapters/chapter-013.html",
+          "relativePath": "chapter-013.html",
+          "sha256": "63e7975c747fe7c9c2f9a0bd27bfc914aedc19693bd5c4719b6e40c61ac4265f",
+          "size": 7338,
+          "pathname": "books/antt-eats-lean/chapters/3269d805731b24c5/chapter-013.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/chapters/3269d805731b24c5/chapter-013.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/antt-eats-lean/antt-eats-lean-chapters/cover/antt-eats-lean-cover.png",
+          "relativePath": "cover/antt-eats-lean-cover.png",
+          "sha256": "a80173778a2ea42d8a20567b6c0a0a99fd60e57a605ef362abb67822870df381",
+          "size": 1607445,
+          "pathname": "books/antt-eats-lean/chapters/3269d805731b24c5/cover/antt-eats-lean-cover.png",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/chapters/3269d805731b24c5/cover/antt-eats-lean-cover.png",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/antt-eats-lean/antt-eats-lean-chapters/index.html",
+          "relativePath": "index.html",
+          "sha256": "7117bdf1048d2fe3c098415958934aa3188b10bce61bbcd5668fdcbc25394507",
+          "size": 11651,
+          "pathname": "books/antt-eats-lean/chapters/3269d805731b24c5/index.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/chapters/3269d805731b24c5/index.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/antt-eats-lean/antt-eats-lean-chapters/sitemap.json",
+          "relativePath": "sitemap.json",
+          "sha256": "145ce30e9118d595fae6ec2acef675d667677c7d2050ba553126c782edbcdc2a",
+          "size": 9773,
+          "pathname": "books/antt-eats-lean/chapters/3269d805731b24c5/sitemap.json",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/chapters/3269d805731b24c5/sitemap.json",
           "skipped": false
         }
       ]

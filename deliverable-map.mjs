@@ -457,5 +457,12 @@ export const deliverableBooks = [
     "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/pdf/b413000f2e249a5e-vox.pdf",
     "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/epub/bc6b70195ea68e1b-vox.epub",
     "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/cover/c296df0550ed0f6e-vox-cover.png"
+  },
+  {
+    "slug": "antt-eats-lean",
+    "title": "AnTT Eats Lean",
+    "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/pdf/bfc35337d0cdce08-antt-eats-lean.pdf",
+    "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/epub/c4fe03983c249470-antt-eats-lean.epub",
+    "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/cover/a80173778a2ea42d-antt-eats-lean-cover.png"
   }
 ]
