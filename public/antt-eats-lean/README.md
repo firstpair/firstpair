@@ -10,6 +10,11 @@ A bicycle courier follows a verified route and ends up in the park. Write the pr
 - [Chapter reader](/read/antt-eats-lean/chapters/)
 
 
+## Versions
+
+- Original Edition: the links above
+- Dudley Edition: [PDF](/antt-eats-lean/dudley/pdf/) · [EPUB](/antt-eats-lean/dudley/epub/) · [Read online](/read/antt-eats-lean/dudley/) · [Chapter reader](/read/antt-eats-lean/dudley/chapters/)
+
 
 The source repository owns the manuscript, metadata, version manifest, build
 pipeline, and canonical generated artifacts:

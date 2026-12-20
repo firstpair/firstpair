@@ -463,6 +463,13 @@ export const deliverableBooks = [
     "title": "AnTT Eats Lean",
     "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/pdf/bfc35337d0cdce08-antt-eats-lean.pdf",
     "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/epub/c4fe03983c249470-antt-eats-lean.epub",
-    "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/cover/a80173778a2ea42d-antt-eats-lean-cover.png"
+    "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/cover/a80173778a2ea42d-antt-eats-lean-cover.png",
+    "versions": {
+      "dudley": {
+        "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/dudley/pdf/14ccc404caa87588-antt-eats-lean-dudley.pdf",
+        "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/dudley/epub/9eeed54d73befe3c-antt-eats-lean-dudley.epub",
+        "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/cover/a80173778a2ea42d-antt-eats-lean-cover.png"
+      }
+    }
   }
 ]

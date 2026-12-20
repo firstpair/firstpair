@@ -413,6 +413,13 @@ export const readerBooks = [
     "slug": "antt-eats-lean",
     "htmlSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/html/33ab35f3455a06ff-antt-eats-lean.html",
     "htmlChaptersSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/chapters/3269d805731b24c5/index.html",
-    "htmlChaptersBase": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/chapters/3269d805731b24c5"
+    "htmlChaptersBase": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/chapters/3269d805731b24c5",
+    "versions": {
+      "dudley": {
+        "htmlSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/dudley/html/8bf3563cd586944c-antt-eats-lean-dudley.html",
+        "htmlChaptersSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/dudley/chapters/2c246fde9e65e006/index.html",
+        "htmlChaptersBase": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/dudley/chapters/2c246fde9e65e006"
+      }
+    }
   }
 ]

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T00:17:20.735Z",
+  "updatedAt": "2026-12-20T00:18:28.184Z",
   "books": {
     "typesec": {
       "updatedAt": "2026-12-19T22:08:54.343Z",
@@ -27715,6 +27715,229 @@
           ]
         }
       }
+    },
+    "antt-eats-lean/dudley": {
+      "updatedAt": "2026-12-20T00:18:28.183Z",
+      "dryRun": false,
+      "units": {
+        "pdf": {
+          "kind": "pdf",
+          "localPath": "book-uploads/staging/antt-eats-lean/dudley/antt-eats-lean-dudley.pdf",
+          "sha256": "14ccc404caa87588707181eed886a02cef313d1de4552047c81e9e9965b398ba",
+          "size": 3560792,
+          "pathname": "books/antt-eats-lean/dudley/pdf/14ccc404caa87588-antt-eats-lean-dudley.pdf",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/dudley/pdf/14ccc404caa87588-antt-eats-lean-dudley.pdf",
+          "skipped": false
+        },
+        "epub": {
+          "kind": "epub",
+          "localPath": "book-uploads/staging/antt-eats-lean/dudley/antt-eats-lean-dudley.epub",
+          "sha256": "9eeed54d73befe3c61dca1fc0852e1d262d8c078350d6b049f33ca697785ad1c",
+          "size": 3360579,
+          "pathname": "books/antt-eats-lean/dudley/epub/9eeed54d73befe3c-antt-eats-lean-dudley.epub",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/dudley/epub/9eeed54d73befe3c-antt-eats-lean-dudley.epub",
+          "skipped": false
+        },
+        "html": {
+          "kind": "html",
+          "localPath": "book-uploads/staging/antt-eats-lean/dudley/antt-eats-lean-dudley.html",
+          "sha256": "8bf3563cd586944c4d7b5103c64aa1aeb1018840162a26e4a34ad10b798c312b",
+          "size": 5039301,
+          "pathname": "books/antt-eats-lean/dudley/html/8bf3563cd586944c-antt-eats-lean-dudley.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/dudley/html/8bf3563cd586944c-antt-eats-lean-dudley.html",
+          "skipped": false
+        },
+        "cover": {
+          "kind": "cover",
+          "localPath": "book-uploads/staging/antt-eats-lean/dudley/antt-eats-lean-cover.png",
+          "sha256": "a80173778a2ea42d8a20567b6c0a0a99fd60e57a605ef362abb67822870df381",
+          "size": 1607445,
+          "pathname": "books/antt-eats-lean/cover/a80173778a2ea42d-antt-eats-lean-cover.png",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/cover/a80173778a2ea42d-antt-eats-lean-cover.png",
+          "skipped": true
+        },
+        "headboard": {
+          "kind": "headboard",
+          "localPath": "book-uploads/staging/antt-eats-lean/dudley/antt-eats-lean-headboard.png",
+          "sha256": "4a7f73f1cbbe854ee88c50696bb275c8d9b3fe1e4f4e68da1f719a42a1b842e0",
+          "size": 1259009,
+          "pathname": "books/antt-eats-lean/headboard/4a7f73f1cbbe854e-antt-eats-lean-headboard.png",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/headboard/4a7f73f1cbbe854e-antt-eats-lean-headboard.png",
+          "skipped": true
+        },
+        "htmlChapters": {
+          "kind": "htmlChapters",
+          "localPath": "book-uploads/staging/antt-eats-lean/dudley/antt-eats-lean-dudley-chapters",
+          "sha256": "2c246fde9e65e00666e45d0b86ab62d27203e0f3a4cd55f57a972d4f2da9a4a5",
+          "pathnamePrefix": "books/antt-eats-lean/dudley/chapters/2c246fde9e65e006",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/dudley/chapters/2c246fde9e65e006/index.html",
+          "skipped": false,
+          "files": [
+            {
+              "localPath": "book-uploads/staging/antt-eats-lean/dudley/antt-eats-lean-dudley-chapters/book.css",
+              "relativePath": "book.css",
+              "sha256": "420ab2648127f42bb9bb363bbd68c130f13517981be9383abe551dded2e66847",
+              "size": 2351,
+              "pathname": "books/antt-eats-lean/dudley/chapters/2c246fde9e65e006/book.css",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/dudley/chapters/2c246fde9e65e006/book.css",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/antt-eats-lean/dudley/antt-eats-lean-dudley-chapters/chapter-001.html",
+              "relativePath": "chapter-001.html",
+              "sha256": "d4d8e502a5b9c327d686750fff9fca1b6e498af685bc92dd198d41faa43cd409",
+              "size": 2557,
+              "pathname": "books/antt-eats-lean/dudley/chapters/2c246fde9e65e006/chapter-001.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/dudley/chapters/2c246fde9e65e006/chapter-001.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/antt-eats-lean/dudley/antt-eats-lean-dudley-chapters/chapter-002.html",
+              "relativePath": "chapter-002.html",
+              "sha256": "0cf20641aeb8b47a5c3a30ccc9a624d08225bad6c352ce0ad1b7d04f0589f70f",
+              "size": 9210,
+              "pathname": "books/antt-eats-lean/dudley/chapters/2c246fde9e65e006/chapter-002.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/dudley/chapters/2c246fde9e65e006/chapter-002.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/antt-eats-lean/dudley/antt-eats-lean-dudley-chapters/chapter-003.html",
+              "relativePath": "chapter-003.html",
+              "sha256": "90d2b0b2741b02f91557a4725e104c7f7abe9d059548b5dd65ecf72faf0d640e",
+              "size": 13885,
+              "pathname": "books/antt-eats-lean/dudley/chapters/2c246fde9e65e006/chapter-003.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/dudley/chapters/2c246fde9e65e006/chapter-003.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/antt-eats-lean/dudley/antt-eats-lean-dudley-chapters/chapter-004.html",
+              "relativePath": "chapter-004.html",
+              "sha256": "2ff6a2352f480aebc414f0811454637c3ab47384ca01de511226b99d9925f188",
+              "size": 7956,
+              "pathname": "books/antt-eats-lean/dudley/chapters/2c246fde9e65e006/chapter-004.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/dudley/chapters/2c246fde9e65e006/chapter-004.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/antt-eats-lean/dudley/antt-eats-lean-dudley-chapters/chapter-005.html",
+              "relativePath": "chapter-005.html",
+              "sha256": "ab22e2d3357dd0012a79ff6f31d2bbf5922409fe7d05e04c44da2de10a3ed164",
+              "size": 8667,
+              "pathname": "books/antt-eats-lean/dudley/chapters/2c246fde9e65e006/chapter-005.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/dudley/chapters/2c246fde9e65e006/chapter-005.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/antt-eats-lean/dudley/antt-eats-lean-dudley-chapters/chapter-006.html",
+              "relativePath": "chapter-006.html",
+              "sha256": "d0c5017c8f73b0bb2237e296e2123a670b696c59c3b63643f2b94b80c52a12ff",
+              "size": 8747,
+              "pathname": "books/antt-eats-lean/dudley/chapters/2c246fde9e65e006/chapter-006.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/dudley/chapters/2c246fde9e65e006/chapter-006.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/antt-eats-lean/dudley/antt-eats-lean-dudley-chapters/chapter-007.html",
+              "relativePath": "chapter-007.html",
+              "sha256": "89664f8212b4e319e7735c22a7acd650a250ac291cc246bd9a1392aefb992df9",
+              "size": 7347,
+              "pathname": "books/antt-eats-lean/dudley/chapters/2c246fde9e65e006/chapter-007.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/dudley/chapters/2c246fde9e65e006/chapter-007.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/antt-eats-lean/dudley/antt-eats-lean-dudley-chapters/chapter-008.html",
+              "relativePath": "chapter-008.html",
+              "sha256": "6af77570e84435d2f79bf9ce7a7871ea8c79fae0c3d7b9541b6c78e3926d042d",
+              "size": 8166,
+              "pathname": "books/antt-eats-lean/dudley/chapters/2c246fde9e65e006/chapter-008.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/dudley/chapters/2c246fde9e65e006/chapter-008.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/antt-eats-lean/dudley/antt-eats-lean-dudley-chapters/chapter-009.html",
+              "relativePath": "chapter-009.html",
+              "sha256": "7109e14a13099c2279c7387b57e7668c0257d0c97c89db7022910d1cc12b2e14",
+              "size": 8073,
+              "pathname": "books/antt-eats-lean/dudley/chapters/2c246fde9e65e006/chapter-009.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/dudley/chapters/2c246fde9e65e006/chapter-009.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/antt-eats-lean/dudley/antt-eats-lean-dudley-chapters/chapter-010.html",
+              "relativePath": "chapter-010.html",
+              "sha256": "3b5eeab30c60151f21773e5a7e4c4797aa6ff2f89b272e73f0d86daa21bb38b8",
+              "size": 11057,
+              "pathname": "books/antt-eats-lean/dudley/chapters/2c246fde9e65e006/chapter-010.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/dudley/chapters/2c246fde9e65e006/chapter-010.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/antt-eats-lean/dudley/antt-eats-lean-dudley-chapters/chapter-011.html",
+              "relativePath": "chapter-011.html",
+              "sha256": "72d321ba05caa69f5027d975a76666fe963900de32ede9b3f61fb2aea8f4f7bd",
+              "size": 9355,
+              "pathname": "books/antt-eats-lean/dudley/chapters/2c246fde9e65e006/chapter-011.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/dudley/chapters/2c246fde9e65e006/chapter-011.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/antt-eats-lean/dudley/antt-eats-lean-dudley-chapters/chapter-012.html",
+              "relativePath": "chapter-012.html",
+              "sha256": "83434313ed9e39435cdafa2704d85d8f42478731962840e6431c72cc42d305e1",
+              "size": 14139,
+              "pathname": "books/antt-eats-lean/dudley/chapters/2c246fde9e65e006/chapter-012.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/dudley/chapters/2c246fde9e65e006/chapter-012.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/antt-eats-lean/dudley/antt-eats-lean-dudley-chapters/chapter-013.html",
+              "relativePath": "chapter-013.html",
+              "sha256": "c11796bc9ab1176a43eb640c4901268e685637d91abaf98e8f9681b168203dcb",
+              "size": 7372,
+              "pathname": "books/antt-eats-lean/dudley/chapters/2c246fde9e65e006/chapter-013.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/dudley/chapters/2c246fde9e65e006/chapter-013.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/antt-eats-lean/dudley/antt-eats-lean-dudley-chapters/cover/antt-eats-lean-cover.png",
+              "relativePath": "cover/antt-eats-lean-cover.png",
+              "sha256": "a80173778a2ea42d8a20567b6c0a0a99fd60e57a605ef362abb67822870df381",
+              "size": 1607445,
+              "pathname": "books/antt-eats-lean/dudley/chapters/2c246fde9e65e006/cover/antt-eats-lean-cover.png",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/dudley/chapters/2c246fde9e65e006/cover/antt-eats-lean-cover.png",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/antt-eats-lean/dudley/antt-eats-lean-dudley-chapters/cover/dudley-cafe.png",
+              "relativePath": "cover/dudley-cafe.png",
+              "sha256": "45614d8a9f22b33acfdf1fd153108df506766afd64fa9f00b5624cb3824c3ef2",
+              "size": 2101844,
+              "pathname": "books/antt-eats-lean/dudley/chapters/2c246fde9e65e006/cover/dudley-cafe.png",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/dudley/chapters/2c246fde9e65e006/cover/dudley-cafe.png",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/antt-eats-lean/dudley/antt-eats-lean-dudley-chapters/index.html",
+              "relativePath": "index.html",
+              "sha256": "679d717b428df5b8346e373fb2f479dadc920664153fb0dc86994da72be0fd60",
+              "size": 11702,
+              "pathname": "books/antt-eats-lean/dudley/chapters/2c246fde9e65e006/index.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/dudley/chapters/2c246fde9e65e006/index.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/antt-eats-lean/dudley/antt-eats-lean-dudley-chapters/sitemap.json",
+              "relativePath": "sitemap.json",
+              "sha256": "65b641d53e0eff68c1a119ad10af5e6d2d84913c6e95faf3ee046e4bca288dc6",
+              "size": 9790,
+              "pathname": "books/antt-eats-lean/dudley/chapters/2c246fde9e65e006/sitemap.json",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/dudley/chapters/2c246fde9e65e006/sitemap.json",
+              "skipped": false
+            }
+          ]
+        }
+      }
     }
   },
   "objects": {
@@ -32072,6 +32295,21 @@
       "pathname": "books/antt-eats-lean/headboard/4a7f73f1cbbe854e-antt-eats-lean-headboard.png",
       "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/headboard/4a7f73f1cbbe854e-antt-eats-lean-headboard.png",
       "size": 1259009
+    },
+    "14ccc404caa87588707181eed886a02cef313d1de4552047c81e9e9965b398ba:3560792": {
+      "pathname": "books/antt-eats-lean/dudley/pdf/14ccc404caa87588-antt-eats-lean-dudley.pdf",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/dudley/pdf/14ccc404caa87588-antt-eats-lean-dudley.pdf",
+      "size": 3560792
+    },
+    "9eeed54d73befe3c61dca1fc0852e1d262d8c078350d6b049f33ca697785ad1c:3360579": {
+      "pathname": "books/antt-eats-lean/dudley/epub/9eeed54d73befe3c-antt-eats-lean-dudley.epub",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/dudley/epub/9eeed54d73befe3c-antt-eats-lean-dudley.epub",
+      "size": 3360579
+    },
+    "8bf3563cd586944c4d7b5103c64aa1aeb1018840162a26e4a34ad10b798c312b:5039301": {
+      "pathname": "books/antt-eats-lean/dudley/html/8bf3563cd586944c-antt-eats-lean-dudley.html",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/dudley/html/8bf3563cd586944c-antt-eats-lean-dudley.html",
+      "size": 5039301
     }
   },
   "chapterPackages": {
@@ -97726,6 +97964,174 @@
           "size": 9773,
           "pathname": "books/antt-eats-lean/chapters/3269d805731b24c5/sitemap.json",
           "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/chapters/3269d805731b24c5/sitemap.json",
+          "skipped": false
+        }
+      ]
+    },
+    "2c246fde9e65e00666e45d0b86ab62d27203e0f3a4cd55f57a972d4f2da9a4a5": {
+      "pathnamePrefix": "books/antt-eats-lean/dudley/chapters/2c246fde9e65e006",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/dudley/chapters/2c246fde9e65e006/index.html",
+      "files": [
+        {
+          "localPath": "book-uploads/staging/antt-eats-lean/dudley/antt-eats-lean-dudley-chapters/book.css",
+          "relativePath": "book.css",
+          "sha256": "420ab2648127f42bb9bb363bbd68c130f13517981be9383abe551dded2e66847",
+          "size": 2351,
+          "pathname": "books/antt-eats-lean/dudley/chapters/2c246fde9e65e006/book.css",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/dudley/chapters/2c246fde9e65e006/book.css",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/antt-eats-lean/dudley/antt-eats-lean-dudley-chapters/chapter-001.html",
+          "relativePath": "chapter-001.html",
+          "sha256": "d4d8e502a5b9c327d686750fff9fca1b6e498af685bc92dd198d41faa43cd409",
+          "size": 2557,
+          "pathname": "books/antt-eats-lean/dudley/chapters/2c246fde9e65e006/chapter-001.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/dudley/chapters/2c246fde9e65e006/chapter-001.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/antt-eats-lean/dudley/antt-eats-lean-dudley-chapters/chapter-002.html",
+          "relativePath": "chapter-002.html",
+          "sha256": "0cf20641aeb8b47a5c3a30ccc9a624d08225bad6c352ce0ad1b7d04f0589f70f",
+          "size": 9210,
+          "pathname": "books/antt-eats-lean/dudley/chapters/2c246fde9e65e006/chapter-002.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/dudley/chapters/2c246fde9e65e006/chapter-002.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/antt-eats-lean/dudley/antt-eats-lean-dudley-chapters/chapter-003.html",
+          "relativePath": "chapter-003.html",
+          "sha256": "90d2b0b2741b02f91557a4725e104c7f7abe9d059548b5dd65ecf72faf0d640e",
+          "size": 13885,
+          "pathname": "books/antt-eats-lean/dudley/chapters/2c246fde9e65e006/chapter-003.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/dudley/chapters/2c246fde9e65e006/chapter-003.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/antt-eats-lean/dudley/antt-eats-lean-dudley-chapters/chapter-004.html",
+          "relativePath": "chapter-004.html",
+          "sha256": "2ff6a2352f480aebc414f0811454637c3ab47384ca01de511226b99d9925f188",
+          "size": 7956,
+          "pathname": "books/antt-eats-lean/dudley/chapters/2c246fde9e65e006/chapter-004.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/dudley/chapters/2c246fde9e65e006/chapter-004.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/antt-eats-lean/dudley/antt-eats-lean-dudley-chapters/chapter-005.html",
+          "relativePath": "chapter-005.html",
+          "sha256": "ab22e2d3357dd0012a79ff6f31d2bbf5922409fe7d05e04c44da2de10a3ed164",
+          "size": 8667,
+          "pathname": "books/antt-eats-lean/dudley/chapters/2c246fde9e65e006/chapter-005.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/dudley/chapters/2c246fde9e65e006/chapter-005.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/antt-eats-lean/dudley/antt-eats-lean-dudley-chapters/chapter-006.html",
+          "relativePath": "chapter-006.html",
+          "sha256": "d0c5017c8f73b0bb2237e296e2123a670b696c59c3b63643f2b94b80c52a12ff",
+          "size": 8747,
+          "pathname": "books/antt-eats-lean/dudley/chapters/2c246fde9e65e006/chapter-006.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/dudley/chapters/2c246fde9e65e006/chapter-006.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/antt-eats-lean/dudley/antt-eats-lean-dudley-chapters/chapter-007.html",
+          "relativePath": "chapter-007.html",
+          "sha256": "89664f8212b4e319e7735c22a7acd650a250ac291cc246bd9a1392aefb992df9",
+          "size": 7347,
+          "pathname": "books/antt-eats-lean/dudley/chapters/2c246fde9e65e006/chapter-007.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/dudley/chapters/2c246fde9e65e006/chapter-007.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/antt-eats-lean/dudley/antt-eats-lean-dudley-chapters/chapter-008.html",
+          "relativePath": "chapter-008.html",
+          "sha256": "6af77570e84435d2f79bf9ce7a7871ea8c79fae0c3d7b9541b6c78e3926d042d",
+          "size": 8166,
+          "pathname": "books/antt-eats-lean/dudley/chapters/2c246fde9e65e006/chapter-008.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/dudley/chapters/2c246fde9e65e006/chapter-008.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/antt-eats-lean/dudley/antt-eats-lean-dudley-chapters/chapter-009.html",
+          "relativePath": "chapter-009.html",
+          "sha256": "7109e14a13099c2279c7387b57e7668c0257d0c97c89db7022910d1cc12b2e14",
+          "size": 8073,
+          "pathname": "books/antt-eats-lean/dudley/chapters/2c246fde9e65e006/chapter-009.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/dudley/chapters/2c246fde9e65e006/chapter-009.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/antt-eats-lean/dudley/antt-eats-lean-dudley-chapters/chapter-010.html",
+          "relativePath": "chapter-010.html",
+          "sha256": "3b5eeab30c60151f21773e5a7e4c4797aa6ff2f89b272e73f0d86daa21bb38b8",
+          "size": 11057,
+          "pathname": "books/antt-eats-lean/dudley/chapters/2c246fde9e65e006/chapter-010.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/dudley/chapters/2c246fde9e65e006/chapter-010.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/antt-eats-lean/dudley/antt-eats-lean-dudley-chapters/chapter-011.html",
+          "relativePath": "chapter-011.html",
+          "sha256": "72d321ba05caa69f5027d975a76666fe963900de32ede9b3f61fb2aea8f4f7bd",
+          "size": 9355,
+          "pathname": "books/antt-eats-lean/dudley/chapters/2c246fde9e65e006/chapter-011.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/dudley/chapters/2c246fde9e65e006/chapter-011.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/antt-eats-lean/dudley/antt-eats-lean-dudley-chapters/chapter-012.html",
+          "relativePath": "chapter-012.html",
+          "sha256": "83434313ed9e39435cdafa2704d85d8f42478731962840e6431c72cc42d305e1",
+          "size": 14139,
+          "pathname": "books/antt-eats-lean/dudley/chapters/2c246fde9e65e006/chapter-012.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/dudley/chapters/2c246fde9e65e006/chapter-012.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/antt-eats-lean/dudley/antt-eats-lean-dudley-chapters/chapter-013.html",
+          "relativePath": "chapter-013.html",
+          "sha256": "c11796bc9ab1176a43eb640c4901268e685637d91abaf98e8f9681b168203dcb",
+          "size": 7372,
+          "pathname": "books/antt-eats-lean/dudley/chapters/2c246fde9e65e006/chapter-013.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/dudley/chapters/2c246fde9e65e006/chapter-013.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/antt-eats-lean/dudley/antt-eats-lean-dudley-chapters/cover/antt-eats-lean-cover.png",
+          "relativePath": "cover/antt-eats-lean-cover.png",
+          "sha256": "a80173778a2ea42d8a20567b6c0a0a99fd60e57a605ef362abb67822870df381",
+          "size": 1607445,
+          "pathname": "books/antt-eats-lean/dudley/chapters/2c246fde9e65e006/cover/antt-eats-lean-cover.png",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/dudley/chapters/2c246fde9e65e006/cover/antt-eats-lean-cover.png",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/antt-eats-lean/dudley/antt-eats-lean-dudley-chapters/cover/dudley-cafe.png",
+          "relativePath": "cover/dudley-cafe.png",
+          "sha256": "45614d8a9f22b33acfdf1fd153108df506766afd64fa9f00b5624cb3824c3ef2",
+          "size": 2101844,
+          "pathname": "books/antt-eats-lean/dudley/chapters/2c246fde9e65e006/cover/dudley-cafe.png",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/dudley/chapters/2c246fde9e65e006/cover/dudley-cafe.png",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/antt-eats-lean/dudley/antt-eats-lean-dudley-chapters/index.html",
+          "relativePath": "index.html",
+          "sha256": "679d717b428df5b8346e373fb2f479dadc920664153fb0dc86994da72be0fd60",
+          "size": 11702,
+          "pathname": "books/antt-eats-lean/dudley/chapters/2c246fde9e65e006/index.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/dudley/chapters/2c246fde9e65e006/index.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/antt-eats-lean/dudley/antt-eats-lean-dudley-chapters/sitemap.json",
+          "relativePath": "sitemap.json",
+          "sha256": "65b641d53e0eff68c1a119ad10af5e6d2d84913c6e95faf3ee046e4bca288dc6",
+          "size": 9790,
+          "pathname": "books/antt-eats-lean/dudley/chapters/2c246fde9e65e006/sitemap.json",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/dudley/chapters/2c246fde9e65e006/sitemap.json",
           "skipped": false
         }
       ]
