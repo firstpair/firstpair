@@ -173,7 +173,9 @@ function htmlTarget(url) {
 }
 
 function injectLibraryLink(html) {
-  if (html.includes('firstpair-library-link')) {
+  // Some books style the injected control in their own stylesheet.
+  // Only an anchor with that class supplies navigation.
+  if (/<a\b[^>]*\sclass\s*=\s*["'](?:[^"']*\s)?firstpair-library-link(?=[\s"'])/i.test(html)) {
     return html
   }
 
