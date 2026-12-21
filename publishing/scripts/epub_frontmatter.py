@@ -107,7 +107,7 @@ def imprint_document(args, language: str) -> bytes:
 <head><meta charset="utf-8" /><title>Publication information — {escaped['title']}</title>
 <style type="text/css">
 body {{ margin: 0; padding: 2.2em 1.3em; background: #fff; color: #17212a; font-family: Georgia, serif; line-height: 1.5; }}
-main {{ max-width: 32em; margin: 0 auto; text-align: center; }}
+main {{ max-width: 32em; margin: 0 auto; text-align: center; word-wrap: break-word; overflow-wrap: anywhere; }}
 h1 {{ font-size: 1.65em; line-height: 1.2; margin: 0 0 0.65em; font-weight: normal; }}
 .subtitle {{ font-size: 1em; margin: 0 auto 1.7em; }}
 .author {{ font-size: 1.1em; margin: 1.7em 0 2.2em; }}

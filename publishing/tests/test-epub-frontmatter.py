@@ -54,6 +54,9 @@ class ImprintTest(unittest.TestCase):
             for name, data in chapters.items():
                 self.assertEqual(archive.read(name), data)
             imprint = ET.fromstring(archive.read(receipt['imprint']))
+            # Large type can make even the publisher's address wider than a page.
+            styles = imprint.findtext('.//h:style', namespaces=NS)
+            self.assertRegex(styles, r'main\s*\{[^}]*overflow-wrap:\s*anywhere')
             self.assertIsNotNone(imprint.find('.//h:a[@class="publisher-site"]/h:code', NS))
             self.assertEqual(archive.read('EPUB/media/firstpair-cover.png'), self.cover.read_bytes())
         # Running the source-owned packaging step twice must not append pages.
