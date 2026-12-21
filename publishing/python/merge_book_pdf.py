@@ -15,7 +15,7 @@ import stat
 from tempfile import NamedTemporaryFile
 
 from pypdf import PdfReader, PdfWriter
-from pypdf.generic import ArrayObject, Destination, IndirectObject, NullObject
+from pypdf.generic import ArrayObject, Destination, IndirectObject, NameObject, NullObject
 
 
 def _scalar(value):
@@ -156,6 +156,11 @@ def merge_book_pdf(cover: Path, body: Path, output: Path) -> dict:
     xmp = body_reader.xmp_metadata
     if xmp is not None:
         writer.xmp_metadata = xmp
+        # pypdf copies the packet bytes into a new stream. PDF readers
+        # also use the stream dictionary to recognize XMP.
+        packet = writer.root_object["/Metadata"]
+        packet[NameObject("/Type")] = NameObject("/Metadata")
+        packet[NameObject("/Subtype")] = NameObject("/XML")
     mode = stat.S_IMODE(output.stat().st_mode) if output.exists() else 0o644
     temporary_path = None
     try:

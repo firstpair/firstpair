@@ -67,6 +67,7 @@ class MergeBookPdf(unittest.TestCase):
         self.assertEqual(final["annotations"][1:], merge.shifted(source, 1)["annotations"])
         self.assertEqual(reader.metadata.title, "Body metadata")
         self.assertEqual(reader.metadata.author, "Test author")
+        self.assertNotIn("/Metadata", reader.root_object)
 
     def test_orphan_destination_refused_and_existing_output_preserved(self):
         self.blank_cover(); writer = self.body_writer()
@@ -136,7 +137,14 @@ class MergeBookPdf(unittest.TestCase):
         # The existing metadata setter uses this public clone path.
         clone = PdfWriter(clone_from=reader); clone.add_metadata({"/Title": "Final title"})
         stream = BytesIO(); clone.write(stream); stream.seek(0)
-        self.assertEqual(merge.navigation(PdfReader(stream)), merge.navigation(reader))
+        final = PdfReader(stream, strict=True)
+        self.assertEqual(merge.navigation(final), merge.navigation(reader))
+        packet = PdfReader(self.body).root_object["/Metadata"].get_data()
+        for book in (reader, final):
+            metadata = book.root_object["/Metadata"]
+            self.assertEqual(metadata.get("/Type"), "/Metadata")
+            self.assertEqual(metadata.get("/Subtype"), "/XML")
+            self.assertEqual(metadata.get_data(), packet)
 
 
 if __name__ == "__main__":
