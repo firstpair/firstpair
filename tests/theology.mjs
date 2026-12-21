@@ -6,8 +6,10 @@ const home = process.argv[2] ?? 'http://127.0.0.1:5183/'
 const browser = await chromium.launch()
 try {
   const catalog = (await (await fetch(new URL('catalog.json', home))).json()).books
-  const expected = ['talmud-name', 'behind-the-scriptures']
-  if (catalog.some(book => book.slug === 'bible-yachts')) expected.push('bible-yachts')
+  const expected = ['talmud-name', 'behind-the-scriptures', 'bible-yachts']
+  const bible = catalog.find(book => book.slug === 'bible-yachts')
+  assert(bible?.cover && bible.headboard && bible.cover !== bible.headboard)
+  assert.equal(bible.headboardLayout, 'banner')
   for (const width of [360, 1440]) {
     const page = await browser.newPage({ viewport: { width, height: 920 }, reducedMotion: 'reduce' })
     await page.goto(home + '#library-shelf-theology')
@@ -29,25 +31,24 @@ try {
         assert.equal(await book.count(), 1, shelf + ' / ' + slug)
         assert(await book.isVisible())
         const data = catalog.find(b => b.slug === slug)
+        assert.equal(await book.locator('.book-card__cover img').getAttribute('src'), data.cover)
         for (const url of [data.website, data.source].filter(Boolean)) {
           assert.equal(await book.locator('a[href="' + url + '"]').count(), 1)
         }
       }
     }
     assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth))
-    const bible = catalog.find(book => book.slug === 'bible-yachts')
-    if (bible) {
-      await page.goto(new URL('books/bible-yachts/', home).href)
-      const banner = page.locator('.book-detail__banner')
-      await banner.waitFor({ state: 'visible' })
-      assert.equal(await banner.getAttribute('src'), bible.headboard)
-      await banner.evaluate(img => img.decode())
-      const picture = await banner.boundingBox()
-      const copy = await page.locator('.book-detail__copy').boundingBox()
-      assert(picture.y + picture.height <= copy.y + 1, 'Art overlaps the book description')
-      assert(Math.abs(picture.width / picture.height - await banner.evaluate(el => el.naturalWidth / el.naturalHeight)) < .01)
-      assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth))
-    }
+    await page.goto(new URL('books/bible-yachts/', home).href)
+    const banner = page.locator('.book-detail__banner')
+    await banner.waitFor({ state: 'visible' })
+    assert.equal(await banner.getAttribute('src'), bible.headboard)
+    await banner.evaluate(img => img.decode())
+    const picture = await banner.boundingBox()
+    const copy = await page.locator('.book-detail__copy').boundingBox()
+    assert(picture.y + picture.height <= copy.y + 1, 'Art overlaps the book description')
+    const original = await banner.evaluate(el => el.naturalWidth / el.naturalHeight)
+    assert(Math.abs(picture.width / picture.height - original) < .01)
+    assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth))
     console.log(width, 'px', home, expected.join(', '), 'on History, Theology and Programming')
     await page.close()
   }
