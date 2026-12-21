@@ -1,6 +1,6 @@
 # The Vox Guide
 
-Check your own OxCaml file with Vox. Begin with a two-line counter, ask for a proof by induction and write a stronger law in AnTT. Verify a parallel worker, follow a TypeSec query through a vault and measure an optimization that removes a list traversal. Includes the design and build plan.
+Start with a safe array lookup that returns the wrong item. Add a Boolean condition in OxCaml, replay a counterexample and prove the fix. Follow a contract through a library call and a parallel batch. Run a TypeSec query, measure a worker pool and see how to supply a stronger proof in AnTT. Includes the design and build plan.
 
 ## Current Public Editions
 

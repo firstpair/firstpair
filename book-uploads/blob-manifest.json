@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T00:56:17.696Z",
+  "updatedAt": "2026-12-21T04:14:49.349Z",
   "books": {
     "typesec": {
       "updatedAt": "2026-12-19T22:08:54.343Z",
@@ -27199,34 +27199,34 @@
       }
     },
     "vox": {
-      "updatedAt": "2026-12-20T23:07:37.779Z",
+      "updatedAt": "2026-12-21T04:14:49.348Z",
       "dryRun": false,
       "units": {
         "pdf": {
           "kind": "pdf",
           "localPath": "book-uploads/staging/vox/vox.pdf",
-          "sha256": "9077b7f131d78029e1583f210df55425a3210ba4a79061d402808be50b82ef22",
-          "size": 4646788,
-          "pathname": "books/vox/pdf/9077b7f131d78029-vox.pdf",
-          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/pdf/9077b7f131d78029-vox.pdf",
+          "sha256": "83c7cb831eb01761336c8e1d2c6a18054f53379701c12cfc2674b7969450ea60",
+          "size": 4937720,
+          "pathname": "books/vox/pdf/83c7cb831eb01761-vox.pdf",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/pdf/83c7cb831eb01761-vox.pdf",
           "skipped": false
         },
         "epub": {
           "kind": "epub",
           "localPath": "book-uploads/staging/vox/vox.epub",
-          "sha256": "c98c03e88fc82c98053194829d03a4e52a3b483bf9d2862ee1821bf31ad7fa8a",
-          "size": 2865447,
-          "pathname": "books/vox/epub/c98c03e88fc82c98-vox.epub",
-          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/epub/c98c03e88fc82c98-vox.epub",
+          "sha256": "ebf7c82566df6fa43f160d965778d8e9a04d8b96c3f049602576b7422ab0cad2",
+          "size": 2925261,
+          "pathname": "books/vox/epub/ebf7c82566df6fa4-vox.epub",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/epub/ebf7c82566df6fa4-vox.epub",
           "skipped": false
         },
         "html": {
           "kind": "html",
           "localPath": "book-uploads/staging/vox/vox.html",
-          "sha256": "80dfbef8cace2784bb6bdfb821f3a6f39fd465a7cf41adb1673f28590dcffd30",
-          "size": 4116702,
-          "pathname": "books/vox/html/80dfbef8cace2784-vox.html",
-          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/html/80dfbef8cace2784-vox.html",
+          "sha256": "7ff6cb822f2f13d0f82eb74d38a2db7adf2e25c1b2714370ee7027e6729b38c6",
+          "size": 4283053,
+          "pathname": "books/vox/html/7ff6cb822f2f13d0-vox.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/html/7ff6cb822f2f13d0-vox.html",
           "skipped": false
         },
         "cover": {
@@ -27250,9 +27250,9 @@
         "htmlChapters": {
           "kind": "htmlChapters",
           "localPath": "book-uploads/staging/vox/vox-chapters",
-          "sha256": "bb0dd061e7aa766aae02ac4b4fe4302d94e57f889278769ac3a090d00e71006b",
-          "pathnamePrefix": "books/vox/chapters/bb0dd061e7aa766a",
-          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/bb0dd061e7aa766a/index.html",
+          "sha256": "355facf386b39a59d6052267fcfceed3a94693433fc4a6d1ac9034743870770e",
+          "pathnamePrefix": "books/vox/chapters/355facf386b39a59",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/index.html",
           "skipped": false,
           "files": [
             {
@@ -27260,476 +27260,620 @@
               "relativePath": "book.css",
               "sha256": "0874be6ef22aedd15964fea7ece55f136e208ae3129f369d474b67b88e255061",
               "size": 2821,
-              "pathname": "books/vox/chapters/bb0dd061e7aa766a/book.css",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/bb0dd061e7aa766a/book.css",
+              "pathname": "books/vox/chapters/355facf386b39a59/book.css",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/book.css",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/vox/vox-chapters/chapter-001.html",
               "relativePath": "chapter-001.html",
-              "sha256": "9a425f3b24a6d58d0b963404fc203c61efc65803e93f9ec41a26231e3dd5be90",
-              "size": 2549,
-              "pathname": "books/vox/chapters/bb0dd061e7aa766a/chapter-001.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/bb0dd061e7aa766a/chapter-001.html",
+              "sha256": "e1e95f891818a5464f39dfdb99af7f3ae2eb544696f07fba158cf99e960107cd",
+              "size": 2586,
+              "pathname": "books/vox/chapters/355facf386b39a59/chapter-001.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-001.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/vox/vox-chapters/chapter-002.html",
               "relativePath": "chapter-002.html",
-              "sha256": "22130f1906cb158b65a1cee21d9ded07805ecf05cd32ca54c02e1b7e94015215",
-              "size": 7965,
-              "pathname": "books/vox/chapters/bb0dd061e7aa766a/chapter-002.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/bb0dd061e7aa766a/chapter-002.html",
+              "sha256": "c8750a2e2f7173312281eeed11f4c88db96ae68ccf27e90e8ea6071e6e9197a5",
+              "size": 10640,
+              "pathname": "books/vox/chapters/355facf386b39a59/chapter-002.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-002.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/vox/vox-chapters/chapter-003.html",
               "relativePath": "chapter-003.html",
-              "sha256": "aed787a4260c231b568133574137e54d7e2258b65ede34ee05eff7f2b78d0fb3",
-              "size": 13970,
-              "pathname": "books/vox/chapters/bb0dd061e7aa766a/chapter-003.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/bb0dd061e7aa766a/chapter-003.html",
+              "sha256": "39a3007c7555dbf68c81ba92ef64ad77adc3f3586728aa55508d6c3ab1a72c62",
+              "size": 14194,
+              "pathname": "books/vox/chapters/355facf386b39a59/chapter-003.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-003.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/vox/vox-chapters/chapter-004.html",
               "relativePath": "chapter-004.html",
-              "sha256": "9055d4b2fc08fd5cd95fdf9e10ea79c22090441af56637a8035368af61104206",
-              "size": 24913,
-              "pathname": "books/vox/chapters/bb0dd061e7aa766a/chapter-004.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/bb0dd061e7aa766a/chapter-004.html",
+              "sha256": "0f7122b755f4eb9fab4ed4aec03bbd31e33b2a9e4626d249b9794645b6e76773",
+              "size": 25116,
+              "pathname": "books/vox/chapters/355facf386b39a59/chapter-004.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-004.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/vox/vox-chapters/chapter-005.html",
               "relativePath": "chapter-005.html",
-              "sha256": "8be0f2dfca1c03bedc77b8c6219daddc59a7f73e6710fe79db90c09a9e434c18",
-              "size": 19023,
-              "pathname": "books/vox/chapters/bb0dd061e7aa766a/chapter-005.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/bb0dd061e7aa766a/chapter-005.html",
+              "sha256": "862759e97ed14c6cea93c1026a69416dcffe5a254bd4aeb836ff9537c9d2ed86",
+              "size": 16006,
+              "pathname": "books/vox/chapters/355facf386b39a59/chapter-005.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-005.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/vox/vox-chapters/chapter-006.html",
               "relativePath": "chapter-006.html",
-              "sha256": "3fe4ea3f28c15589a8e22d2c58b6bbcb2eac9583a4d2c8280b4b9ba9ddce210c",
-              "size": 25113,
-              "pathname": "books/vox/chapters/bb0dd061e7aa766a/chapter-006.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/bb0dd061e7aa766a/chapter-006.html",
+              "sha256": "464c45da452558dd472d7239815931ea9e0d2ac90158b51d22aaaa91291fba7e",
+              "size": 19048,
+              "pathname": "books/vox/chapters/355facf386b39a59/chapter-006.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-006.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/vox/vox-chapters/chapter-007.html",
               "relativePath": "chapter-007.html",
-              "sha256": "472faae925ceb110129185ae8fbbc0df17252762be3024c4d961f1e95e6cdd27",
-              "size": 29463,
-              "pathname": "books/vox/chapters/bb0dd061e7aa766a/chapter-007.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/bb0dd061e7aa766a/chapter-007.html",
+              "sha256": "a34c29e3decd9c8e8a4bca0d9de420fe44b04faaa01b263272f4771d86139d5f",
+              "size": 25150,
+              "pathname": "books/vox/chapters/355facf386b39a59/chapter-007.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-007.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/vox/vox-chapters/chapter-008.html",
               "relativePath": "chapter-008.html",
-              "sha256": "57890e8a44174f010f1d467fe61c6014ba066bd499ca8c28354e57d379fd149c",
-              "size": 36524,
-              "pathname": "books/vox/chapters/bb0dd061e7aa766a/chapter-008.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/bb0dd061e7aa766a/chapter-008.html",
+              "sha256": "3281ed5a417def8fea4a6be3a21892fd8d029fee5ac2260f778cb06f6b374f24",
+              "size": 29500,
+              "pathname": "books/vox/chapters/355facf386b39a59/chapter-008.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-008.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/vox/vox-chapters/chapter-009.html",
               "relativePath": "chapter-009.html",
-              "sha256": "c228417579445274dda9116e9c24b67410b3cbcb0c8fc4be902a84ee27635fd1",
-              "size": 32520,
-              "pathname": "books/vox/chapters/bb0dd061e7aa766a/chapter-009.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/bb0dd061e7aa766a/chapter-009.html",
+              "sha256": "83180ffe104252d2bf6499012d49e9cc0b3d7261b883152482c58b562998e9f7",
+              "size": 36561,
+              "pathname": "books/vox/chapters/355facf386b39a59/chapter-009.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-009.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/vox/vox-chapters/chapter-010.html",
               "relativePath": "chapter-010.html",
-              "sha256": "240463ad7309974c1699fa1dd94fe47c4007d82f076eb4a4b92f97d8207724c7",
-              "size": 29420,
-              "pathname": "books/vox/chapters/bb0dd061e7aa766a/chapter-010.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/bb0dd061e7aa766a/chapter-010.html",
+              "sha256": "2f3f65674c0c7d969df16a42c76646ef021f861b56e5dee9e081293fe1b60c3a",
+              "size": 32611,
+              "pathname": "books/vox/chapters/355facf386b39a59/chapter-010.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-010.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/vox/vox-chapters/chapter-011.html",
               "relativePath": "chapter-011.html",
-              "sha256": "681a3f49077b9502f93c0a8239caa9234f3a4facb89ea145b9388b5960cd3757",
-              "size": 24853,
-              "pathname": "books/vox/chapters/bb0dd061e7aa766a/chapter-011.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/bb0dd061e7aa766a/chapter-011.html",
+              "sha256": "5ff8c458330501d2f695a657666aba9b9be7b098f06bb0c6b873dc681171c037",
+              "size": 29469,
+              "pathname": "books/vox/chapters/355facf386b39a59/chapter-011.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-011.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/vox/vox-chapters/chapter-012.html",
               "relativePath": "chapter-012.html",
-              "sha256": "cae71af3f81c96ca7838df8dacdc313c46ec1e4f87ea0cc09696f8f5feb2e0d0",
-              "size": 30140,
-              "pathname": "books/vox/chapters/bb0dd061e7aa766a/chapter-012.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/bb0dd061e7aa766a/chapter-012.html",
+              "sha256": "a71c219dd6fa03afa328a07834f06371acea3edd673e65bdf07ae310cb0e6dae",
+              "size": 24890,
+              "pathname": "books/vox/chapters/355facf386b39a59/chapter-012.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-012.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/vox/vox-chapters/chapter-013.html",
               "relativePath": "chapter-013.html",
-              "sha256": "1567556e4d933f815fc4f8236d27c0f2760431bb20e0c5cc3199c709cd8ce0c4",
-              "size": 33119,
-              "pathname": "books/vox/chapters/bb0dd061e7aa766a/chapter-013.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/bb0dd061e7aa766a/chapter-013.html",
+              "sha256": "c1ca4656dd1ce24670cd660b456558be02198332442f6ec972dfe7de4378832d",
+              "size": 30177,
+              "pathname": "books/vox/chapters/355facf386b39a59/chapter-013.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-013.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/vox/vox-chapters/chapter-014.html",
               "relativePath": "chapter-014.html",
-              "sha256": "db6f707c1a98583abb1736d80da117d72b9615569c5dd0f202c21a9df64bd1d9",
-              "size": 27054,
-              "pathname": "books/vox/chapters/bb0dd061e7aa766a/chapter-014.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/bb0dd061e7aa766a/chapter-014.html",
+              "sha256": "f7cddd7c98a13c9245f4e212f6dfa0307dc1a0ec207a017627715a20d6d8b693",
+              "size": 33156,
+              "pathname": "books/vox/chapters/355facf386b39a59/chapter-014.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-014.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/vox/vox-chapters/chapter-015.html",
               "relativePath": "chapter-015.html",
-              "sha256": "e4761643293fb0c55108916449349742da692aac4db5a535beef13e2c33954ed",
-              "size": 30324,
-              "pathname": "books/vox/chapters/bb0dd061e7aa766a/chapter-015.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/bb0dd061e7aa766a/chapter-015.html",
+              "sha256": "bd608726f71786bb47b3130cf94dc0c2fb1c6cafe8e0874d9f0167a11e316e54",
+              "size": 27091,
+              "pathname": "books/vox/chapters/355facf386b39a59/chapter-015.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-015.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/vox/vox-chapters/chapter-016.html",
               "relativePath": "chapter-016.html",
-              "sha256": "8a8b9afb3de0cc8115f73b11a7a408701138313eb37752de2b1a0dd687c2fdc0",
-              "size": 28651,
-              "pathname": "books/vox/chapters/bb0dd061e7aa766a/chapter-016.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/bb0dd061e7aa766a/chapter-016.html",
+              "sha256": "3ed01d93d77731f5fd3907d22c726da3648cfce9787f0f0ee1f0349de424e464",
+              "size": 30361,
+              "pathname": "books/vox/chapters/355facf386b39a59/chapter-016.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-016.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/vox/vox-chapters/chapter-017.html",
               "relativePath": "chapter-017.html",
-              "sha256": "b0a03c9e3709dbe316cc707c509848342056dd8877063ab520c04aec5956138b",
-              "size": 25303,
-              "pathname": "books/vox/chapters/bb0dd061e7aa766a/chapter-017.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/bb0dd061e7aa766a/chapter-017.html",
+              "sha256": "3723396cc196cb9f9ca05acdae825acb644e0d539ca966b0b7b8eef37b58bd37",
+              "size": 28688,
+              "pathname": "books/vox/chapters/355facf386b39a59/chapter-017.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-017.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/vox/vox-chapters/chapter-018.html",
               "relativePath": "chapter-018.html",
-              "sha256": "1196e71b4994e538a64440f72de69906bb08431a692404ab742ed74f9eba9f70",
-              "size": 21731,
-              "pathname": "books/vox/chapters/bb0dd061e7aa766a/chapter-018.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/bb0dd061e7aa766a/chapter-018.html",
+              "sha256": "4a662555cd419425f34c8551c9d58351e95fe6adcd731e6b47aded48e932438e",
+              "size": 25340,
+              "pathname": "books/vox/chapters/355facf386b39a59/chapter-018.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-018.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/vox/vox-chapters/chapter-019.html",
               "relativePath": "chapter-019.html",
-              "sha256": "048e046fadc71694c882a31f92af10f94eae7363e8a3868b3e75420220a6acfc",
-              "size": 11304,
-              "pathname": "books/vox/chapters/bb0dd061e7aa766a/chapter-019.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/bb0dd061e7aa766a/chapter-019.html",
+              "sha256": "7ba68b02683638992a3d8560b9e506aafc16adc35058c98c3dd3f2585db4ef3c",
+              "size": 21784,
+              "pathname": "books/vox/chapters/355facf386b39a59/chapter-019.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-019.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/vox/vox-chapters/chapter-020.html",
               "relativePath": "chapter-020.html",
-              "sha256": "6353313749ddcddb6c139d84083f08b5afc973ab4bd40ba7ca39a01f6094ea07",
-              "size": 12165,
-              "pathname": "books/vox/chapters/bb0dd061e7aa766a/chapter-020.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/bb0dd061e7aa766a/chapter-020.html",
+              "sha256": "9376d4d6af6b7ee8476b8b7a15db851ec7126774febb93d840d5789a020a60f7",
+              "size": 20329,
+              "pathname": "books/vox/chapters/355facf386b39a59/chapter-020.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-020.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/vox/vox-chapters/chapter-021.html",
               "relativePath": "chapter-021.html",
-              "sha256": "aed1ff0c62985618b834d973846db85667fd165e2d185da6b8db381d001d6adc",
-              "size": 12038,
-              "pathname": "books/vox/chapters/bb0dd061e7aa766a/chapter-021.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/bb0dd061e7aa766a/chapter-021.html",
+              "sha256": "39f1d77b6465b42eb7db290ca7d456e1c9b82bab61074eb786bcd54e302e6ace",
+              "size": 22678,
+              "pathname": "books/vox/chapters/355facf386b39a59/chapter-021.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-021.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/vox/vox-chapters/chapter-022.html",
               "relativePath": "chapter-022.html",
-              "sha256": "499d1397b8a52e9778cc2039d1af5114eba277e49682a81cab62c04f055557dc",
-              "size": 9696,
-              "pathname": "books/vox/chapters/bb0dd061e7aa766a/chapter-022.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/bb0dd061e7aa766a/chapter-022.html",
+              "sha256": "a8346dc5b2b48e2e8301a5a93180034ec0ba71ac3f23bb35827b5351d725e2f6",
+              "size": 24269,
+              "pathname": "books/vox/chapters/355facf386b39a59/chapter-022.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-022.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/vox/vox-chapters/chapter-023.html",
               "relativePath": "chapter-023.html",
-              "sha256": "ea690ffddff6a49408728fa6edae590fcd813a2fef8a1e774b87cfd3f4cf2d31",
-              "size": 21674,
-              "pathname": "books/vox/chapters/bb0dd061e7aa766a/chapter-023.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/bb0dd061e7aa766a/chapter-023.html",
+              "sha256": "b17b5124911d764a16fbc0276a3b7cb126824f242dce239211fe729d8c84aa01",
+              "size": 24124,
+              "pathname": "books/vox/chapters/355facf386b39a59/chapter-023.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-023.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/vox/vox-chapters/chapter-024.html",
               "relativePath": "chapter-024.html",
-              "sha256": "d358e2d0747019cf7f56034e3c55acee36cfe9d70835a38b2833f2123f56aab0",
-              "size": 13594,
-              "pathname": "books/vox/chapters/bb0dd061e7aa766a/chapter-024.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/bb0dd061e7aa766a/chapter-024.html",
+              "sha256": "c91fbfeccfb4dd0927020c71c816fac19f5f0b28dd244b9d47b1ffca2793aef7",
+              "size": 24922,
+              "pathname": "books/vox/chapters/355facf386b39a59/chapter-024.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-024.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/vox/vox-chapters/chapter-025.html",
               "relativePath": "chapter-025.html",
-              "sha256": "2f0b55a724a4ba238a5ba834b443d4f18f791b552892a79a9f78e6fcbb894617",
-              "size": 15472,
-              "pathname": "books/vox/chapters/bb0dd061e7aa766a/chapter-025.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/bb0dd061e7aa766a/chapter-025.html",
+              "sha256": "f5af44fa1294f88400dc42473363d332b36521c205df7cf6324ed61238879202",
+              "size": 18114,
+              "pathname": "books/vox/chapters/355facf386b39a59/chapter-025.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-025.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/vox/vox-chapters/chapter-026.html",
               "relativePath": "chapter-026.html",
-              "sha256": "b64701685088334135bb9fb5273e638c5ace2337f3e3129e5bc18eb61158e9b2",
-              "size": 20399,
-              "pathname": "books/vox/chapters/bb0dd061e7aa766a/chapter-026.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/bb0dd061e7aa766a/chapter-026.html",
+              "sha256": "ecc4c383729aae0ba6a3ae6aa0607397a6311b4ce2c68ec91f6a591b88c5a9d1",
+              "size": 20158,
+              "pathname": "books/vox/chapters/355facf386b39a59/chapter-026.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-026.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/vox/vox-chapters/chapter-027.html",
               "relativePath": "chapter-027.html",
-              "sha256": "a1de485e2ccdfa3765bdb2cef4160f1f79e206849ff5207dce42cc139ba8f51e",
-              "size": 7771,
-              "pathname": "books/vox/chapters/bb0dd061e7aa766a/chapter-027.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/bb0dd061e7aa766a/chapter-027.html",
+              "sha256": "006f9ca940a5bbdff5d5e49903b2f812f3cb2a228f5a1775c6651038d1c9d129",
+              "size": 11349,
+              "pathname": "books/vox/chapters/355facf386b39a59/chapter-027.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-027.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/vox/vox-chapters/chapter-028.html",
               "relativePath": "chapter-028.html",
-              "sha256": "61f3e04c27a2b28e7e8fcf5d621ae141972ffb7846afc5336025a60a1dff6ae7",
-              "size": 8746,
-              "pathname": "books/vox/chapters/bb0dd061e7aa766a/chapter-028.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/bb0dd061e7aa766a/chapter-028.html",
+              "sha256": "e7916ec384bb7fe06fdedfef7ece674a3895cb736f520df3cee84cf33a62c1e3",
+              "size": 12202,
+              "pathname": "books/vox/chapters/355facf386b39a59/chapter-028.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-028.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/vox/vox-chapters/chapter-029.html",
               "relativePath": "chapter-029.html",
-              "sha256": "fd03070b6d3c069afd6d1593813c32bac8769d803451546258c6d61f2231751a",
-              "size": 9379,
-              "pathname": "books/vox/chapters/bb0dd061e7aa766a/chapter-029.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/bb0dd061e7aa766a/chapter-029.html",
+              "sha256": "06f97797e1a989e85e3f3d9227d7ebf0f47295902e060b47588fc450c858d934",
+              "size": 12075,
+              "pathname": "books/vox/chapters/355facf386b39a59/chapter-029.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-029.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/vox/vox-chapters/chapter-030.html",
               "relativePath": "chapter-030.html",
-              "sha256": "e7a03a1a306de24e65f72876f7af08af107e883c72012f97790f9cfcd0223bd5",
-              "size": 7869,
-              "pathname": "books/vox/chapters/bb0dd061e7aa766a/chapter-030.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/bb0dd061e7aa766a/chapter-030.html",
+              "sha256": "fcecbe64fc4411f1ba80672f1f368f2b460a68f2d24518767e135a4f34b4e84f",
+              "size": 9733,
+              "pathname": "books/vox/chapters/355facf386b39a59/chapter-030.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-030.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/vox/vox-chapters/chapter-031.html",
               "relativePath": "chapter-031.html",
-              "sha256": "fc518311cd0c33c516bfc743ea3a72ca819295b1aa1d0bb1b9094f77bebd7f7b",
-              "size": 14452,
-              "pathname": "books/vox/chapters/bb0dd061e7aa766a/chapter-031.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/bb0dd061e7aa766a/chapter-031.html",
+              "sha256": "d4d6a45c73c908bcf76914b5bcc97b06e5421feced0b5000d2fb07609a8f1727",
+              "size": 22129,
+              "pathname": "books/vox/chapters/355facf386b39a59/chapter-031.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-031.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/vox/vox-chapters/chapter-032.html",
               "relativePath": "chapter-032.html",
-              "sha256": "cf914bf9078d6ea7a45c7a24eac408fa07436cbd0b69c81a869f5294984417f0",
-              "size": 3656,
-              "pathname": "books/vox/chapters/bb0dd061e7aa766a/chapter-032.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/bb0dd061e7aa766a/chapter-032.html",
+              "sha256": "2348ec41528d099c8ad52ec8051dad4679e254b2ed39b0bb009ebcfe02564a3a",
+              "size": 13631,
+              "pathname": "books/vox/chapters/355facf386b39a59/chapter-032.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-032.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/vox/vox-chapters/chapter-033.html",
               "relativePath": "chapter-033.html",
-              "sha256": "3dc4cc27196ed7350414522cd1416b4686ac606c538de23af0380de8a09e7324",
-              "size": 30667,
-              "pathname": "books/vox/chapters/bb0dd061e7aa766a/chapter-033.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/bb0dd061e7aa766a/chapter-033.html",
+              "sha256": "41854b31e69298682af3b320c074b0afd3dbef4eaffb7d1ed473a5c5ceb7e621",
+              "size": 15509,
+              "pathname": "books/vox/chapters/355facf386b39a59/chapter-033.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-033.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/vox/vox-chapters/chapter-034.html",
               "relativePath": "chapter-034.html",
-              "sha256": "c3668597d645d7c1ba3f579e2f94a809dc9a68947c85d575d0b1f7539560911f",
-              "size": 13997,
-              "pathname": "books/vox/chapters/bb0dd061e7aa766a/chapter-034.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/bb0dd061e7aa766a/chapter-034.html",
+              "sha256": "389b5bf068684bbac3ad29f1f794d419c37bfd6a398bd5b501c493a4e22e93c1",
+              "size": 20436,
+              "pathname": "books/vox/chapters/355facf386b39a59/chapter-034.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-034.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/vox/vox-chapters/chapter-035.html",
               "relativePath": "chapter-035.html",
-              "sha256": "057cce503324666e74b6eeab9f1d19379474b910ba67d266402e8ac19d5cf609",
-              "size": 14817,
-              "pathname": "books/vox/chapters/bb0dd061e7aa766a/chapter-035.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/bb0dd061e7aa766a/chapter-035.html",
+              "sha256": "290c16d493b2195d2e1ea88ae89167a4e1db9c443159d85eb08a1409f3d836bc",
+              "size": 7808,
+              "pathname": "books/vox/chapters/355facf386b39a59/chapter-035.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-035.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/vox/vox-chapters/chapter-036.html",
               "relativePath": "chapter-036.html",
-              "sha256": "49a73be23b7e1d6a93b1a51e4b4c7a224e0adb4682be836342765fa89edfae39",
-              "size": 12232,
-              "pathname": "books/vox/chapters/bb0dd061e7aa766a/chapter-036.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/bb0dd061e7aa766a/chapter-036.html",
+              "sha256": "b05216b5ae2cf1b40aef0eac22c5cc4f5e48e362fde7feb40d4a98521096ee7e",
+              "size": 10521,
+              "pathname": "books/vox/chapters/355facf386b39a59/chapter-036.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-036.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/vox/vox-chapters/chapter-037.html",
               "relativePath": "chapter-037.html",
-              "sha256": "6df37c4c0825dda04d83c1b54e232604e97fcef9fc28a7723c3953c980b6cb83",
-              "size": 9560,
-              "pathname": "books/vox/chapters/bb0dd061e7aa766a/chapter-037.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/bb0dd061e7aa766a/chapter-037.html",
+              "sha256": "9b4ea52a577f27fed2fa70b19b014336f26c7671875dae127c4c01beb450f538",
+              "size": 9432,
+              "pathname": "books/vox/chapters/355facf386b39a59/chapter-037.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-037.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/vox/vox-chapters/chapter-038.html",
               "relativePath": "chapter-038.html",
-              "sha256": "7ef4d9627e892b25b7c51b72e3fe1cb5aaa4c8b54d56bfe1ec717009dee5302f",
-              "size": 21065,
-              "pathname": "books/vox/chapters/bb0dd061e7aa766a/chapter-038.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/bb0dd061e7aa766a/chapter-038.html",
+              "sha256": "f565a806a082193695306b6445d8d98377f741bd03117fc9c2e036010f83c0fb",
+              "size": 8716,
+              "pathname": "books/vox/chapters/355facf386b39a59/chapter-038.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-038.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/vox/vox-chapters/chapter-039.html",
               "relativePath": "chapter-039.html",
-              "sha256": "99f88d1ca05707c014da3f8913f5439349a871e0077ed26cd46a66a81479cf6f",
-              "size": 14467,
-              "pathname": "books/vox/chapters/bb0dd061e7aa766a/chapter-039.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/bb0dd061e7aa766a/chapter-039.html",
+              "sha256": "9c924d729326d8064f066301037f1125b22edfdca72a683501ec90df49e0d785",
+              "size": 9352,
+              "pathname": "books/vox/chapters/355facf386b39a59/chapter-039.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-039.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/vox/vox-chapters/chapter-040.html",
               "relativePath": "chapter-040.html",
-              "sha256": "b5156c00684f0f54cca466974bd50a02e86608d7eb94056f911e8b7eab4d5372",
-              "size": 6218,
-              "pathname": "books/vox/chapters/bb0dd061e7aa766a/chapter-040.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/bb0dd061e7aa766a/chapter-040.html",
+              "sha256": "df04ff02b59d3e3e2a141f45ff17be81ca4c17e84097d6a64df1232597909186",
+              "size": 14489,
+              "pathname": "books/vox/chapters/355facf386b39a59/chapter-040.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-040.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/vox/vox-chapters/chapter-041.html",
               "relativePath": "chapter-041.html",
-              "sha256": "1807b21f2cdb8b31aef3d637624b2db5209c42205c8c8ca0f45a75dadc703d99",
-              "size": 6566,
-              "pathname": "books/vox/chapters/bb0dd061e7aa766a/chapter-041.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/bb0dd061e7aa766a/chapter-041.html",
+              "sha256": "3b863566fa6c062ffe1d42f08ca388a0de4ed6683995e1acee5e7ba16b435e13",
+              "size": 3693,
+              "pathname": "books/vox/chapters/355facf386b39a59/chapter-041.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-041.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/vox/vox-chapters/chapter-042.html",
               "relativePath": "chapter-042.html",
-              "sha256": "1be9cbc525adc1a3272e7ef66471a004259b69b10c021823be06468bda3057be",
-              "size": 5624,
-              "pathname": "books/vox/chapters/bb0dd061e7aa766a/chapter-042.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/bb0dd061e7aa766a/chapter-042.html",
+              "sha256": "1538046dfde36b5f853d15cf97a331447556e1b1c67f634626cbde9bdde40bee",
+              "size": 30704,
+              "pathname": "books/vox/chapters/355facf386b39a59/chapter-042.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-042.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/vox/vox-chapters/chapter-043.html",
               "relativePath": "chapter-043.html",
-              "sha256": "46032673646357da64d3213d197ffb55c316963b71cf4e47d28b92f82f73445b",
-              "size": 6282,
-              "pathname": "books/vox/chapters/bb0dd061e7aa766a/chapter-043.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/bb0dd061e7aa766a/chapter-043.html",
+              "sha256": "81173c988bf097fc5b53d904ffbd990fcb3c2fbd6cbd5f27cdfbae4b928f5989",
+              "size": 14034,
+              "pathname": "books/vox/chapters/355facf386b39a59/chapter-043.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-043.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/vox/vox-chapters/chapter-044.html",
               "relativePath": "chapter-044.html",
-              "sha256": "957764f92a1b0adb300581a2d327cc4a4d2120249b5b19c2e3d15ca00eb0d8ab",
-              "size": 5325,
-              "pathname": "books/vox/chapters/bb0dd061e7aa766a/chapter-044.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/bb0dd061e7aa766a/chapter-044.html",
+              "sha256": "c1b727628645840efa9ce36539a427c468434490e39b1f6de7dcf52f04825baa",
+              "size": 14854,
+              "pathname": "books/vox/chapters/355facf386b39a59/chapter-044.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-044.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/vox/vox-chapters/chapter-045.html",
               "relativePath": "chapter-045.html",
-              "sha256": "13bdd9088b880f2ac1988a9a2682d1da4975f99a98364e6193d5fa3e55eba8ce",
-              "size": 4898,
-              "pathname": "books/vox/chapters/bb0dd061e7aa766a/chapter-045.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/bb0dd061e7aa766a/chapter-045.html",
+              "sha256": "b800d234600ee83fc0bdf4779d543bc501c008680d7bb910e3b9eb3e1d58dadf",
+              "size": 12269,
+              "pathname": "books/vox/chapters/355facf386b39a59/chapter-045.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-045.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/vox/vox-chapters/chapter-046.html",
               "relativePath": "chapter-046.html",
-              "sha256": "0fbf43e09844a7e8ba282aa8c325739eca627067c384d4d1b551b4076fd38caa",
-              "size": 5156,
-              "pathname": "books/vox/chapters/bb0dd061e7aa766a/chapter-046.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/bb0dd061e7aa766a/chapter-046.html",
+              "sha256": "6adc358059e00e83263a2c85970b4fd84312d54e08c9ea8a9ef84a5fbc2e1a20",
+              "size": 9597,
+              "pathname": "books/vox/chapters/355facf386b39a59/chapter-046.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-046.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/vox/vox-chapters/chapter-047.html",
               "relativePath": "chapter-047.html",
-              "sha256": "c2b798f425f66c9119be9daf1ece1663fdcade026898889921f059f18563b8d4",
-              "size": 5200,
-              "pathname": "books/vox/chapters/bb0dd061e7aa766a/chapter-047.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/bb0dd061e7aa766a/chapter-047.html",
+              "sha256": "8907abd1fdfbdf0aa0f01bdfbab464505d551def52c7aa386bf3e8662fac0160",
+              "size": 21102,
+              "pathname": "books/vox/chapters/355facf386b39a59/chapter-047.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-047.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/vox/vox-chapters/chapter-048.html",
               "relativePath": "chapter-048.html",
-              "sha256": "9c20bc211f74d83c034191e36f0928552987f9a48eec6d026fc961d2487e0b9e",
-              "size": 5326,
-              "pathname": "books/vox/chapters/bb0dd061e7aa766a/chapter-048.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/bb0dd061e7aa766a/chapter-048.html",
+              "sha256": "9a87e30a1b815d884eafeea10edd1c81153b660e3dbd1c77da590f974678948f",
+              "size": 14504,
+              "pathname": "books/vox/chapters/355facf386b39a59/chapter-048.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-048.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/vox/vox-chapters/chapter-049.html",
               "relativePath": "chapter-049.html",
-              "sha256": "8a0c48aa833c7e91f80098013290b75718ba06379e50ef5e6c9347ff9b7799e7",
-              "size": 5067,
-              "pathname": "books/vox/chapters/bb0dd061e7aa766a/chapter-049.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/bb0dd061e7aa766a/chapter-049.html",
+              "sha256": "e0241020a51d391f3971ca9725ae50d974272c4138869b6879bddefc75aa449d",
+              "size": 6255,
+              "pathname": "books/vox/chapters/355facf386b39a59/chapter-049.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-049.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/vox/vox-chapters/chapter-050.html",
               "relativePath": "chapter-050.html",
-              "sha256": "123dd12a8302a215adc347ac868b49ff9e95153fc535812926420df201602438",
-              "size": 5192,
-              "pathname": "books/vox/chapters/bb0dd061e7aa766a/chapter-050.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/bb0dd061e7aa766a/chapter-050.html",
+              "sha256": "23f53714c289b0a9584b19561d4863797830d7af814aa3e4a7934457794f1ec1",
+              "size": 6603,
+              "pathname": "books/vox/chapters/355facf386b39a59/chapter-050.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-050.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/vox/vox-chapters/chapter-051.html",
               "relativePath": "chapter-051.html",
-              "sha256": "6da004329f0633560f4072c60e8935658efe6c8da56a2650de1be345dab54a89",
-              "size": 5515,
-              "pathname": "books/vox/chapters/bb0dd061e7aa766a/chapter-051.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/bb0dd061e7aa766a/chapter-051.html",
+              "sha256": "f436aef4919bc7233c781a1a74321c6aca7d173e82972100c71e02add5909433",
+              "size": 5661,
+              "pathname": "books/vox/chapters/355facf386b39a59/chapter-051.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-051.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/vox/vox-chapters/chapter-052.html",
               "relativePath": "chapter-052.html",
-              "sha256": "93502f542fb0bb02f931e7180a1262cdc245f4f140e8521eb824b7d413e33a0f",
-              "size": 4241,
-              "pathname": "books/vox/chapters/bb0dd061e7aa766a/chapter-052.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/bb0dd061e7aa766a/chapter-052.html",
+              "sha256": "1011104883b41cd70dbaaf0c5e79c3d7443b3a9518429fd679c45aebcb92c1b5",
+              "size": 6319,
+              "pathname": "books/vox/chapters/355facf386b39a59/chapter-052.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-052.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/vox/vox-chapters/chapter-053.html",
+              "relativePath": "chapter-053.html",
+              "sha256": "6dc65326876166df1b5881a60550b1e84872330729a7bb8d3e7e9fadf97ac700",
+              "size": 5362,
+              "pathname": "books/vox/chapters/355facf386b39a59/chapter-053.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-053.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/vox/vox-chapters/chapter-054.html",
+              "relativePath": "chapter-054.html",
+              "sha256": "152039add1d50bfb8a1aec31ce27e51cf2c0f7e098c36e2ccb92f45acbe17cfe",
+              "size": 4935,
+              "pathname": "books/vox/chapters/355facf386b39a59/chapter-054.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-054.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/vox/vox-chapters/chapter-055.html",
+              "relativePath": "chapter-055.html",
+              "sha256": "440834300853d1df8946d6a0111d59e6fc573b1aef9916942bef5ec15af72980",
+              "size": 5193,
+              "pathname": "books/vox/chapters/355facf386b39a59/chapter-055.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-055.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/vox/vox-chapters/chapter-056.html",
+              "relativePath": "chapter-056.html",
+              "sha256": "61e3d019520b621878a4a16b4bd8b142559f9d2cfe7ab74b4c43867ed2a022f9",
+              "size": 5237,
+              "pathname": "books/vox/chapters/355facf386b39a59/chapter-056.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-056.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/vox/vox-chapters/chapter-057.html",
+              "relativePath": "chapter-057.html",
+              "sha256": "67a1b2223f85a18fc7f9046662d689ec43e9ddf84147fa7c2d04f7b05b121939",
+              "size": 5363,
+              "pathname": "books/vox/chapters/355facf386b39a59/chapter-057.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-057.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/vox/vox-chapters/chapter-058.html",
+              "relativePath": "chapter-058.html",
+              "sha256": "e590ab64d0359bb6f57b8005368ad7b9174f001fbabb803674292ecb030b3bf6",
+              "size": 5104,
+              "pathname": "books/vox/chapters/355facf386b39a59/chapter-058.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-058.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/vox/vox-chapters/chapter-059.html",
+              "relativePath": "chapter-059.html",
+              "sha256": "6c7500189f1380c89849927dd7d17ac38134672fc947463bb41dd83eaeab8dac",
+              "size": 5229,
+              "pathname": "books/vox/chapters/355facf386b39a59/chapter-059.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-059.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/vox/vox-chapters/chapter-060.html",
+              "relativePath": "chapter-060.html",
+              "sha256": "2f6e1139b55bcdf62a70742ebd594e251fe73de2e01da53634693bc163b87149",
+              "size": 5552,
+              "pathname": "books/vox/chapters/355facf386b39a59/chapter-060.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-060.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/vox/vox-chapters/chapter-061.html",
+              "relativePath": "chapter-061.html",
+              "sha256": "0bdc3d56e11c190b019b5fe649a9665553b49e5d07672440ad9839d62ff26164",
+              "size": 5247,
+              "pathname": "books/vox/chapters/355facf386b39a59/chapter-061.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-061.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/vox/vox-chapters/chapter-062.html",
+              "relativePath": "chapter-062.html",
+              "sha256": "5728061f1beb6d42f00ab0d876591282350bc8ea8b7c8d190c9e9cfbaf745c4d",
+              "size": 5148,
+              "pathname": "books/vox/chapters/355facf386b39a59/chapter-062.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-062.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/vox/vox-chapters/chapter-063.html",
+              "relativePath": "chapter-063.html",
+              "sha256": "b46fb8ce7afa4ccaa58d777e9f22ebfa19e37f4b7a29357e589cfe41ee41e37a",
+              "size": 5040,
+              "pathname": "books/vox/chapters/355facf386b39a59/chapter-063.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-063.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/vox/vox-chapters/chapter-064.html",
+              "relativePath": "chapter-064.html",
+              "sha256": "36fd8ee2c2d878250a43ba23d789e4eb6944aa947e76ea55df4b03a774766012",
+              "size": 5048,
+              "pathname": "books/vox/chapters/355facf386b39a59/chapter-064.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-064.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/vox/vox-chapters/chapter-065.html",
+              "relativePath": "chapter-065.html",
+              "sha256": "a03d16348c458072d4f7db4f54b4b8b08429de76e02d4cf48df5bb2d4473fc5a",
+              "size": 5141,
+              "pathname": "books/vox/chapters/355facf386b39a59/chapter-065.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-065.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/vox/vox-chapters/chapter-066.html",
+              "relativePath": "chapter-066.html",
+              "sha256": "a8c872052e06b044243a0b4624b4558250bf6906a07f6a4f5c28f6966dfd7a35",
+              "size": 4925,
+              "pathname": "books/vox/chapters/355facf386b39a59/chapter-066.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-066.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/vox/vox-chapters/chapter-067.html",
+              "relativePath": "chapter-067.html",
+              "sha256": "1c93ebbab98631c7ea8a186e284865ac6abbcf0add325c50bbe3e76b61f83df5",
+              "size": 5031,
+              "pathname": "books/vox/chapters/355facf386b39a59/chapter-067.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-067.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/vox/vox-chapters/chapter-068.html",
+              "relativePath": "chapter-068.html",
+              "sha256": "b4aec71cabe8718285c857f99ec85e2baa7152ae28399a120866eac574dc4fa6",
+              "size": 4132,
+              "pathname": "books/vox/chapters/355facf386b39a59/chapter-068.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-068.html",
               "skipped": false
             },
             {
@@ -27737,26 +27881,26 @@
               "relativePath": "cover/vox-cover.png",
               "sha256": "c296df0550ed0f6ee5e94aac6ea5b1205e4856c65bf14e0bc9ac7e541f82635f",
               "size": 2631534,
-              "pathname": "books/vox/chapters/bb0dd061e7aa766a/cover/vox-cover.png",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/bb0dd061e7aa766a/cover/vox-cover.png",
+              "pathname": "books/vox/chapters/355facf386b39a59/cover/vox-cover.png",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/cover/vox-cover.png",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/vox/vox-chapters/index.html",
               "relativePath": "index.html",
-              "sha256": "55e06376355a45501f5c9324dbf070b725d0c99ab85c6088a08d8f0eefc2660d",
-              "size": 38401,
-              "pathname": "books/vox/chapters/bb0dd061e7aa766a/index.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/bb0dd061e7aa766a/index.html",
+              "sha256": "6cf4fb16af23deb1f598ec8f45e057e8559df2021887b75523d4d5684f1f44a1",
+              "size": 49088,
+              "pathname": "books/vox/chapters/355facf386b39a59/index.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/index.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/vox/vox-chapters/sitemap.json",
               "relativePath": "sitemap.json",
-              "sha256": "3ad515ae89f73aa8ec3833e15f5bcbd9c449631bad819beb8496cb3f59871f36",
-              "size": 37412,
-              "pathname": "books/vox/chapters/bb0dd061e7aa766a/sitemap.json",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/bb0dd061e7aa766a/sitemap.json",
+              "sha256": "a46690bcb66bd9015774adb1e0f28c96b7088c60549dd6d70b6740d6be08151e",
+              "size": 49093,
+              "pathname": "books/vox/chapters/355facf386b39a59/sitemap.json",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/sitemap.json",
               "skipped": false
             }
           ]
@@ -32789,6 +32933,21 @@
       "pathname": "books/verification-over-ontology/headboard/d33ab2a664a5ea9c-verification-over-ontology-headboard.png",
       "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/verification-over-ontology/headboard/d33ab2a664a5ea9c-verification-over-ontology-headboard.png",
       "size": 2750054
+    },
+    "83c7cb831eb01761336c8e1d2c6a18054f53379701c12cfc2674b7969450ea60:4937720": {
+      "pathname": "books/vox/pdf/83c7cb831eb01761-vox.pdf",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/pdf/83c7cb831eb01761-vox.pdf",
+      "size": 4937720
+    },
+    "ebf7c82566df6fa43f160d965778d8e9a04d8b96c3f049602576b7422ab0cad2:2925261": {
+      "pathname": "books/vox/epub/ebf7c82566df6fa4-vox.epub",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/epub/ebf7c82566df6fa4-vox.epub",
+      "size": 2925261
+    },
+    "7ff6cb822f2f13d0f82eb74d38a2db7adf2e25c1b2714370ee7027e6729b38c6:4283053": {
+      "pathname": "books/vox/html/7ff6cb822f2f13d0-vox.html",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/html/7ff6cb822f2f13d0-vox.html",
+      "size": 4283053
     }
   },
   "chapterPackages": {
@@ -99244,6 +99403,660 @@
           "size": 6623,
           "pathname": "books/verification-over-ontology/chapters/2c0d13c1d2d63990/sitemap.json",
           "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/verification-over-ontology/chapters/2c0d13c1d2d63990/sitemap.json",
+          "skipped": false
+        }
+      ]
+    },
+    "355facf386b39a59d6052267fcfceed3a94693433fc4a6d1ac9034743870770e": {
+      "pathnamePrefix": "books/vox/chapters/355facf386b39a59",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/index.html",
+      "files": [
+        {
+          "localPath": "book-uploads/staging/vox/vox-chapters/book.css",
+          "relativePath": "book.css",
+          "sha256": "0874be6ef22aedd15964fea7ece55f136e208ae3129f369d474b67b88e255061",
+          "size": 2821,
+          "pathname": "books/vox/chapters/355facf386b39a59/book.css",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/book.css",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vox/vox-chapters/chapter-001.html",
+          "relativePath": "chapter-001.html",
+          "sha256": "e1e95f891818a5464f39dfdb99af7f3ae2eb544696f07fba158cf99e960107cd",
+          "size": 2586,
+          "pathname": "books/vox/chapters/355facf386b39a59/chapter-001.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-001.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vox/vox-chapters/chapter-002.html",
+          "relativePath": "chapter-002.html",
+          "sha256": "c8750a2e2f7173312281eeed11f4c88db96ae68ccf27e90e8ea6071e6e9197a5",
+          "size": 10640,
+          "pathname": "books/vox/chapters/355facf386b39a59/chapter-002.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-002.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vox/vox-chapters/chapter-003.html",
+          "relativePath": "chapter-003.html",
+          "sha256": "39a3007c7555dbf68c81ba92ef64ad77adc3f3586728aa55508d6c3ab1a72c62",
+          "size": 14194,
+          "pathname": "books/vox/chapters/355facf386b39a59/chapter-003.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-003.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vox/vox-chapters/chapter-004.html",
+          "relativePath": "chapter-004.html",
+          "sha256": "0f7122b755f4eb9fab4ed4aec03bbd31e33b2a9e4626d249b9794645b6e76773",
+          "size": 25116,
+          "pathname": "books/vox/chapters/355facf386b39a59/chapter-004.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-004.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vox/vox-chapters/chapter-005.html",
+          "relativePath": "chapter-005.html",
+          "sha256": "862759e97ed14c6cea93c1026a69416dcffe5a254bd4aeb836ff9537c9d2ed86",
+          "size": 16006,
+          "pathname": "books/vox/chapters/355facf386b39a59/chapter-005.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-005.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vox/vox-chapters/chapter-006.html",
+          "relativePath": "chapter-006.html",
+          "sha256": "464c45da452558dd472d7239815931ea9e0d2ac90158b51d22aaaa91291fba7e",
+          "size": 19048,
+          "pathname": "books/vox/chapters/355facf386b39a59/chapter-006.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-006.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vox/vox-chapters/chapter-007.html",
+          "relativePath": "chapter-007.html",
+          "sha256": "a34c29e3decd9c8e8a4bca0d9de420fe44b04faaa01b263272f4771d86139d5f",
+          "size": 25150,
+          "pathname": "books/vox/chapters/355facf386b39a59/chapter-007.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-007.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vox/vox-chapters/chapter-008.html",
+          "relativePath": "chapter-008.html",
+          "sha256": "3281ed5a417def8fea4a6be3a21892fd8d029fee5ac2260f778cb06f6b374f24",
+          "size": 29500,
+          "pathname": "books/vox/chapters/355facf386b39a59/chapter-008.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-008.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vox/vox-chapters/chapter-009.html",
+          "relativePath": "chapter-009.html",
+          "sha256": "83180ffe104252d2bf6499012d49e9cc0b3d7261b883152482c58b562998e9f7",
+          "size": 36561,
+          "pathname": "books/vox/chapters/355facf386b39a59/chapter-009.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-009.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vox/vox-chapters/chapter-010.html",
+          "relativePath": "chapter-010.html",
+          "sha256": "2f3f65674c0c7d969df16a42c76646ef021f861b56e5dee9e081293fe1b60c3a",
+          "size": 32611,
+          "pathname": "books/vox/chapters/355facf386b39a59/chapter-010.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-010.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vox/vox-chapters/chapter-011.html",
+          "relativePath": "chapter-011.html",
+          "sha256": "5ff8c458330501d2f695a657666aba9b9be7b098f06bb0c6b873dc681171c037",
+          "size": 29469,
+          "pathname": "books/vox/chapters/355facf386b39a59/chapter-011.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-011.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vox/vox-chapters/chapter-012.html",
+          "relativePath": "chapter-012.html",
+          "sha256": "a71c219dd6fa03afa328a07834f06371acea3edd673e65bdf07ae310cb0e6dae",
+          "size": 24890,
+          "pathname": "books/vox/chapters/355facf386b39a59/chapter-012.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-012.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vox/vox-chapters/chapter-013.html",
+          "relativePath": "chapter-013.html",
+          "sha256": "c1ca4656dd1ce24670cd660b456558be02198332442f6ec972dfe7de4378832d",
+          "size": 30177,
+          "pathname": "books/vox/chapters/355facf386b39a59/chapter-013.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-013.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vox/vox-chapters/chapter-014.html",
+          "relativePath": "chapter-014.html",
+          "sha256": "f7cddd7c98a13c9245f4e212f6dfa0307dc1a0ec207a017627715a20d6d8b693",
+          "size": 33156,
+          "pathname": "books/vox/chapters/355facf386b39a59/chapter-014.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-014.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vox/vox-chapters/chapter-015.html",
+          "relativePath": "chapter-015.html",
+          "sha256": "bd608726f71786bb47b3130cf94dc0c2fb1c6cafe8e0874d9f0167a11e316e54",
+          "size": 27091,
+          "pathname": "books/vox/chapters/355facf386b39a59/chapter-015.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-015.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vox/vox-chapters/chapter-016.html",
+          "relativePath": "chapter-016.html",
+          "sha256": "3ed01d93d77731f5fd3907d22c726da3648cfce9787f0f0ee1f0349de424e464",
+          "size": 30361,
+          "pathname": "books/vox/chapters/355facf386b39a59/chapter-016.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-016.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vox/vox-chapters/chapter-017.html",
+          "relativePath": "chapter-017.html",
+          "sha256": "3723396cc196cb9f9ca05acdae825acb644e0d539ca966b0b7b8eef37b58bd37",
+          "size": 28688,
+          "pathname": "books/vox/chapters/355facf386b39a59/chapter-017.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-017.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vox/vox-chapters/chapter-018.html",
+          "relativePath": "chapter-018.html",
+          "sha256": "4a662555cd419425f34c8551c9d58351e95fe6adcd731e6b47aded48e932438e",
+          "size": 25340,
+          "pathname": "books/vox/chapters/355facf386b39a59/chapter-018.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-018.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vox/vox-chapters/chapter-019.html",
+          "relativePath": "chapter-019.html",
+          "sha256": "7ba68b02683638992a3d8560b9e506aafc16adc35058c98c3dd3f2585db4ef3c",
+          "size": 21784,
+          "pathname": "books/vox/chapters/355facf386b39a59/chapter-019.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-019.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vox/vox-chapters/chapter-020.html",
+          "relativePath": "chapter-020.html",
+          "sha256": "9376d4d6af6b7ee8476b8b7a15db851ec7126774febb93d840d5789a020a60f7",
+          "size": 20329,
+          "pathname": "books/vox/chapters/355facf386b39a59/chapter-020.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-020.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vox/vox-chapters/chapter-021.html",
+          "relativePath": "chapter-021.html",
+          "sha256": "39f1d77b6465b42eb7db290ca7d456e1c9b82bab61074eb786bcd54e302e6ace",
+          "size": 22678,
+          "pathname": "books/vox/chapters/355facf386b39a59/chapter-021.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-021.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vox/vox-chapters/chapter-022.html",
+          "relativePath": "chapter-022.html",
+          "sha256": "a8346dc5b2b48e2e8301a5a93180034ec0ba71ac3f23bb35827b5351d725e2f6",
+          "size": 24269,
+          "pathname": "books/vox/chapters/355facf386b39a59/chapter-022.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-022.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vox/vox-chapters/chapter-023.html",
+          "relativePath": "chapter-023.html",
+          "sha256": "b17b5124911d764a16fbc0276a3b7cb126824f242dce239211fe729d8c84aa01",
+          "size": 24124,
+          "pathname": "books/vox/chapters/355facf386b39a59/chapter-023.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-023.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vox/vox-chapters/chapter-024.html",
+          "relativePath": "chapter-024.html",
+          "sha256": "c91fbfeccfb4dd0927020c71c816fac19f5f0b28dd244b9d47b1ffca2793aef7",
+          "size": 24922,
+          "pathname": "books/vox/chapters/355facf386b39a59/chapter-024.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-024.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vox/vox-chapters/chapter-025.html",
+          "relativePath": "chapter-025.html",
+          "sha256": "f5af44fa1294f88400dc42473363d332b36521c205df7cf6324ed61238879202",
+          "size": 18114,
+          "pathname": "books/vox/chapters/355facf386b39a59/chapter-025.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-025.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vox/vox-chapters/chapter-026.html",
+          "relativePath": "chapter-026.html",
+          "sha256": "ecc4c383729aae0ba6a3ae6aa0607397a6311b4ce2c68ec91f6a591b88c5a9d1",
+          "size": 20158,
+          "pathname": "books/vox/chapters/355facf386b39a59/chapter-026.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-026.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vox/vox-chapters/chapter-027.html",
+          "relativePath": "chapter-027.html",
+          "sha256": "006f9ca940a5bbdff5d5e49903b2f812f3cb2a228f5a1775c6651038d1c9d129",
+          "size": 11349,
+          "pathname": "books/vox/chapters/355facf386b39a59/chapter-027.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-027.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vox/vox-chapters/chapter-028.html",
+          "relativePath": "chapter-028.html",
+          "sha256": "e7916ec384bb7fe06fdedfef7ece674a3895cb736f520df3cee84cf33a62c1e3",
+          "size": 12202,
+          "pathname": "books/vox/chapters/355facf386b39a59/chapter-028.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-028.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vox/vox-chapters/chapter-029.html",
+          "relativePath": "chapter-029.html",
+          "sha256": "06f97797e1a989e85e3f3d9227d7ebf0f47295902e060b47588fc450c858d934",
+          "size": 12075,
+          "pathname": "books/vox/chapters/355facf386b39a59/chapter-029.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-029.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vox/vox-chapters/chapter-030.html",
+          "relativePath": "chapter-030.html",
+          "sha256": "fcecbe64fc4411f1ba80672f1f368f2b460a68f2d24518767e135a4f34b4e84f",
+          "size": 9733,
+          "pathname": "books/vox/chapters/355facf386b39a59/chapter-030.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-030.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vox/vox-chapters/chapter-031.html",
+          "relativePath": "chapter-031.html",
+          "sha256": "d4d6a45c73c908bcf76914b5bcc97b06e5421feced0b5000d2fb07609a8f1727",
+          "size": 22129,
+          "pathname": "books/vox/chapters/355facf386b39a59/chapter-031.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-031.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vox/vox-chapters/chapter-032.html",
+          "relativePath": "chapter-032.html",
+          "sha256": "2348ec41528d099c8ad52ec8051dad4679e254b2ed39b0bb009ebcfe02564a3a",
+          "size": 13631,
+          "pathname": "books/vox/chapters/355facf386b39a59/chapter-032.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-032.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vox/vox-chapters/chapter-033.html",
+          "relativePath": "chapter-033.html",
+          "sha256": "41854b31e69298682af3b320c074b0afd3dbef4eaffb7d1ed473a5c5ceb7e621",
+          "size": 15509,
+          "pathname": "books/vox/chapters/355facf386b39a59/chapter-033.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-033.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vox/vox-chapters/chapter-034.html",
+          "relativePath": "chapter-034.html",
+          "sha256": "389b5bf068684bbac3ad29f1f794d419c37bfd6a398bd5b501c493a4e22e93c1",
+          "size": 20436,
+          "pathname": "books/vox/chapters/355facf386b39a59/chapter-034.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-034.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vox/vox-chapters/chapter-035.html",
+          "relativePath": "chapter-035.html",
+          "sha256": "290c16d493b2195d2e1ea88ae89167a4e1db9c443159d85eb08a1409f3d836bc",
+          "size": 7808,
+          "pathname": "books/vox/chapters/355facf386b39a59/chapter-035.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-035.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vox/vox-chapters/chapter-036.html",
+          "relativePath": "chapter-036.html",
+          "sha256": "b05216b5ae2cf1b40aef0eac22c5cc4f5e48e362fde7feb40d4a98521096ee7e",
+          "size": 10521,
+          "pathname": "books/vox/chapters/355facf386b39a59/chapter-036.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-036.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vox/vox-chapters/chapter-037.html",
+          "relativePath": "chapter-037.html",
+          "sha256": "9b4ea52a577f27fed2fa70b19b014336f26c7671875dae127c4c01beb450f538",
+          "size": 9432,
+          "pathname": "books/vox/chapters/355facf386b39a59/chapter-037.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-037.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vox/vox-chapters/chapter-038.html",
+          "relativePath": "chapter-038.html",
+          "sha256": "f565a806a082193695306b6445d8d98377f741bd03117fc9c2e036010f83c0fb",
+          "size": 8716,
+          "pathname": "books/vox/chapters/355facf386b39a59/chapter-038.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-038.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vox/vox-chapters/chapter-039.html",
+          "relativePath": "chapter-039.html",
+          "sha256": "9c924d729326d8064f066301037f1125b22edfdca72a683501ec90df49e0d785",
+          "size": 9352,
+          "pathname": "books/vox/chapters/355facf386b39a59/chapter-039.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-039.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vox/vox-chapters/chapter-040.html",
+          "relativePath": "chapter-040.html",
+          "sha256": "df04ff02b59d3e3e2a141f45ff17be81ca4c17e84097d6a64df1232597909186",
+          "size": 14489,
+          "pathname": "books/vox/chapters/355facf386b39a59/chapter-040.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-040.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vox/vox-chapters/chapter-041.html",
+          "relativePath": "chapter-041.html",
+          "sha256": "3b863566fa6c062ffe1d42f08ca388a0de4ed6683995e1acee5e7ba16b435e13",
+          "size": 3693,
+          "pathname": "books/vox/chapters/355facf386b39a59/chapter-041.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-041.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vox/vox-chapters/chapter-042.html",
+          "relativePath": "chapter-042.html",
+          "sha256": "1538046dfde36b5f853d15cf97a331447556e1b1c67f634626cbde9bdde40bee",
+          "size": 30704,
+          "pathname": "books/vox/chapters/355facf386b39a59/chapter-042.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-042.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vox/vox-chapters/chapter-043.html",
+          "relativePath": "chapter-043.html",
+          "sha256": "81173c988bf097fc5b53d904ffbd990fcb3c2fbd6cbd5f27cdfbae4b928f5989",
+          "size": 14034,
+          "pathname": "books/vox/chapters/355facf386b39a59/chapter-043.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-043.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vox/vox-chapters/chapter-044.html",
+          "relativePath": "chapter-044.html",
+          "sha256": "c1b727628645840efa9ce36539a427c468434490e39b1f6de7dcf52f04825baa",
+          "size": 14854,
+          "pathname": "books/vox/chapters/355facf386b39a59/chapter-044.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-044.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vox/vox-chapters/chapter-045.html",
+          "relativePath": "chapter-045.html",
+          "sha256": "b800d234600ee83fc0bdf4779d543bc501c008680d7bb910e3b9eb3e1d58dadf",
+          "size": 12269,
+          "pathname": "books/vox/chapters/355facf386b39a59/chapter-045.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-045.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vox/vox-chapters/chapter-046.html",
+          "relativePath": "chapter-046.html",
+          "sha256": "6adc358059e00e83263a2c85970b4fd84312d54e08c9ea8a9ef84a5fbc2e1a20",
+          "size": 9597,
+          "pathname": "books/vox/chapters/355facf386b39a59/chapter-046.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-046.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vox/vox-chapters/chapter-047.html",
+          "relativePath": "chapter-047.html",
+          "sha256": "8907abd1fdfbdf0aa0f01bdfbab464505d551def52c7aa386bf3e8662fac0160",
+          "size": 21102,
+          "pathname": "books/vox/chapters/355facf386b39a59/chapter-047.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-047.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vox/vox-chapters/chapter-048.html",
+          "relativePath": "chapter-048.html",
+          "sha256": "9a87e30a1b815d884eafeea10edd1c81153b660e3dbd1c77da590f974678948f",
+          "size": 14504,
+          "pathname": "books/vox/chapters/355facf386b39a59/chapter-048.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-048.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vox/vox-chapters/chapter-049.html",
+          "relativePath": "chapter-049.html",
+          "sha256": "e0241020a51d391f3971ca9725ae50d974272c4138869b6879bddefc75aa449d",
+          "size": 6255,
+          "pathname": "books/vox/chapters/355facf386b39a59/chapter-049.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-049.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vox/vox-chapters/chapter-050.html",
+          "relativePath": "chapter-050.html",
+          "sha256": "23f53714c289b0a9584b19561d4863797830d7af814aa3e4a7934457794f1ec1",
+          "size": 6603,
+          "pathname": "books/vox/chapters/355facf386b39a59/chapter-050.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-050.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vox/vox-chapters/chapter-051.html",
+          "relativePath": "chapter-051.html",
+          "sha256": "f436aef4919bc7233c781a1a74321c6aca7d173e82972100c71e02add5909433",
+          "size": 5661,
+          "pathname": "books/vox/chapters/355facf386b39a59/chapter-051.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-051.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vox/vox-chapters/chapter-052.html",
+          "relativePath": "chapter-052.html",
+          "sha256": "1011104883b41cd70dbaaf0c5e79c3d7443b3a9518429fd679c45aebcb92c1b5",
+          "size": 6319,
+          "pathname": "books/vox/chapters/355facf386b39a59/chapter-052.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-052.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vox/vox-chapters/chapter-053.html",
+          "relativePath": "chapter-053.html",
+          "sha256": "6dc65326876166df1b5881a60550b1e84872330729a7bb8d3e7e9fadf97ac700",
+          "size": 5362,
+          "pathname": "books/vox/chapters/355facf386b39a59/chapter-053.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-053.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vox/vox-chapters/chapter-054.html",
+          "relativePath": "chapter-054.html",
+          "sha256": "152039add1d50bfb8a1aec31ce27e51cf2c0f7e098c36e2ccb92f45acbe17cfe",
+          "size": 4935,
+          "pathname": "books/vox/chapters/355facf386b39a59/chapter-054.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-054.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vox/vox-chapters/chapter-055.html",
+          "relativePath": "chapter-055.html",
+          "sha256": "440834300853d1df8946d6a0111d59e6fc573b1aef9916942bef5ec15af72980",
+          "size": 5193,
+          "pathname": "books/vox/chapters/355facf386b39a59/chapter-055.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-055.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vox/vox-chapters/chapter-056.html",
+          "relativePath": "chapter-056.html",
+          "sha256": "61e3d019520b621878a4a16b4bd8b142559f9d2cfe7ab74b4c43867ed2a022f9",
+          "size": 5237,
+          "pathname": "books/vox/chapters/355facf386b39a59/chapter-056.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-056.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vox/vox-chapters/chapter-057.html",
+          "relativePath": "chapter-057.html",
+          "sha256": "67a1b2223f85a18fc7f9046662d689ec43e9ddf84147fa7c2d04f7b05b121939",
+          "size": 5363,
+          "pathname": "books/vox/chapters/355facf386b39a59/chapter-057.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-057.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vox/vox-chapters/chapter-058.html",
+          "relativePath": "chapter-058.html",
+          "sha256": "e590ab64d0359bb6f57b8005368ad7b9174f001fbabb803674292ecb030b3bf6",
+          "size": 5104,
+          "pathname": "books/vox/chapters/355facf386b39a59/chapter-058.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-058.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vox/vox-chapters/chapter-059.html",
+          "relativePath": "chapter-059.html",
+          "sha256": "6c7500189f1380c89849927dd7d17ac38134672fc947463bb41dd83eaeab8dac",
+          "size": 5229,
+          "pathname": "books/vox/chapters/355facf386b39a59/chapter-059.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-059.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vox/vox-chapters/chapter-060.html",
+          "relativePath": "chapter-060.html",
+          "sha256": "2f6e1139b55bcdf62a70742ebd594e251fe73de2e01da53634693bc163b87149",
+          "size": 5552,
+          "pathname": "books/vox/chapters/355facf386b39a59/chapter-060.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-060.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vox/vox-chapters/chapter-061.html",
+          "relativePath": "chapter-061.html",
+          "sha256": "0bdc3d56e11c190b019b5fe649a9665553b49e5d07672440ad9839d62ff26164",
+          "size": 5247,
+          "pathname": "books/vox/chapters/355facf386b39a59/chapter-061.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-061.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vox/vox-chapters/chapter-062.html",
+          "relativePath": "chapter-062.html",
+          "sha256": "5728061f1beb6d42f00ab0d876591282350bc8ea8b7c8d190c9e9cfbaf745c4d",
+          "size": 5148,
+          "pathname": "books/vox/chapters/355facf386b39a59/chapter-062.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-062.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vox/vox-chapters/chapter-063.html",
+          "relativePath": "chapter-063.html",
+          "sha256": "b46fb8ce7afa4ccaa58d777e9f22ebfa19e37f4b7a29357e589cfe41ee41e37a",
+          "size": 5040,
+          "pathname": "books/vox/chapters/355facf386b39a59/chapter-063.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-063.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vox/vox-chapters/chapter-064.html",
+          "relativePath": "chapter-064.html",
+          "sha256": "36fd8ee2c2d878250a43ba23d789e4eb6944aa947e76ea55df4b03a774766012",
+          "size": 5048,
+          "pathname": "books/vox/chapters/355facf386b39a59/chapter-064.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-064.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vox/vox-chapters/chapter-065.html",
+          "relativePath": "chapter-065.html",
+          "sha256": "a03d16348c458072d4f7db4f54b4b8b08429de76e02d4cf48df5bb2d4473fc5a",
+          "size": 5141,
+          "pathname": "books/vox/chapters/355facf386b39a59/chapter-065.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-065.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vox/vox-chapters/chapter-066.html",
+          "relativePath": "chapter-066.html",
+          "sha256": "a8c872052e06b044243a0b4624b4558250bf6906a07f6a4f5c28f6966dfd7a35",
+          "size": 4925,
+          "pathname": "books/vox/chapters/355facf386b39a59/chapter-066.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-066.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vox/vox-chapters/chapter-067.html",
+          "relativePath": "chapter-067.html",
+          "sha256": "1c93ebbab98631c7ea8a186e284865ac6abbcf0add325c50bbe3e76b61f83df5",
+          "size": 5031,
+          "pathname": "books/vox/chapters/355facf386b39a59/chapter-067.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-067.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vox/vox-chapters/chapter-068.html",
+          "relativePath": "chapter-068.html",
+          "sha256": "b4aec71cabe8718285c857f99ec85e2baa7152ae28399a120866eac574dc4fa6",
+          "size": 4132,
+          "pathname": "books/vox/chapters/355facf386b39a59/chapter-068.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/chapter-068.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vox/vox-chapters/cover/vox-cover.png",
+          "relativePath": "cover/vox-cover.png",
+          "sha256": "c296df0550ed0f6ee5e94aac6ea5b1205e4856c65bf14e0bc9ac7e541f82635f",
+          "size": 2631534,
+          "pathname": "books/vox/chapters/355facf386b39a59/cover/vox-cover.png",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/cover/vox-cover.png",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vox/vox-chapters/index.html",
+          "relativePath": "index.html",
+          "sha256": "6cf4fb16af23deb1f598ec8f45e057e8559df2021887b75523d4d5684f1f44a1",
+          "size": 49088,
+          "pathname": "books/vox/chapters/355facf386b39a59/index.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/index.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/vox/vox-chapters/sitemap.json",
+          "relativePath": "sitemap.json",
+          "sha256": "a46690bcb66bd9015774adb1e0f28c96b7088c60549dd6d70b6740d6be08151e",
+          "size": 49093,
+          "pathname": "books/vox/chapters/355facf386b39a59/sitemap.json",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/sitemap.json",
           "skipped": false
         }
       ]

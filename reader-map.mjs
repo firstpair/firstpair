@@ -405,9 +405,9 @@ export const readerBooks = [
   },
   {
     "slug": "vox",
-    "htmlSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/html/80dfbef8cace2784-vox.html",
-    "htmlChaptersSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/bb0dd061e7aa766a/index.html",
-    "htmlChaptersBase": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/bb0dd061e7aa766a"
+    "htmlSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/html/7ff6cb822f2f13d0-vox.html",
+    "htmlChaptersSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/index.html",
+    "htmlChaptersBase": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59"
   },
   {
     "slug": "antt-eats-lean",
