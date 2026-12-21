@@ -150,7 +150,13 @@ function targetUrl(parts, search, areaOverride = null) {
   }
 }
 
-function contentSecurityPolicy(area = null) {
+// The offline book and its chapters share a single reviewed reader script.
+// Pin its exact contents. Data and prose stay outside the executable script.
+const readerScriptHashes = new Map([
+  ['behind-the-scriptures', 'sha256-2pab3/8rIrD4v/4q5Mr9KReeKF7uTz0IQvcOfOKiP/M='],
+])
+
+function contentSecurityPolicy(area = null, scriptHash) {
   const directives = [
     "default-src 'self'",
     "img-src 'self' data:",
@@ -163,6 +169,8 @@ function contentSecurityPolicy(area = null) {
     // Interactive tutorials are self-contained single-file HTML driven by an
     // inline script; allow it only on /learn routes.
     directives.push("script-src 'self' 'unsafe-inline'")
+  } else if (scriptHash) {
+    directives.push(`script-src 'self' '${scriptHash}'`)
   }
 
   return directives.join('; ')
@@ -194,7 +202,7 @@ function injectLibraryLink(html) {
   return withBodyLink
 }
 
-function setResponseHeaders(upstream, response, { modifiedHtml = false, area = null } = {}) {
+function setResponseHeaders(upstream, response, { modifiedHtml = false, area = null, scriptHash } = {}) {
   for (const [key, value] of upstream.headers.entries()) {
     const normalizedKey = key.toLowerCase()
 
@@ -215,7 +223,7 @@ function setResponseHeaders(upstream, response, { modifiedHtml = false, area = n
   }
 
   response.setHeader('Content-Disposition', 'inline')
-  response.setHeader('Content-Security-Policy', contentSecurityPolicy(area))
+  response.setHeader('Content-Security-Policy', contentSecurityPolicy(area, scriptHash))
 
   if (modifiedHtml) {
     response.setHeader('Content-Type', 'text/html; charset=utf-8')
@@ -273,6 +281,9 @@ export default async function handler(request, response) {
   response.statusCode = upstream.status
   setResponseHeaders(upstream, response, {
     modifiedHtml: shouldModifyHtml && upstream.ok,
+    scriptHash: shouldModifyHtml && upstream.ok && !area && (!parts[1] || parts[1] === 'chapters')
+      ? readerScriptHashes.get(target.book.slug)
+      : undefined,
     area,
   })
 
