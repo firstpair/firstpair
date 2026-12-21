@@ -48,6 +48,11 @@ const libraryShelfConfig = [
     deck: 'Historical previews and arguments from Venice to Russophobia.',
   },
   {
+    id: 'theology',
+    label: 'Theology',
+    deck: 'Read scripture and commentary, trace names and places, and follow the reasoning in Lean and AnTT.',
+  },
+  {
     id: 'literature',
     label: 'Literature',
     deck: 'Classic texts read in the original beside their translations.',
@@ -227,6 +232,14 @@ function openShelf(shelfId: LibraryShelfId) {
   }
 }
 
+// A shared shelf link may arrive before the catalog has created the heading.
+function openShelfFromHash() {
+  const shelf = libraryShelves.value.find(({ id }) => window.location.hash === `#library-shelf-${id}`)
+  if (!shelf) return
+  openShelf(shelf.id)
+  requestAnimationFrame(() => document.getElementById(`library-shelf-${shelf.id}`)?.scrollIntoView())
+}
+
 function toggleShelf(shelfId: LibraryShelfId) {
   openShelfIds.value = isShelfOpen(shelfId)
     ? openShelfIds.value.filter((id) => id !== shelfId)
@@ -283,6 +296,7 @@ function navigateInApp(event: MouseEvent, href: string) {
 
 onMounted(async () => {
   window.addEventListener('popstate', updateRoute)
+  window.addEventListener('hashchange', openShelfFromHash)
 
   try {
     const response = await fetch(catalogUrl.value)
@@ -293,6 +307,7 @@ onMounted(async () => {
 
     const catalog = (await response.json()) as Catalog
     books.value = catalog.books
+    openShelfFromHash()
   } catch (error) {
     catalogError.value = 'The library catalog is temporarily unavailable.'
     console.error(error)
@@ -301,6 +316,7 @@ onMounted(async () => {
 
 onBeforeUnmount(() => {
   window.removeEventListener('popstate', updateRoute)
+  window.removeEventListener('hashchange', openShelfFromHash)
 })
 
 watch([selectedBook, isObsidianGuide, isEmacsGuide], ([book, guide, emacsGuide]) => {

@@ -1399,7 +1399,7 @@
       "title": "The Talmud",
       "author": "Alexy Khrabrov, compiler",
       "kicker": "English reading edition",
-      "description": "The Babylonian and Jerusalem Talmuds in English, with a Hebrew and English index of names. The PDF opens with the index, followed by all thirteen volumes. For noncommercial use.",
+      "description": "How late can you say the evening Shema? Compare the answers in the Babylonian and Jerusalem Talmuds. Explore thirteen English volumes with a Hebrew and English name index, then follow the arguments in Lean and AnTT at Talmud.name. Free for noncommercial use.",
       "accent": "#7c5147",
       "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/talmud-name/pdf/d2b226a778a2b76d-talmud-name.pdf",
       "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/talmud-name/epub/13699e1f27ad63d6-talmud-name.epub",
@@ -1410,15 +1410,20 @@
       "tags": [
         "Talmud",
         "Judaism",
+        "Lean",
+        "AnTT",
         "History",
         "Literature"
       ],
       "shelf": "history",
       "shelves": [
         "history",
+        "theology",
+        "programming",
         "literature"
       ],
-      "source": "https://talmud.name",
+      "website": "https://talmud.name/",
+      "source": "https://github.com/firstpair/verifiedtalmud",
       "versionLabel": "English",
       "lang": "en",
       "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/talmud-name/cover/44a1db7630531165-talmud-name-cover.png",
@@ -1656,6 +1661,7 @@
       "shelf": "history",
       "shelves": [
         "history",
+        "theology",
         "programming",
         "literature"
       ],

@@ -315,7 +315,7 @@ repository except the last two; the Eigen Times pair (`~/src/eigentimes`,
 Cicero (`~/src/cicero`) shows the preview/full split.
 
 1. **Contract.** Write `FIRSTPAIR.md` at the source root with the unbulleted
-   key-value header `slug:`, `shelf:` (one of `history`, `literature`,
+   key-value header `slug:`, `shelf:` (one of `history`, `theology`, `literature`,
    `music`, `howto`, `business`, `unix`, `photography`, `publishing`, `programming`,
    `querygraph`, `eigentimes`, `math`, `other` — the set in
    `scripts/check-public-catalog.mjs` and `src/App.vue`; a book on several
@@ -323,8 +323,9 @@ Cicero (`~/src/cicero`) shows the preview/full split.
    on each, the first being its catalog `shelf`), and
    `default_edition:` (`preview` or `full`), then Ownership, Build, and
    Publish sections that record the exact commands below. The catalog
-   `source` field is the repository's `origin` remote, so the repository must
-   be one the reader may see.
+   `source` field defaults to the repository's `origin` remote. Use
+   `--source` to select the public source when the working repository is
+   private, and `--website` to link the interactive web edition separately.
 2. **Book package.** Write `book.build.json` against
    `publishing/book.build.schema.json` (`bookRoot`, `manuscript`, `metadata`,
    `stem`, `version` source, `dist`, `edition`, `pdf.coverImage`,

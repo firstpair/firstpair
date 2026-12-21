@@ -55,6 +55,7 @@ const valueFlags = new Set([
   'title',
   'description',
   'source',
+  'website',
   'shelf',
   'kicker',
   'accent',
@@ -99,6 +100,7 @@ Options:
   --title <title>           Catalog title. Defaults to metadata/VERSION.
   --description <text>      Catalog description for new or updated entry.
   --source <url>            Source repository URL.
+  --website <url>           Public web edition, separate from the source repository.
   --kicker <text>           Catalog kicker. Defaults to "Finished book".
   --accent <#hex>           Catalog accent color.
   --tags <a,b,c>            Catalog tags. Defaults to "finished".
@@ -968,6 +970,7 @@ function catalogEntryFromPlan(plan, existing = {}) {
       : tags,
   }
 
+  if (plan.website) entry.website = plan.website
   if (plan.shelf) {
     // An explicit --shelf or FIRSTPAIR.md value wins; otherwise a republish
     // keeps the shelves the catalog already has.
@@ -1018,7 +1021,9 @@ function readmeFor(plan, catalogEntry) {
   const notebookLinks = catalogEntry.notebooks
     ? `- [Python notebook](${catalogEntry.notebooks.python})\n- [OCaml notebook](${catalogEntry.notebooks.ocaml})\n`
     : ''
-  const sourceText = source
+  const sourceText = catalogEntry.website
+    ? `\n[Web edition](${catalogEntry.website})${source ? ` · [Source](${source})` : ''}\n`
+    : source
     ? `\nThe source repository owns the manuscript, metadata, version manifest, build\npipeline, and canonical generated artifacts:\n\n[${source}](${source})\n`
     : '\nThe source repository owns the manuscript, metadata, version manifest, build\npipeline, and canonical generated artifacts. Record the upstream URL in\n`public/catalog.json` when it becomes available.\n'
 
@@ -2313,6 +2318,9 @@ async function buildPlan(inputDir, options) {
   const edition = editionOf(distDir, version)
   const metadata = await metadataFor(inputDir, distDir)
   const source = options.source ?? (await sourceUrlFromGit(inputDir))
+  if (options.website && (!URL.canParse(options.website) || new URL(options.website).protocol !== 'https:')) {
+    throw new Error('--website must be a public HTTPS URL')
+  }
   const stem = firstValue(
     contractSlug,
     version.title_stem,
@@ -2400,6 +2408,7 @@ async function buildPlan(inputDir, options) {
     author,
     description,
     source,
+    website: options.website,
     kicker: options.kicker ?? (edition === 'preview' ? 'Preview edition' : 'Finished book'),
     accent: options.accent ?? preferredAccent(slug),
     tags,
@@ -2460,6 +2469,7 @@ function printablePlan(
     stageDir: repoRelative(plan.stageDir),
     publicDir: repoRelative(plan.publicDir),
     source: plan.source,
+    website: plan.website,
     version: plan.versionId ? { id: plan.versionId, label: plan.versionLabel, lang: plan.lang } : null,
     lang: plan.lang,
     dryRun,

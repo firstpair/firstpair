@@ -75,13 +75,16 @@ const validPostOrigins = new Set([
   'https://eigentimes.com',
   'https://firstpair.org',
 ])
-const validShelves = new Set(['history', 'literature', 'music', 'howto', 'business', 'unix',
+const validShelves = new Set(['history', 'theology', 'literature', 'music', 'howto', 'business', 'unix',
   'photography',
   'publishing', 'programming', 'querygraph', 'eigentimes', 'math', 'other'])
 const invalidShelves = []
 const staleDeliverableMap = []
 
 for (const book of catalog.books) {
+  if (book.website && (!URL.canParse(book.website) || new URL(book.website).protocol !== 'https:')) {
+    invalidSourceUrls.push({ slug: book.slug, field: 'website', url: book.website })
+  }
   if (book.notebooks) {
     for (const language of ['python', 'ocaml']) {
       const href = book.notebooks[language]
