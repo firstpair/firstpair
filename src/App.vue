@@ -119,6 +119,7 @@ type Book = {
   tutorialSource?: string
   cover?: string
   headboard?: string
+  headboardLayout?: 'banner' | 'background'
   post?: string
   vault?: string
   mobileVault?: string
@@ -258,10 +259,11 @@ const selectedFormats = computed(() => {
   const book = selectedBook.value
   return book && (activeVersion(book) ?? book)
 })
-// Give alternate banners the full width so switching editions keeps the art in view.
+// A full-width panorama keeps both ends visible above the text on phones.
 const editionBanner = computed(() => {
   const book = selectedBook.value
-  return book?.versions?.some(v => v.headboard && v.headboard !== book.headboard)
+  if (!book) return ''
+  return book.headboardLayout === 'banner' || book.versions?.some(v => v.headboard && v.headboard !== book.headboard)
     ? bookHeroImage(book)
     : ''
 })

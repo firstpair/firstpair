@@ -35,6 +35,19 @@ try {
       }
     }
     assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth))
+    const bible = catalog.find(book => book.slug === 'bible-yachts')
+    if (bible) {
+      await page.goto(new URL('books/bible-yachts/', home).href)
+      const banner = page.locator('.book-detail__banner')
+      await banner.waitFor({ state: 'visible' })
+      assert.equal(await banner.getAttribute('src'), bible.headboard)
+      await banner.evaluate(img => img.decode())
+      const picture = await banner.boundingBox()
+      const copy = await page.locator('.book-detail__copy').boundingBox()
+      assert(picture.y + picture.height <= copy.y + 1, 'Art overlaps the book description')
+      assert(Math.abs(picture.width / picture.height - await banner.evaluate(el => el.naturalWidth / el.naturalHeight)) < .01)
+      assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth))
+    }
     console.log(width, 'px', home, expected.join(', '), 'on History, Theology and Programming')
     await page.close()
   }

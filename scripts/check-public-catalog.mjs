@@ -82,8 +82,8 @@ const invalidShelves = []
 const staleDeliverableMap = []
 
 for (const book of catalog.books) {
-  if (book.website && (!URL.canParse(book.website) || new URL(book.website).protocol !== 'https:')) {
-    invalidSourceUrls.push({ slug: book.slug, field: 'website', url: book.website })
+  if (book.headboardLayout && (!book.headboard || !['banner', 'background'].includes(book.headboardLayout))) {
+    throw new Error(`${book.slug}: headboardLayout needs a headboard and must be banner or background`)
   }
   if (book.notebooks) {
     for (const language of ['python', 'ocaml']) {

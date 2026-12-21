@@ -346,7 +346,9 @@ Cicero (`~/src/cicero`) shows the preview/full split.
    may pin with `.python-version` (optionally `.uv-python/`), otherwise uv
    uses the newest interpreter it manages.
 3. **Cover and headboard.** The library card wants a portrait cover image
-   and, optionally, a wide headboard banner. The publisher resolves them from
+   and, optionally, a wide headboard banner. Set `headboard_layout: banner`
+   in the book's `metadata.yaml` to show the full panorama above the book-page
+   title and controls. The default uses the art as a background. The publisher resolves images from
    `metadata.yaml` (`cover_image`, `headboard_image`), from
    `book.build.json` (`pdf.coverImage`/`epub.coverImage`, `headboardImage`),
    or from `cover.png`/`headboard.png` beside the dist; only image files

@@ -971,6 +971,7 @@ function catalogEntryFromPlan(plan, existing = {}) {
   }
 
   if (plan.website) entry.website = plan.website
+  if (plan.metadata.headboard_layout) entry.headboardLayout = plan.metadata.headboard_layout
   if (plan.shelf) {
     // An explicit --shelf or FIRSTPAIR.md value wins; otherwise a republish
     // keeps the shelves the catalog already has.
@@ -2395,6 +2396,9 @@ async function buildPlan(inputDir, options) {
   const emacs = await resolveEmacs(inputDir, distDir, edition, version, companionSlug, options)
   const cover = await resolveCover(inputDir, distDir, metadata, slug)
   const headboard = await resolveHeadboard(inputDir, distDir, metadata, slug)
+  if (metadata.headboard_layout && (!headboard || !['banner', 'background'].includes(metadata.headboard_layout))) {
+    throw new Error('headboard_layout needs a headboard and must be banner or background')
+  }
 
   return {
     inputDir,
@@ -2470,6 +2474,7 @@ function printablePlan(
     publicDir: repoRelative(plan.publicDir),
     source: plan.source,
     website: plan.website,
+    headboardLayout: plan.metadata.headboard_layout,
     version: plan.versionId ? { id: plan.versionId, label: plan.versionLabel, lang: plan.lang } : null,
     lang: plan.lang,
     dryRun,
