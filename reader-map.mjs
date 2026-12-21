@@ -433,5 +433,11 @@ export const readerBooks = [
     "htmlSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/html/38fd172eb834525e-behind-the-scriptures.html",
     "htmlChaptersSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/chapters/b3cad063be6aac30/index.html",
     "htmlChaptersBase": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/chapters/b3cad063be6aac30"
+  },
+  {
+    "slug": "bible-yachts",
+    "htmlSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/bible-yachts/html/a695fb4dc116af73-bible-yachts.html",
+    "htmlChaptersSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/bible-yachts/chapters/cde0d29f4dfe1bba/index.html",
+    "htmlChaptersBase": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/bible-yachts/chapters/cde0d29f4dfe1bba"
   }
 ]

@@ -485,5 +485,12 @@ export const deliverableBooks = [
     "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/pdf/d9822e79f0959cd1-behind-the-scriptures.pdf",
     "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/epub/c61d9af9e9c22083-behind-the-scriptures.epub",
     "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/cover/be6185f7d8866b94-behind-the-scriptures-cover.png"
+  },
+  {
+    "slug": "bible-yachts",
+    "title": "Bible.yachts",
+    "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/bible-yachts/pdf/13b647f505093427-bible-yachts.pdf",
+    "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/bible-yachts/epub/b7fce5260ed06ed1-bible-yachts.epub",
+    "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/bible-yachts/cover/2d787c9ab8d2f07c-bible-yachts-cover.png"
   }
 ]

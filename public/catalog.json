@@ -1669,6 +1669,41 @@
       "lang": "en",
       "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/cover/be6185f7d8866b94-behind-the-scriptures-cover.png",
       "headboard": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/headboard/a11836dbbe409796-behind-the-scriptures-headboard.png"
+    },
+    {
+      "slug": "bible-yachts",
+      "title": "Bible.yachts",
+      "author": "Alexy Khrabrov, Compiler",
+      "kicker": "English reading edition",
+      "description": "How far from shore were the sailors when they dropped four anchors? Read all 73 books of the Douay–Rheims Bible, follow the names and sea voyages, and compare the arguments in Lean and AnTT at Bible.yachts.",
+      "accent": "#103e47",
+      "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/bible-yachts/pdf/13b647f505093427-bible-yachts.pdf",
+      "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/bible-yachts/epub/b7fce5260ed06ed1-bible-yachts.epub",
+      "html": "/read/bible-yachts/",
+      "htmlChapters": "/read/bible-yachts/chapters/",
+      "htmlSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/bible-yachts/html/a695fb4dc116af73-bible-yachts.html",
+      "htmlChaptersSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/bible-yachts/chapters/cde0d29f4dfe1bba/index.html",
+      "tags": [
+        "Bible",
+        "Lean",
+        "AnTT",
+        "Names",
+        "Voyages",
+        "Formal verification"
+      ],
+      "website": "https://bible.yachts/",
+      "headboardLayout": "banner",
+      "shelf": "history",
+      "shelves": [
+        "history",
+        "theology",
+        "programming"
+      ],
+      "source": "https://github.com/firstpair/verifiedbible",
+      "versionLabel": "English",
+      "lang": "en",
+      "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/bible-yachts/cover/2d787c9ab8d2f07c-bible-yachts-cover.png",
+      "headboard": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/bible-yachts/headboard/fa0d7ae25f11b49e-bible-yachts-headboard.png"
     }
   ]
 }
