@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T04:14:49.349Z",
+  "updatedAt": "2026-12-21T05:42:01.710Z",
   "books": {
     "typesec": {
       "updatedAt": "2026-12-19T22:08:54.343Z",
@@ -28521,6 +28521,373 @@
           ]
         }
       }
+    },
+    "behind-the-scriptures": {
+      "updatedAt": "2026-12-21T05:42:01.710Z",
+      "dryRun": false,
+      "units": {
+        "pdf": {
+          "kind": "pdf",
+          "localPath": "book-uploads/staging/behind-the-scriptures/behind-the-scriptures.pdf",
+          "sha256": "d9822e79f0959cd1c000b5bc9725c4facf2e74bbaa6004a886dbf392e414c08e",
+          "size": 2228503,
+          "pathname": "books/behind-the-scriptures/pdf/d9822e79f0959cd1-behind-the-scriptures.pdf",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/pdf/d9822e79f0959cd1-behind-the-scriptures.pdf",
+          "skipped": false
+        },
+        "epub": {
+          "kind": "epub",
+          "localPath": "book-uploads/staging/behind-the-scriptures/behind-the-scriptures.epub",
+          "sha256": "c61d9af9e9c22083e8c2531bcdfc7f7e2c34d07f5dbcfc6720588aa4a53f0387",
+          "size": 720406,
+          "pathname": "books/behind-the-scriptures/epub/c61d9af9e9c22083-behind-the-scriptures.epub",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/epub/c61d9af9e9c22083-behind-the-scriptures.epub",
+          "skipped": false
+        },
+        "html": {
+          "kind": "html",
+          "localPath": "book-uploads/staging/behind-the-scriptures/behind-the-scriptures.html",
+          "sha256": "38fd172eb834525e2ac57e7534a00b6d8309636afcea9627dad7da42dc8ea76c",
+          "size": 1074141,
+          "pathname": "books/behind-the-scriptures/html/38fd172eb834525e-behind-the-scriptures.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/html/38fd172eb834525e-behind-the-scriptures.html",
+          "skipped": false
+        },
+        "cover": {
+          "kind": "cover",
+          "localPath": "book-uploads/staging/behind-the-scriptures/behind-the-scriptures-cover.png",
+          "sha256": "be6185f7d8866b942573f7189e895fa370a7fc7dc8ef1a32d4e5cb5508be89b6",
+          "size": 284682,
+          "pathname": "books/behind-the-scriptures/cover/be6185f7d8866b94-behind-the-scriptures-cover.png",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/cover/be6185f7d8866b94-behind-the-scriptures-cover.png",
+          "skipped": false
+        },
+        "headboard": {
+          "kind": "headboard",
+          "localPath": "book-uploads/staging/behind-the-scriptures/behind-the-scriptures-headboard.png",
+          "sha256": "a11836dbbe40979645224ac4edc20b00e8373f5b4ee64ad06943b8054b553906",
+          "size": 165754,
+          "pathname": "books/behind-the-scriptures/headboard/a11836dbbe409796-behind-the-scriptures-headboard.png",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/headboard/a11836dbbe409796-behind-the-scriptures-headboard.png",
+          "skipped": false
+        },
+        "htmlChapters": {
+          "kind": "htmlChapters",
+          "localPath": "book-uploads/staging/behind-the-scriptures/behind-the-scriptures-chapters",
+          "sha256": "b3cad063be6aac303bdc0312c243599fa5a07560177f535239f826db31832912",
+          "pathnamePrefix": "books/behind-the-scriptures/chapters/b3cad063be6aac30",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/chapters/b3cad063be6aac30/index.html",
+          "skipped": false,
+          "files": [
+            {
+              "localPath": "book-uploads/staging/behind-the-scriptures/behind-the-scriptures-chapters/chapter-001.html",
+              "relativePath": "chapter-001.html",
+              "sha256": "3f026666132ea7e70c51932a35b56a8a4c73edcefb7e5e4ecc8e8e6299fd6872",
+              "size": 50314,
+              "pathname": "books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-001.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-001.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/behind-the-scriptures/behind-the-scriptures-chapters/chapter-002.html",
+              "relativePath": "chapter-002.html",
+              "sha256": "e3ca98b0733b1213339dff1e4742ea545c376183920186f2c1a8f99b8021fb6b",
+              "size": 54412,
+              "pathname": "books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-002.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-002.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/behind-the-scriptures/behind-the-scriptures-chapters/chapter-003.html",
+              "relativePath": "chapter-003.html",
+              "sha256": "2500536d015c99d03b6a95af3e7f1ae3e3f743f4b5541e72e3f0221faaaf52fe",
+              "size": 53344,
+              "pathname": "books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-003.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-003.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/behind-the-scriptures/behind-the-scriptures-chapters/chapter-004.html",
+              "relativePath": "chapter-004.html",
+              "sha256": "9da6b3455ffe1bd4b952cc975c871e6e071e7978ca2a65b6d0c58ed556fab867",
+              "size": 55108,
+              "pathname": "books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-004.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-004.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/behind-the-scriptures/behind-the-scriptures-chapters/chapter-005.html",
+              "relativePath": "chapter-005.html",
+              "sha256": "9553814298e2082da28fcdb68132ea3d01e04af6ee86aa5d13964e0b71ee548f",
+              "size": 52284,
+              "pathname": "books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-005.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-005.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/behind-the-scriptures/behind-the-scriptures-chapters/chapter-006.html",
+              "relativePath": "chapter-006.html",
+              "sha256": "ccf2aa745aea58bd1f2d694f85992990c974267d7e640dcce7ba5abdd3372251",
+              "size": 51047,
+              "pathname": "books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-006.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-006.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/behind-the-scriptures/behind-the-scriptures-chapters/chapter-007.html",
+              "relativePath": "chapter-007.html",
+              "sha256": "f0ba71718c1fea6af593d58c06c14ed51c8bf67c99b55044561d4c214e3a5f80",
+              "size": 62873,
+              "pathname": "books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-007.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-007.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/behind-the-scriptures/behind-the-scriptures-chapters/chapter-008.html",
+              "relativePath": "chapter-008.html",
+              "sha256": "95e1e020239fe2dde854b114e8b00c297a3eaaa718f497739fbc53922ae25bf5",
+              "size": 60801,
+              "pathname": "books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-008.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-008.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/behind-the-scriptures/behind-the-scriptures-chapters/chapter-009.html",
+              "relativePath": "chapter-009.html",
+              "sha256": "d116561d25c3f4869804312e49ef51d40ddf1f58cfc794c5858b4322e45e6aad",
+              "size": 51897,
+              "pathname": "books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-009.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-009.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/behind-the-scriptures/behind-the-scriptures-chapters/chapter-010.html",
+              "relativePath": "chapter-010.html",
+              "sha256": "c4368e8806ab137d5cb4198b60be2ae63346e331ce135df0f16a2a0b3a696fdf",
+              "size": 57000,
+              "pathname": "books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-010.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-010.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/behind-the-scriptures/behind-the-scriptures-chapters/chapter-011.html",
+              "relativePath": "chapter-011.html",
+              "sha256": "5d1d484ae5379ed6421f19d21e70b684b23507460b1326d16a2f068012152317",
+              "size": 55008,
+              "pathname": "books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-011.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-011.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/behind-the-scriptures/behind-the-scriptures-chapters/chapter-012.html",
+              "relativePath": "chapter-012.html",
+              "sha256": "9fa5f4be1bf039fe115e84d681e5fdab11727d9378939c992617e414854cf05a",
+              "size": 55802,
+              "pathname": "books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-012.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-012.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/behind-the-scriptures/behind-the-scriptures-chapters/chapter-013.html",
+              "relativePath": "chapter-013.html",
+              "sha256": "99f69222bd2999d1bc8b05abc78b693c7762ffffd655817d0697490fa7e701f6",
+              "size": 55407,
+              "pathname": "books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-013.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-013.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/behind-the-scriptures/behind-the-scriptures-chapters/chapter-014.html",
+              "relativePath": "chapter-014.html",
+              "sha256": "a40c5af761337a640108c82de77b1715a31025f0401b5d46a450a6816b7fdcf5",
+              "size": 53460,
+              "pathname": "books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-014.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-014.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/behind-the-scriptures/behind-the-scriptures-chapters/chapter-015.html",
+              "relativePath": "chapter-015.html",
+              "sha256": "7c9b54e42f74fdf7a619f5581c59d6ef53e6d08ce033e5023c4303c663d96683",
+              "size": 277174,
+              "pathname": "books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-015.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-015.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/behind-the-scriptures/behind-the-scriptures-chapters/chapter-016.html",
+              "relativePath": "chapter-016.html",
+              "sha256": "8348d96dc86b37753b5c2a68c79cfde186900b777b64d032cfc47209cea574a9",
+              "size": 51291,
+              "pathname": "books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-016.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-016.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/behind-the-scriptures/behind-the-scriptures-chapters/chapter-017.html",
+              "relativePath": "chapter-017.html",
+              "sha256": "6adb19d22b56c3ba14867bd49d569667ecd15151b9f7abf6e6084e3c55bf4273",
+              "size": 51610,
+              "pathname": "books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-017.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-017.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/behind-the-scriptures/behind-the-scriptures-chapters/chapter-018.html",
+              "relativePath": "chapter-018.html",
+              "sha256": "e7a044264d7fbe73555045ba41904136be1cfd8db0709101059cc139957df332",
+              "size": 53441,
+              "pathname": "books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-018.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-018.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/behind-the-scriptures/behind-the-scriptures-chapters/chapter-019.html",
+              "relativePath": "chapter-019.html",
+              "sha256": "146d1b0fb38d82db032d9e1c34a7381f698148fe94d03a30d9f2a3c7759c0ad8",
+              "size": 57564,
+              "pathname": "books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-019.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-019.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/behind-the-scriptures/behind-the-scriptures-chapters/chapter-020.html",
+              "relativePath": "chapter-020.html",
+              "sha256": "5861fa6107d5251f39735543145b25c00bc4a48c53f74dea5f4303f5cf56d84d",
+              "size": 50812,
+              "pathname": "books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-020.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-020.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/behind-the-scriptures/behind-the-scriptures-chapters/chapter-021.html",
+              "relativePath": "chapter-021.html",
+              "sha256": "dcd5b75c7334cb9014d3abc199369de1da83704848c1b9ab2bcd8ebc3708a47a",
+              "size": 57816,
+              "pathname": "books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-021.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-021.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/behind-the-scriptures/behind-the-scriptures-chapters/chapter-022.html",
+              "relativePath": "chapter-022.html",
+              "sha256": "3b0878522a7d1aa619f5ae4833bd882b7207c0f3993b31038dad4f0154b9a6ee",
+              "size": 52568,
+              "pathname": "books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-022.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-022.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/behind-the-scriptures/behind-the-scriptures-chapters/chapter-023.html",
+              "relativePath": "chapter-023.html",
+              "sha256": "6354ddabb3ab86fafb4dfc3e820dafe14b7fc18109d0356d455bfd80887624fb",
+              "size": 58366,
+              "pathname": "books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-023.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-023.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/behind-the-scriptures/behind-the-scriptures-chapters/chapter-024.html",
+              "relativePath": "chapter-024.html",
+              "sha256": "a5e8de1d601d48cca5500af3f4bb7dba30b79d7d1d9d79bdc9708c7e853c9e51",
+              "size": 53353,
+              "pathname": "books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-024.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-024.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/behind-the-scriptures/behind-the-scriptures-chapters/chapter-025.html",
+              "relativePath": "chapter-025.html",
+              "sha256": "0a3dbdbbf3f361354b2cd9caaf7351ee3cef7f5b07bab68ca2265063040f50a2",
+              "size": 53272,
+              "pathname": "books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-025.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-025.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/behind-the-scriptures/behind-the-scriptures-chapters/chapter-026.html",
+              "relativePath": "chapter-026.html",
+              "sha256": "2bef8785ae642e256affc60067f4eef5bf725859413650d6c14a43b7d9a814a7",
+              "size": 62641,
+              "pathname": "books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-026.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-026.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/behind-the-scriptures/behind-the-scriptures-chapters/chapter-027.html",
+              "relativePath": "chapter-027.html",
+              "sha256": "ba70dcdb12e8d0a3d770c6b9c78ef96b679341543952686b4ba28249921c09b2",
+              "size": 58422,
+              "pathname": "books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-027.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-027.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/behind-the-scriptures/behind-the-scriptures-chapters/chapter-028.html",
+              "relativePath": "chapter-028.html",
+              "sha256": "c6a49250c20b1bd350d554591832aebc098364f8689259ee3b0b6bfd4866f184",
+              "size": 75132,
+              "pathname": "books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-028.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-028.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/behind-the-scriptures/behind-the-scriptures-chapters/chapter-029.html",
+              "relativePath": "chapter-029.html",
+              "sha256": "aba32996efb5efc314daa8b307a56fd37f9af633724233451374c2fce45d5aed",
+              "size": 63850,
+              "pathname": "books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-029.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-029.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/behind-the-scriptures/behind-the-scriptures-chapters/chapter-030.html",
+              "relativePath": "chapter-030.html",
+              "sha256": "65ef11023e5117f44d7a361a5fcd97c36be523371ee3423cc924ad000dc10eef",
+              "size": 51025,
+              "pathname": "books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-030.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-030.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/behind-the-scriptures/behind-the-scriptures-chapters/chapter-031.html",
+              "relativePath": "chapter-031.html",
+              "sha256": "95218b959b65355a2a41b9b9fa1484f0b5bb31461ab30eca1ee0ab4469cc79a6",
+              "size": 54219,
+              "pathname": "books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-031.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-031.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/behind-the-scriptures/behind-the-scriptures-chapters/chapter-032.html",
+              "relativePath": "chapter-032.html",
+              "sha256": "9b81ef2f4acc5eb0832633ec804c3fddebb15a0cf2ac02cf3f68f85edce76003",
+              "size": 72864,
+              "pathname": "books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-032.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-032.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/behind-the-scriptures/behind-the-scriptures-chapters/index.html",
+              "relativePath": "index.html",
+              "sha256": "8ff5aa94199e54cd76bed617857f5faaa0109eb3d61da35990a84e9b4725fd2d",
+              "size": 423167,
+              "pathname": "books/behind-the-scriptures/chapters/b3cad063be6aac30/index.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/chapters/b3cad063be6aac30/index.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/behind-the-scriptures/behind-the-scriptures-chapters/sitemap.json",
+              "relativePath": "sitemap.json",
+              "sha256": "9d1ddb34c0f6bb3c8300aeb46a141cabb944ec1e12122bdecc379abb3e83b158",
+              "size": 34418,
+              "pathname": "books/behind-the-scriptures/chapters/b3cad063be6aac30/sitemap.json",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/chapters/b3cad063be6aac30/sitemap.json",
+              "skipped": false
+            }
+          ]
+        }
+      }
     }
   },
   "objects": {
@@ -32948,6 +33315,31 @@
       "pathname": "books/vox/html/7ff6cb822f2f13d0-vox.html",
       "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/html/7ff6cb822f2f13d0-vox.html",
       "size": 4283053
+    },
+    "d9822e79f0959cd1c000b5bc9725c4facf2e74bbaa6004a886dbf392e414c08e:2228503": {
+      "pathname": "books/behind-the-scriptures/pdf/d9822e79f0959cd1-behind-the-scriptures.pdf",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/pdf/d9822e79f0959cd1-behind-the-scriptures.pdf",
+      "size": 2228503
+    },
+    "c61d9af9e9c22083e8c2531bcdfc7f7e2c34d07f5dbcfc6720588aa4a53f0387:720406": {
+      "pathname": "books/behind-the-scriptures/epub/c61d9af9e9c22083-behind-the-scriptures.epub",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/epub/c61d9af9e9c22083-behind-the-scriptures.epub",
+      "size": 720406
+    },
+    "38fd172eb834525e2ac57e7534a00b6d8309636afcea9627dad7da42dc8ea76c:1074141": {
+      "pathname": "books/behind-the-scriptures/html/38fd172eb834525e-behind-the-scriptures.html",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/html/38fd172eb834525e-behind-the-scriptures.html",
+      "size": 1074141
+    },
+    "be6185f7d8866b942573f7189e895fa370a7fc7dc8ef1a32d4e5cb5508be89b6:284682": {
+      "pathname": "books/behind-the-scriptures/cover/be6185f7d8866b94-behind-the-scriptures-cover.png",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/cover/be6185f7d8866b94-behind-the-scriptures-cover.png",
+      "size": 284682
+    },
+    "a11836dbbe40979645224ac4edc20b00e8373f5b4ee64ad06943b8054b553906:165754": {
+      "pathname": "books/behind-the-scriptures/headboard/a11836dbbe409796-behind-the-scriptures-headboard.png",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/headboard/a11836dbbe409796-behind-the-scriptures-headboard.png",
+      "size": 165754
     }
   },
   "chapterPackages": {
@@ -100057,6 +100449,318 @@
           "size": 49093,
           "pathname": "books/vox/chapters/355facf386b39a59/sitemap.json",
           "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/355facf386b39a59/sitemap.json",
+          "skipped": false
+        }
+      ]
+    },
+    "b3cad063be6aac303bdc0312c243599fa5a07560177f535239f826db31832912": {
+      "pathnamePrefix": "books/behind-the-scriptures/chapters/b3cad063be6aac30",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/chapters/b3cad063be6aac30/index.html",
+      "files": [
+        {
+          "localPath": "book-uploads/staging/behind-the-scriptures/behind-the-scriptures-chapters/chapter-001.html",
+          "relativePath": "chapter-001.html",
+          "sha256": "3f026666132ea7e70c51932a35b56a8a4c73edcefb7e5e4ecc8e8e6299fd6872",
+          "size": 50314,
+          "pathname": "books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-001.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-001.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/behind-the-scriptures/behind-the-scriptures-chapters/chapter-002.html",
+          "relativePath": "chapter-002.html",
+          "sha256": "e3ca98b0733b1213339dff1e4742ea545c376183920186f2c1a8f99b8021fb6b",
+          "size": 54412,
+          "pathname": "books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-002.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-002.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/behind-the-scriptures/behind-the-scriptures-chapters/chapter-003.html",
+          "relativePath": "chapter-003.html",
+          "sha256": "2500536d015c99d03b6a95af3e7f1ae3e3f743f4b5541e72e3f0221faaaf52fe",
+          "size": 53344,
+          "pathname": "books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-003.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-003.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/behind-the-scriptures/behind-the-scriptures-chapters/chapter-004.html",
+          "relativePath": "chapter-004.html",
+          "sha256": "9da6b3455ffe1bd4b952cc975c871e6e071e7978ca2a65b6d0c58ed556fab867",
+          "size": 55108,
+          "pathname": "books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-004.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-004.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/behind-the-scriptures/behind-the-scriptures-chapters/chapter-005.html",
+          "relativePath": "chapter-005.html",
+          "sha256": "9553814298e2082da28fcdb68132ea3d01e04af6ee86aa5d13964e0b71ee548f",
+          "size": 52284,
+          "pathname": "books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-005.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-005.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/behind-the-scriptures/behind-the-scriptures-chapters/chapter-006.html",
+          "relativePath": "chapter-006.html",
+          "sha256": "ccf2aa745aea58bd1f2d694f85992990c974267d7e640dcce7ba5abdd3372251",
+          "size": 51047,
+          "pathname": "books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-006.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-006.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/behind-the-scriptures/behind-the-scriptures-chapters/chapter-007.html",
+          "relativePath": "chapter-007.html",
+          "sha256": "f0ba71718c1fea6af593d58c06c14ed51c8bf67c99b55044561d4c214e3a5f80",
+          "size": 62873,
+          "pathname": "books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-007.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-007.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/behind-the-scriptures/behind-the-scriptures-chapters/chapter-008.html",
+          "relativePath": "chapter-008.html",
+          "sha256": "95e1e020239fe2dde854b114e8b00c297a3eaaa718f497739fbc53922ae25bf5",
+          "size": 60801,
+          "pathname": "books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-008.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-008.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/behind-the-scriptures/behind-the-scriptures-chapters/chapter-009.html",
+          "relativePath": "chapter-009.html",
+          "sha256": "d116561d25c3f4869804312e49ef51d40ddf1f58cfc794c5858b4322e45e6aad",
+          "size": 51897,
+          "pathname": "books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-009.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-009.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/behind-the-scriptures/behind-the-scriptures-chapters/chapter-010.html",
+          "relativePath": "chapter-010.html",
+          "sha256": "c4368e8806ab137d5cb4198b60be2ae63346e331ce135df0f16a2a0b3a696fdf",
+          "size": 57000,
+          "pathname": "books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-010.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-010.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/behind-the-scriptures/behind-the-scriptures-chapters/chapter-011.html",
+          "relativePath": "chapter-011.html",
+          "sha256": "5d1d484ae5379ed6421f19d21e70b684b23507460b1326d16a2f068012152317",
+          "size": 55008,
+          "pathname": "books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-011.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-011.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/behind-the-scriptures/behind-the-scriptures-chapters/chapter-012.html",
+          "relativePath": "chapter-012.html",
+          "sha256": "9fa5f4be1bf039fe115e84d681e5fdab11727d9378939c992617e414854cf05a",
+          "size": 55802,
+          "pathname": "books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-012.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-012.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/behind-the-scriptures/behind-the-scriptures-chapters/chapter-013.html",
+          "relativePath": "chapter-013.html",
+          "sha256": "99f69222bd2999d1bc8b05abc78b693c7762ffffd655817d0697490fa7e701f6",
+          "size": 55407,
+          "pathname": "books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-013.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-013.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/behind-the-scriptures/behind-the-scriptures-chapters/chapter-014.html",
+          "relativePath": "chapter-014.html",
+          "sha256": "a40c5af761337a640108c82de77b1715a31025f0401b5d46a450a6816b7fdcf5",
+          "size": 53460,
+          "pathname": "books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-014.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-014.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/behind-the-scriptures/behind-the-scriptures-chapters/chapter-015.html",
+          "relativePath": "chapter-015.html",
+          "sha256": "7c9b54e42f74fdf7a619f5581c59d6ef53e6d08ce033e5023c4303c663d96683",
+          "size": 277174,
+          "pathname": "books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-015.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-015.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/behind-the-scriptures/behind-the-scriptures-chapters/chapter-016.html",
+          "relativePath": "chapter-016.html",
+          "sha256": "8348d96dc86b37753b5c2a68c79cfde186900b777b64d032cfc47209cea574a9",
+          "size": 51291,
+          "pathname": "books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-016.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-016.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/behind-the-scriptures/behind-the-scriptures-chapters/chapter-017.html",
+          "relativePath": "chapter-017.html",
+          "sha256": "6adb19d22b56c3ba14867bd49d569667ecd15151b9f7abf6e6084e3c55bf4273",
+          "size": 51610,
+          "pathname": "books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-017.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-017.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/behind-the-scriptures/behind-the-scriptures-chapters/chapter-018.html",
+          "relativePath": "chapter-018.html",
+          "sha256": "e7a044264d7fbe73555045ba41904136be1cfd8db0709101059cc139957df332",
+          "size": 53441,
+          "pathname": "books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-018.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-018.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/behind-the-scriptures/behind-the-scriptures-chapters/chapter-019.html",
+          "relativePath": "chapter-019.html",
+          "sha256": "146d1b0fb38d82db032d9e1c34a7381f698148fe94d03a30d9f2a3c7759c0ad8",
+          "size": 57564,
+          "pathname": "books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-019.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-019.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/behind-the-scriptures/behind-the-scriptures-chapters/chapter-020.html",
+          "relativePath": "chapter-020.html",
+          "sha256": "5861fa6107d5251f39735543145b25c00bc4a48c53f74dea5f4303f5cf56d84d",
+          "size": 50812,
+          "pathname": "books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-020.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-020.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/behind-the-scriptures/behind-the-scriptures-chapters/chapter-021.html",
+          "relativePath": "chapter-021.html",
+          "sha256": "dcd5b75c7334cb9014d3abc199369de1da83704848c1b9ab2bcd8ebc3708a47a",
+          "size": 57816,
+          "pathname": "books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-021.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-021.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/behind-the-scriptures/behind-the-scriptures-chapters/chapter-022.html",
+          "relativePath": "chapter-022.html",
+          "sha256": "3b0878522a7d1aa619f5ae4833bd882b7207c0f3993b31038dad4f0154b9a6ee",
+          "size": 52568,
+          "pathname": "books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-022.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-022.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/behind-the-scriptures/behind-the-scriptures-chapters/chapter-023.html",
+          "relativePath": "chapter-023.html",
+          "sha256": "6354ddabb3ab86fafb4dfc3e820dafe14b7fc18109d0356d455bfd80887624fb",
+          "size": 58366,
+          "pathname": "books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-023.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-023.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/behind-the-scriptures/behind-the-scriptures-chapters/chapter-024.html",
+          "relativePath": "chapter-024.html",
+          "sha256": "a5e8de1d601d48cca5500af3f4bb7dba30b79d7d1d9d79bdc9708c7e853c9e51",
+          "size": 53353,
+          "pathname": "books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-024.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-024.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/behind-the-scriptures/behind-the-scriptures-chapters/chapter-025.html",
+          "relativePath": "chapter-025.html",
+          "sha256": "0a3dbdbbf3f361354b2cd9caaf7351ee3cef7f5b07bab68ca2265063040f50a2",
+          "size": 53272,
+          "pathname": "books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-025.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-025.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/behind-the-scriptures/behind-the-scriptures-chapters/chapter-026.html",
+          "relativePath": "chapter-026.html",
+          "sha256": "2bef8785ae642e256affc60067f4eef5bf725859413650d6c14a43b7d9a814a7",
+          "size": 62641,
+          "pathname": "books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-026.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-026.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/behind-the-scriptures/behind-the-scriptures-chapters/chapter-027.html",
+          "relativePath": "chapter-027.html",
+          "sha256": "ba70dcdb12e8d0a3d770c6b9c78ef96b679341543952686b4ba28249921c09b2",
+          "size": 58422,
+          "pathname": "books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-027.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-027.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/behind-the-scriptures/behind-the-scriptures-chapters/chapter-028.html",
+          "relativePath": "chapter-028.html",
+          "sha256": "c6a49250c20b1bd350d554591832aebc098364f8689259ee3b0b6bfd4866f184",
+          "size": 75132,
+          "pathname": "books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-028.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-028.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/behind-the-scriptures/behind-the-scriptures-chapters/chapter-029.html",
+          "relativePath": "chapter-029.html",
+          "sha256": "aba32996efb5efc314daa8b307a56fd37f9af633724233451374c2fce45d5aed",
+          "size": 63850,
+          "pathname": "books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-029.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-029.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/behind-the-scriptures/behind-the-scriptures-chapters/chapter-030.html",
+          "relativePath": "chapter-030.html",
+          "sha256": "65ef11023e5117f44d7a361a5fcd97c36be523371ee3423cc924ad000dc10eef",
+          "size": 51025,
+          "pathname": "books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-030.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-030.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/behind-the-scriptures/behind-the-scriptures-chapters/chapter-031.html",
+          "relativePath": "chapter-031.html",
+          "sha256": "95218b959b65355a2a41b9b9fa1484f0b5bb31461ab30eca1ee0ab4469cc79a6",
+          "size": 54219,
+          "pathname": "books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-031.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-031.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/behind-the-scriptures/behind-the-scriptures-chapters/chapter-032.html",
+          "relativePath": "chapter-032.html",
+          "sha256": "9b81ef2f4acc5eb0832633ec804c3fddebb15a0cf2ac02cf3f68f85edce76003",
+          "size": 72864,
+          "pathname": "books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-032.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/chapters/b3cad063be6aac30/chapter-032.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/behind-the-scriptures/behind-the-scriptures-chapters/index.html",
+          "relativePath": "index.html",
+          "sha256": "8ff5aa94199e54cd76bed617857f5faaa0109eb3d61da35990a84e9b4725fd2d",
+          "size": 423167,
+          "pathname": "books/behind-the-scriptures/chapters/b3cad063be6aac30/index.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/chapters/b3cad063be6aac30/index.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/behind-the-scriptures/behind-the-scriptures-chapters/sitemap.json",
+          "relativePath": "sitemap.json",
+          "sha256": "9d1ddb34c0f6bb3c8300aeb46a141cabb944ec1e12122bdecc379abb3e83b158",
+          "size": 34418,
+          "pathname": "books/behind-the-scriptures/chapters/b3cad063be6aac30/sitemap.json",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/chapters/b3cad063be6aac30/sitemap.json",
           "skipped": false
         }
       ]

@@ -478,5 +478,12 @@ export const deliverableBooks = [
     "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/verification-over-ontology/pdf/46ef3bdb00561630-verification-over-ontology.pdf",
     "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/verification-over-ontology/epub/03815f9a8b5dfba5-verification-over-ontology.epub",
     "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/verification-over-ontology/cover/bbf431d40e0e9730-verification-over-ontology-cover.png"
+  },
+  {
+    "slug": "behind-the-scriptures",
+    "title": "Formalising the Bible and the Talmud",
+    "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/pdf/d9822e79f0959cd1-behind-the-scriptures.pdf",
+    "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/epub/c61d9af9e9c22083-behind-the-scriptures.epub",
+    "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/behind-the-scriptures/cover/be6185f7d8866b94-behind-the-scriptures-cover.png"
   }
 ]
