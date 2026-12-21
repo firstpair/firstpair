@@ -471,5 +471,12 @@ export const deliverableBooks = [
         "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/cover/a80173778a2ea42d-antt-eats-lean-cover.png"
       }
     }
+  },
+  {
+    "slug": "verification-over-ontology",
+    "title": "Verification over Ontology",
+    "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/verification-over-ontology/pdf/46ef3bdb00561630-verification-over-ontology.pdf",
+    "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/verification-over-ontology/epub/03815f9a8b5dfba5-verification-over-ontology.epub",
+    "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/verification-over-ontology/cover/bbf431d40e0e9730-verification-over-ontology-cover.png"
   }
 ]

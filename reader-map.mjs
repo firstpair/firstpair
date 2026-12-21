@@ -421,5 +421,11 @@ export const readerBooks = [
         "htmlChaptersBase": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/dudley/chapters/2c246fde9e65e006"
       }
     }
+  },
+  {
+    "slug": "verification-over-ontology",
+    "htmlSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/verification-over-ontology/html/6785f226963decce-verification-over-ontology.html",
+    "htmlChaptersSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/verification-over-ontology/chapters/2c0d13c1d2d63990/index.html",
+    "htmlChaptersBase": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/verification-over-ontology/chapters/2c0d13c1d2d63990"
   }
 ]

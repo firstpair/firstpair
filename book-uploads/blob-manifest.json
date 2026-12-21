@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T23:07:37.779Z",
+  "updatedAt": "2026-12-21T00:56:17.696Z",
   "books": {
     "typesec": {
       "updatedAt": "2026-12-19T22:08:54.343Z",
@@ -28199,6 +28199,184 @@
           ]
         }
       }
+    },
+    "verification-over-ontology": {
+      "updatedAt": "2026-12-21T00:56:17.695Z",
+      "dryRun": false,
+      "units": {
+        "pdf": {
+          "kind": "pdf",
+          "localPath": "book-uploads/staging/verification-over-ontology/verification-over-ontology.pdf",
+          "sha256": "46ef3bdb00561630974e9d9de79089407a6ac64eefe9ab2626a604224c7467f0",
+          "size": 6730836,
+          "pathname": "books/verification-over-ontology/pdf/46ef3bdb00561630-verification-over-ontology.pdf",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/verification-over-ontology/pdf/46ef3bdb00561630-verification-over-ontology.pdf",
+          "skipped": false
+        },
+        "epub": {
+          "kind": "epub",
+          "localPath": "book-uploads/staging/verification-over-ontology/verification-over-ontology.epub",
+          "sha256": "03815f9a8b5dfba599b00afb51d5af3e8e15118c5bebcef5da9f5e3329b47204",
+          "size": 5606048,
+          "pathname": "books/verification-over-ontology/epub/03815f9a8b5dfba5-verification-over-ontology.epub",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/verification-over-ontology/epub/03815f9a8b5dfba5-verification-over-ontology.epub",
+          "skipped": false
+        },
+        "html": {
+          "kind": "html",
+          "localPath": "book-uploads/staging/verification-over-ontology/verification-over-ontology.html",
+          "sha256": "6785f226963deccee85b09810b10b300c505f6c504785f10ce30371f8c8436c0",
+          "size": 31954,
+          "pathname": "books/verification-over-ontology/html/6785f226963decce-verification-over-ontology.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/verification-over-ontology/html/6785f226963decce-verification-over-ontology.html",
+          "skipped": false
+        },
+        "cover": {
+          "kind": "cover",
+          "localPath": "book-uploads/staging/verification-over-ontology/verification-over-ontology-cover.png",
+          "sha256": "bbf431d40e0e973012f41778b72d5cf5beaab71c6f7a101da9238ba96c2f391a",
+          "size": 2828235,
+          "pathname": "books/verification-over-ontology/cover/bbf431d40e0e9730-verification-over-ontology-cover.png",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/verification-over-ontology/cover/bbf431d40e0e9730-verification-over-ontology-cover.png",
+          "skipped": false
+        },
+        "headboard": {
+          "kind": "headboard",
+          "localPath": "book-uploads/staging/verification-over-ontology/verification-over-ontology-headboard.png",
+          "sha256": "d33ab2a664a5ea9c5dfd1ed9c6875c2c6bfcc61b218ae7cad982793c1a8b9d1b",
+          "size": 2750054,
+          "pathname": "books/verification-over-ontology/headboard/d33ab2a664a5ea9c-verification-over-ontology-headboard.png",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/verification-over-ontology/headboard/d33ab2a664a5ea9c-verification-over-ontology-headboard.png",
+          "skipped": false
+        },
+        "htmlChapters": {
+          "kind": "htmlChapters",
+          "localPath": "book-uploads/staging/verification-over-ontology/verification-over-ontology-chapters",
+          "sha256": "2c0d13c1d2d63990ccda54441cd43440f4bdeabf4511a0278529374c3f72f9e9",
+          "pathnamePrefix": "books/verification-over-ontology/chapters/2c0d13c1d2d63990",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/verification-over-ontology/chapters/2c0d13c1d2d63990/index.html",
+          "skipped": false,
+          "files": [
+            {
+              "localPath": "book-uploads/staging/verification-over-ontology/verification-over-ontology-chapters/chapter-001.html",
+              "relativePath": "chapter-001.html",
+              "sha256": "af8e41b612832fd40b16c440bc5f868613ea73895b50761b89c3bf2541670bbf",
+              "size": 5532,
+              "pathname": "books/verification-over-ontology/chapters/2c0d13c1d2d63990/chapter-001.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/verification-over-ontology/chapters/2c0d13c1d2d63990/chapter-001.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/verification-over-ontology/verification-over-ontology-chapters/chapter-002.html",
+              "relativePath": "chapter-002.html",
+              "sha256": "18314fc70f7984dfc081e6d581e340867044d68218e0535425e12fe217827404",
+              "size": 6735,
+              "pathname": "books/verification-over-ontology/chapters/2c0d13c1d2d63990/chapter-002.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/verification-over-ontology/chapters/2c0d13c1d2d63990/chapter-002.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/verification-over-ontology/verification-over-ontology-chapters/chapter-003.html",
+              "relativePath": "chapter-003.html",
+              "sha256": "19eb70cdbfe14b984176a7863d71c6734da51a267220569898904b9c4a06b83f",
+              "size": 8000,
+              "pathname": "books/verification-over-ontology/chapters/2c0d13c1d2d63990/chapter-003.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/verification-over-ontology/chapters/2c0d13c1d2d63990/chapter-003.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/verification-over-ontology/verification-over-ontology-chapters/chapter-004.html",
+              "relativePath": "chapter-004.html",
+              "sha256": "594327ecc11102ff8e0bd74e9867e8a44f07e3126329b0f3ded26205e0432769",
+              "size": 7414,
+              "pathname": "books/verification-over-ontology/chapters/2c0d13c1d2d63990/chapter-004.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/verification-over-ontology/chapters/2c0d13c1d2d63990/chapter-004.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/verification-over-ontology/verification-over-ontology-chapters/chapter-005.html",
+              "relativePath": "chapter-005.html",
+              "sha256": "062bbd2a8221a337521b659e805cfd187460a30269a59e453fb12f774a7b092c",
+              "size": 7878,
+              "pathname": "books/verification-over-ontology/chapters/2c0d13c1d2d63990/chapter-005.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/verification-over-ontology/chapters/2c0d13c1d2d63990/chapter-005.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/verification-over-ontology/verification-over-ontology-chapters/chapter-006.html",
+              "relativePath": "chapter-006.html",
+              "sha256": "84bee4b09930022739df837871084af4f9c08e3a2c1e964f60e122dbf73d4bc9",
+              "size": 7987,
+              "pathname": "books/verification-over-ontology/chapters/2c0d13c1d2d63990/chapter-006.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/verification-over-ontology/chapters/2c0d13c1d2d63990/chapter-006.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/verification-over-ontology/verification-over-ontology-chapters/chapter-007.html",
+              "relativePath": "chapter-007.html",
+              "sha256": "2b2ebb93a8f9a5df007e4c62dcf353b3f1cbcc66c2d48aa74dfb6bf29d90213c",
+              "size": 7740,
+              "pathname": "books/verification-over-ontology/chapters/2c0d13c1d2d63990/chapter-007.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/verification-over-ontology/chapters/2c0d13c1d2d63990/chapter-007.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/verification-over-ontology/verification-over-ontology-chapters/chapter-008.html",
+              "relativePath": "chapter-008.html",
+              "sha256": "80580c25119a19af6e7218a122939fe753c8e031abba18c425022ca9a79b53b0",
+              "size": 7668,
+              "pathname": "books/verification-over-ontology/chapters/2c0d13c1d2d63990/chapter-008.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/verification-over-ontology/chapters/2c0d13c1d2d63990/chapter-008.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/verification-over-ontology/verification-over-ontology-chapters/chapter-009.html",
+              "relativePath": "chapter-009.html",
+              "sha256": "8e6ce06782c13982de0c6afcea2ae1086f073c8b4a22daa099b4d91f9d0214e2",
+              "size": 7950,
+              "pathname": "books/verification-over-ontology/chapters/2c0d13c1d2d63990/chapter-009.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/verification-over-ontology/chapters/2c0d13c1d2d63990/chapter-009.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/verification-over-ontology/verification-over-ontology-chapters/chapter-010.html",
+              "relativePath": "chapter-010.html",
+              "sha256": "008514e61bc8b627e73ec4497d3485598be6e7bf4b4eb6d31ba65fc3714147fb",
+              "size": 8090,
+              "pathname": "books/verification-over-ontology/chapters/2c0d13c1d2d63990/chapter-010.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/verification-over-ontology/chapters/2c0d13c1d2d63990/chapter-010.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/verification-over-ontology/verification-over-ontology-chapters/chapter-011.html",
+              "relativePath": "chapter-011.html",
+              "sha256": "b2d411246954b9d7d3c1af40d9bc066a00785bdc021ef128aad564feb5422c3a",
+              "size": 8535,
+              "pathname": "books/verification-over-ontology/chapters/2c0d13c1d2d63990/chapter-011.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/verification-over-ontology/chapters/2c0d13c1d2d63990/chapter-011.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/verification-over-ontology/verification-over-ontology-chapters/index.html",
+              "relativePath": "index.html",
+              "sha256": "5d68f853febed44efcb54f51c0d85e95e8ff3c35625f1d7f2e9263afcab03fd3",
+              "size": 7163,
+              "pathname": "books/verification-over-ontology/chapters/2c0d13c1d2d63990/index.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/verification-over-ontology/chapters/2c0d13c1d2d63990/index.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/verification-over-ontology/verification-over-ontology-chapters/sitemap.json",
+              "relativePath": "sitemap.json",
+              "sha256": "7537f4bbf14a635a1c0599f113bd4baa5b5757b81e83c55799325fb5a55c99c0",
+              "size": 6623,
+              "pathname": "books/verification-over-ontology/chapters/2c0d13c1d2d63990/sitemap.json",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/verification-over-ontology/chapters/2c0d13c1d2d63990/sitemap.json",
+              "skipped": false
+            }
+          ]
+        }
+      }
     }
   },
   "objects": {
@@ -32586,6 +32764,31 @@
       "pathname": "books/vox/html/80dfbef8cace2784-vox.html",
       "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/html/80dfbef8cace2784-vox.html",
       "size": 4116702
+    },
+    "46ef3bdb00561630974e9d9de79089407a6ac64eefe9ab2626a604224c7467f0:6730836": {
+      "pathname": "books/verification-over-ontology/pdf/46ef3bdb00561630-verification-over-ontology.pdf",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/verification-over-ontology/pdf/46ef3bdb00561630-verification-over-ontology.pdf",
+      "size": 6730836
+    },
+    "03815f9a8b5dfba599b00afb51d5af3e8e15118c5bebcef5da9f5e3329b47204:5606048": {
+      "pathname": "books/verification-over-ontology/epub/03815f9a8b5dfba5-verification-over-ontology.epub",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/verification-over-ontology/epub/03815f9a8b5dfba5-verification-over-ontology.epub",
+      "size": 5606048
+    },
+    "6785f226963deccee85b09810b10b300c505f6c504785f10ce30371f8c8436c0:31954": {
+      "pathname": "books/verification-over-ontology/html/6785f226963decce-verification-over-ontology.html",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/verification-over-ontology/html/6785f226963decce-verification-over-ontology.html",
+      "size": 31954
+    },
+    "bbf431d40e0e973012f41778b72d5cf5beaab71c6f7a101da9238ba96c2f391a:2828235": {
+      "pathname": "books/verification-over-ontology/cover/bbf431d40e0e9730-verification-over-ontology-cover.png",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/verification-over-ontology/cover/bbf431d40e0e9730-verification-over-ontology-cover.png",
+      "size": 2828235
+    },
+    "d33ab2a664a5ea9c5dfd1ed9c6875c2c6bfcc61b218ae7cad982793c1a8b9d1b:2750054": {
+      "pathname": "books/verification-over-ontology/headboard/d33ab2a664a5ea9c-verification-over-ontology-headboard.png",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/verification-over-ontology/headboard/d33ab2a664a5ea9c-verification-over-ontology-headboard.png",
+      "size": 2750054
     }
   },
   "chapterPackages": {
@@ -98918,6 +99121,129 @@
           "size": 37412,
           "pathname": "books/vox/chapters/bb0dd061e7aa766a/sitemap.json",
           "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/chapters/bb0dd061e7aa766a/sitemap.json",
+          "skipped": false
+        }
+      ]
+    },
+    "2c0d13c1d2d63990ccda54441cd43440f4bdeabf4511a0278529374c3f72f9e9": {
+      "pathnamePrefix": "books/verification-over-ontology/chapters/2c0d13c1d2d63990",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/verification-over-ontology/chapters/2c0d13c1d2d63990/index.html",
+      "files": [
+        {
+          "localPath": "book-uploads/staging/verification-over-ontology/verification-over-ontology-chapters/chapter-001.html",
+          "relativePath": "chapter-001.html",
+          "sha256": "af8e41b612832fd40b16c440bc5f868613ea73895b50761b89c3bf2541670bbf",
+          "size": 5532,
+          "pathname": "books/verification-over-ontology/chapters/2c0d13c1d2d63990/chapter-001.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/verification-over-ontology/chapters/2c0d13c1d2d63990/chapter-001.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/verification-over-ontology/verification-over-ontology-chapters/chapter-002.html",
+          "relativePath": "chapter-002.html",
+          "sha256": "18314fc70f7984dfc081e6d581e340867044d68218e0535425e12fe217827404",
+          "size": 6735,
+          "pathname": "books/verification-over-ontology/chapters/2c0d13c1d2d63990/chapter-002.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/verification-over-ontology/chapters/2c0d13c1d2d63990/chapter-002.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/verification-over-ontology/verification-over-ontology-chapters/chapter-003.html",
+          "relativePath": "chapter-003.html",
+          "sha256": "19eb70cdbfe14b984176a7863d71c6734da51a267220569898904b9c4a06b83f",
+          "size": 8000,
+          "pathname": "books/verification-over-ontology/chapters/2c0d13c1d2d63990/chapter-003.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/verification-over-ontology/chapters/2c0d13c1d2d63990/chapter-003.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/verification-over-ontology/verification-over-ontology-chapters/chapter-004.html",
+          "relativePath": "chapter-004.html",
+          "sha256": "594327ecc11102ff8e0bd74e9867e8a44f07e3126329b0f3ded26205e0432769",
+          "size": 7414,
+          "pathname": "books/verification-over-ontology/chapters/2c0d13c1d2d63990/chapter-004.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/verification-over-ontology/chapters/2c0d13c1d2d63990/chapter-004.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/verification-over-ontology/verification-over-ontology-chapters/chapter-005.html",
+          "relativePath": "chapter-005.html",
+          "sha256": "062bbd2a8221a337521b659e805cfd187460a30269a59e453fb12f774a7b092c",
+          "size": 7878,
+          "pathname": "books/verification-over-ontology/chapters/2c0d13c1d2d63990/chapter-005.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/verification-over-ontology/chapters/2c0d13c1d2d63990/chapter-005.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/verification-over-ontology/verification-over-ontology-chapters/chapter-006.html",
+          "relativePath": "chapter-006.html",
+          "sha256": "84bee4b09930022739df837871084af4f9c08e3a2c1e964f60e122dbf73d4bc9",
+          "size": 7987,
+          "pathname": "books/verification-over-ontology/chapters/2c0d13c1d2d63990/chapter-006.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/verification-over-ontology/chapters/2c0d13c1d2d63990/chapter-006.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/verification-over-ontology/verification-over-ontology-chapters/chapter-007.html",
+          "relativePath": "chapter-007.html",
+          "sha256": "2b2ebb93a8f9a5df007e4c62dcf353b3f1cbcc66c2d48aa74dfb6bf29d90213c",
+          "size": 7740,
+          "pathname": "books/verification-over-ontology/chapters/2c0d13c1d2d63990/chapter-007.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/verification-over-ontology/chapters/2c0d13c1d2d63990/chapter-007.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/verification-over-ontology/verification-over-ontology-chapters/chapter-008.html",
+          "relativePath": "chapter-008.html",
+          "sha256": "80580c25119a19af6e7218a122939fe753c8e031abba18c425022ca9a79b53b0",
+          "size": 7668,
+          "pathname": "books/verification-over-ontology/chapters/2c0d13c1d2d63990/chapter-008.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/verification-over-ontology/chapters/2c0d13c1d2d63990/chapter-008.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/verification-over-ontology/verification-over-ontology-chapters/chapter-009.html",
+          "relativePath": "chapter-009.html",
+          "sha256": "8e6ce06782c13982de0c6afcea2ae1086f073c8b4a22daa099b4d91f9d0214e2",
+          "size": 7950,
+          "pathname": "books/verification-over-ontology/chapters/2c0d13c1d2d63990/chapter-009.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/verification-over-ontology/chapters/2c0d13c1d2d63990/chapter-009.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/verification-over-ontology/verification-over-ontology-chapters/chapter-010.html",
+          "relativePath": "chapter-010.html",
+          "sha256": "008514e61bc8b627e73ec4497d3485598be6e7bf4b4eb6d31ba65fc3714147fb",
+          "size": 8090,
+          "pathname": "books/verification-over-ontology/chapters/2c0d13c1d2d63990/chapter-010.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/verification-over-ontology/chapters/2c0d13c1d2d63990/chapter-010.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/verification-over-ontology/verification-over-ontology-chapters/chapter-011.html",
+          "relativePath": "chapter-011.html",
+          "sha256": "b2d411246954b9d7d3c1af40d9bc066a00785bdc021ef128aad564feb5422c3a",
+          "size": 8535,
+          "pathname": "books/verification-over-ontology/chapters/2c0d13c1d2d63990/chapter-011.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/verification-over-ontology/chapters/2c0d13c1d2d63990/chapter-011.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/verification-over-ontology/verification-over-ontology-chapters/index.html",
+          "relativePath": "index.html",
+          "sha256": "5d68f853febed44efcb54f51c0d85e95e8ff3c35625f1d7f2e9263afcab03fd3",
+          "size": 7163,
+          "pathname": "books/verification-over-ontology/chapters/2c0d13c1d2d63990/index.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/verification-over-ontology/chapters/2c0d13c1d2d63990/index.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/verification-over-ontology/verification-over-ontology-chapters/sitemap.json",
+          "relativePath": "sitemap.json",
+          "sha256": "7537f4bbf14a635a1c0599f113bd4baa5b5757b81e83c55799325fb5a55c99c0",
+          "size": 6623,
+          "pathname": "books/verification-over-ontology/chapters/2c0d13c1d2d63990/sitemap.json",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/verification-over-ontology/chapters/2c0d13c1d2d63990/sitemap.json",
           "skipped": false
         }
       ]
