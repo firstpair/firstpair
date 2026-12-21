@@ -23,10 +23,17 @@ def main() -> None:
     args = parse_args()
     source = args.pdf.resolve()
     reader = PdfReader(source)
+    metadata = dict(reader.metadata or {})
+    # A renderer can supply the final metadata itself. Cloning a large linked
+    # reference work just to repeat those values can recurse through every
+    # verse and back-reference, even though no PDF object needs to change.
+    if metadata.get("/Title") == args.title and (
+        not args.author or metadata.get("/Author") == args.author
+    ):
+        return
     writer = PdfWriter(clone_from=source)
     writer.pdf_header = reader.pdf_header
 
-    metadata = dict(reader.metadata or {})
     metadata["/Title"] = args.title
     if args.author:
         metadata["/Author"] = args.author
