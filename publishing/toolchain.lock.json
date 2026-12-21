@@ -1,38 +1,38 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-10-19",
+  "generatedAt": "2026-12-21",
   "homebrew": {
     "formulae": {
       "ghostscript": {
-        "version": "10.08.0",
+        "version": "10.08.1",
         "command": "gs",
         "args": [
           "--version"
         ]
       },
       "groff": {
-        "version": "1.24.2",
+        "version": "1.25.0",
         "command": "groff",
         "args": [
           "--version"
         ]
       },
       "node": {
-        "version": "26.12.0",
+        "version": "26.15.1",
         "command": "node",
         "args": [
           "--version"
         ]
       },
       "pandoc": {
-        "version": "3.12.1",
+        "version": "3.15",
         "command": "pandoc",
         "args": [
           "--version"
         ]
       },
       "poppler": {
-        "version": "26.10.0",
+        "version": "26.12.0",
         "command": "pdfinfo",
         "args": [
           "-v"
@@ -46,7 +46,7 @@
         ]
       },
       "uv": {
-        "version": "0.13.1",
+        "version": "0.14.0",
         "command": "uv",
         "args": [
           "--version"
@@ -55,7 +55,7 @@
     },
     "casks": {
       "calibre": {
-        "version": "9.14.0",
+        "version": "9.16.0",
         "flexible": true,
         "note": "Any installed version is accepted; upgrade by hand (large DMG). install-toolchain.sh installs it only when missing.",
         "command": "/Applications/calibre.app/Contents/MacOS/ebook-convert",
@@ -83,18 +83,18 @@
     "policy": "uv alone manages Python and keeps the newest stable CPython. A source repository may pin a version with .python-version; otherwise uv selects the newest installed interpreter."
   },
   "nodePackages": {
-    "@mermaid-js/mermaid-cli": "12.0.0"
+    "@mermaid-js/mermaid-cli": "12.2.0"
   },
   "neatroff": {
     "root": {
       "repository": "https://github.com/aligrudi/neatroff_make.git",
-      "commit": "c0505d9c366a1886e8acb291dfda094cbcc397b7"
+      "commit": "f5d716d5830217a34fc1d279e32a3370752afd90"
     },
     "components": {
-      "neatroff": "fdf7a49cc75fce64e8f2c4033dfbd37af0f3031c",
-      "neatpost": "48dc8a09e823b8a1606953ded621e6b60ecc28a1",
+      "neatroff": "230540e327fc8f2b2084f4acd4ed3ff02be07346",
+      "neatpost": "306f6def65d7071f8ac5f08019492a70d0229c70",
       "neatmkfn": "0bc55057f9ec80a46ee784c98c0843676200452b",
-      "neateqn": "d182414457da5bee66996d6ea92a368b1718ccbd",
+      "neateqn": "8f2bea3d09c3e2f2aa847b805f8962a2d0ccb2b1",
       "neatrefer": "0cc4ee1f7206ea0b9218d2ce798ea50344b537f4",
       "troff": "9d709c759b3b5e5ef2c52ccc848a7ae42bf09263"
     }
