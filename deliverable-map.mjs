@@ -454,8 +454,8 @@ export const deliverableBooks = [
   {
     "slug": "vox",
     "title": "The Vox Guide",
-    "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/pdf/70aadc73d51b0b75-vox.pdf",
-    "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/epub/45345f4b3f3f0f04-vox.epub",
+    "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/pdf/e936d39f7c538601-vox.pdf",
+    "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/epub/51370c3df00c6a1d-vox.epub",
     "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/vox/cover/c296df0550ed0f6e-vox-cover.png"
   },
   {
