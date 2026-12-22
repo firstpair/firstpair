@@ -1,6 +1,6 @@
 # The Vox Guide
 
-Verify a program you can write in an empty directory. Start with an ordinary OCaml assertion and a wrong answer. Ask for the right result at every position, port a parallel example from Rattle and check a project of 44 OxCaml modules. Explore TypeSec, handwritten AnTT proofs and the Vox design and build plan.
+Start on a new Mac with VS Code or the command line. Verify an OxCaml function, break its contract and read the counterexample. Run eleven TypeSec examples and follow a vault search into its AnTT proof. Check a project in CI, compare parallel implementations and explore the Vox design and build plan.
 
 ## Current Public Editions
 
