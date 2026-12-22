@@ -439,5 +439,11 @@ export const readerBooks = [
     "htmlSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/bible-yachts/html/a695fb4dc116af73-bible-yachts.html",
     "htmlChaptersSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/bible-yachts/chapters/cde0d29f4dfe1bba/index.html",
     "htmlChaptersBase": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/bible-yachts/chapters/cde0d29f4dfe1bba"
+  },
+  {
+    "slug": "quran-town",
+    "htmlSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/quran-town/html/b2ec0abb6c432071-quran-town.html",
+    "htmlChaptersSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/quran-town/chapters/9234f16cbe1a1d9a/index.html",
+    "htmlChaptersBase": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/quran-town/chapters/9234f16cbe1a1d9a"
   }
 ]

@@ -1704,6 +1704,42 @@
       "lang": "en",
       "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/bible-yachts/cover/2d787c9ab8d2f07c-bible-yachts-cover.png",
       "headboard": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/bible-yachts/headboard/fa0d7ae25f11b49e-bible-yachts-headboard.png"
+    },
+    {
+      "slug": "quran-town",
+      "title": "Verified Quran",
+      "author": "First Pair Press",
+      "kicker": "Arabic and English reading edition",
+      "description": "Is the invocation a numbered verse? In surah 1 it is, before surah 9 it is absent, and everywhere else it stands outside the count. Read all 114 surahs in Arabic and English, follow 112 names through the text, and compare the proofs in Lean and AnTT at quran.town.",
+      "accent": "#141c6b",
+      "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/quran-town/pdf/d8ec96182ce3f11d-quran-town.pdf",
+      "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/quran-town/epub/6ebb8b5bc19586fc-quran-town.epub",
+      "html": "/read/quran-town/",
+      "htmlChapters": "/read/quran-town/chapters/",
+      "htmlSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/quran-town/html/b2ec0abb6c432071-quran-town.html",
+      "htmlChaptersSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/quran-town/chapters/9234f16cbe1a1d9a/index.html",
+      "tags": [
+        "Quran",
+        "Islam",
+        "Lean",
+        "AnTT",
+        "Names",
+        "Formal verification"
+      ],
+      "website": "https://quran.town/",
+      "headboardLayout": "banner",
+      "shelf": "history",
+      "shelves": [
+        "history",
+        "theology",
+        "programming",
+        "literature"
+      ],
+      "source": "https://github.com/firstpair/verifiedquran",
+      "versionLabel": "English",
+      "lang": "en",
+      "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/quran-town/cover/1f9bb58ba74798e5-quran-town-cover.png",
+      "headboard": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/quran-town/headboard/0d0c4ee7fd9d4def-quran-town-headboard.png"
     }
   ]
 }

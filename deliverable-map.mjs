@@ -492,5 +492,12 @@ export const deliverableBooks = [
     "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/bible-yachts/pdf/13b647f505093427-bible-yachts.pdf",
     "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/bible-yachts/epub/b7fce5260ed06ed1-bible-yachts.epub",
     "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/bible-yachts/cover/2d787c9ab8d2f07c-bible-yachts-cover.png"
+  },
+  {
+    "slug": "quran-town",
+    "title": "Verified Quran",
+    "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/quran-town/pdf/d8ec96182ce3f11d-quran-town.pdf",
+    "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/quran-town/epub/6ebb8b5bc19586fc-quran-town.epub",
+    "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/quran-town/cover/1f9bb58ba74798e5-quran-town-cover.png"
   }
 ]
