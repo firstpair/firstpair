@@ -510,8 +510,8 @@ export const deliverableBooks = [
   {
     "slug": "rat",
     "title": "The Rat Guide",
-    "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rat/pdf/0abc7449bf69b4c3-rat.pdf",
-    "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rat/epub/0e0ff213972f75ee-rat.epub",
+    "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rat/pdf/0e9fe2530fb98dde-rat.pdf",
+    "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rat/epub/6471732fd13fcfef-rat.epub",
     "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rat/cover/7fedfa36aa012f23-rat-cover.png"
   }
 ]
