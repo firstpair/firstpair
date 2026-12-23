@@ -499,5 +499,12 @@ export const deliverableBooks = [
     "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/quran-town/pdf/d8ec96182ce3f11d-quran-town.pdf",
     "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/quran-town/epub/6ebb8b5bc19586fc-quran-town.epub",
     "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/quran-town/cover/1f9bb58ba74798e5-quran-town-cover.png"
+  },
+  {
+    "slug": "rox",
+    "title": "The Rox Guide",
+    "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rox/pdf/07154e7a7f1d07d5-rox.pdf",
+    "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rox/epub/c83472294957be81-rox.epub",
+    "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rox/cover/dd4cbbd5f469fa03-rox-cover.png"
   }
 ]

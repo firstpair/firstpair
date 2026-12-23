@@ -1740,6 +1740,38 @@
       "lang": "en",
       "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/quran-town/cover/1f9bb58ba74798e5-quran-town-cover.png",
       "headboard": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/quran-town/headboard/0d0c4ee7fd9d4def-quran-town-headboard.png"
+    },
+    {
+      "slug": "rox",
+      "title": "The Rox Guide",
+      "author": "Alexy Khrabrov",
+      "kicker": "Verified Rust with Rattle",
+      "description": "Find the lines of ordinary Rust that can panic, and prove that the others can't. Start in VS Code or on the command line, repair a function, write a rule and approve it, prove a loop, and check unsafe code and a project with other crates.",
+      "accent": "#b5431a",
+      "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rox/pdf/07154e7a7f1d07d5-rox.pdf",
+      "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rox/epub/c83472294957be81-rox.epub",
+      "html": "/read/rox/",
+      "htmlChapters": "/read/rox/chapters/",
+      "htmlSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rox/html/6bdbca82ac5a65d7-rox.html",
+      "htmlChaptersSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rox/chapters/2ef16c4aefa74045/index.html",
+      "tags": [
+        "Rox",
+        "Rust",
+        "Rattle",
+        "AnTT",
+        "Formal verification",
+        "Panics",
+        "VS Code"
+      ],
+      "shelf": "programming",
+      "shelves": [
+        "programming",
+        "querygraph"
+      ],
+      "source": "https://github.com/querygraph/rox",
+      "lang": "en",
+      "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rox/cover/dd4cbbd5f469fa03-rox-cover.png",
+      "headboard": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rox/headboard/fd01ac972b594095-rox-headboard.png"
     }
   ]
 }
