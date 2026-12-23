@@ -1772,6 +1772,38 @@
       "lang": "en",
       "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rox/cover/dd4cbbd5f469fa03-rox-cover.png",
       "headboard": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rox/headboard/fd01ac972b594095-rox-headboard.png"
+    },
+    {
+      "slug": "rat",
+      "title": "The Rat Guide",
+      "author": "Alexy Khrabrov",
+      "kicker": "Packages with proofs, for Rattle",
+      "description": "Make a Rattle package, prove what it promises, and use other people's code without taking their word for it. Every command was run, and what it printed is in the book. Ends with a zlib whose decompressor is proved to undo its compressor.",
+      "accent": "#b3420f",
+      "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rat/pdf/0abc7449bf69b4c3-rat.pdf",
+      "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rat/epub/0e0ff213972f75ee-rat.epub",
+      "html": "/read/rat/",
+      "htmlChapters": "/read/rat/chapters/",
+      "htmlSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rat/html/b5c548307e9ba5d3-rat.html",
+      "htmlChaptersSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rat/chapters/47d41328ebcd5b3c/index.html",
+      "tags": [
+        "rat",
+        "Rattle",
+        "Rust",
+        "AnTT",
+        "Package manager",
+        "Formal verification",
+        "Bazel"
+      ],
+      "shelf": "programming",
+      "shelves": [
+        "programming",
+        "querygraph"
+      ],
+      "source": "https://github.com/querygraph/rat",
+      "lang": "en",
+      "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rat/cover/7fedfa36aa012f23-rat-cover.png",
+      "headboard": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rat/headboard/e126a2275b92395d-rat-headboard.png"
     }
   ]
 }

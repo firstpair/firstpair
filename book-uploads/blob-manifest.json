@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T20:17:17.529Z",
+  "updatedAt": "2026-12-23T23:30:39.889Z",
   "books": {
     "typesec": {
       "updatedAt": "2026-12-19T22:08:54.343Z",
@@ -34075,6 +34075,184 @@
           ]
         }
       }
+    },
+    "rat": {
+      "updatedAt": "2026-12-23T23:30:39.888Z",
+      "dryRun": false,
+      "units": {
+        "pdf": {
+          "kind": "pdf",
+          "localPath": "book-uploads/staging/rat/rat.pdf",
+          "sha256": "0abc7449bf69b4c34b7ecf361e52b2697b96c63fdd45b4f0f3d9b1524d31498a",
+          "size": 3787284,
+          "pathname": "books/rat/pdf/0abc7449bf69b4c3-rat.pdf",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rat/pdf/0abc7449bf69b4c3-rat.pdf",
+          "skipped": false
+        },
+        "epub": {
+          "kind": "epub",
+          "localPath": "book-uploads/staging/rat/rat.epub",
+          "sha256": "0e0ff213972f75eed67953793c1ce0413c7cf4ab0f531733ccad59a72634daee",
+          "size": 2559550,
+          "pathname": "books/rat/epub/0e0ff213972f75ee-rat.epub",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rat/epub/0e0ff213972f75ee-rat.epub",
+          "skipped": false
+        },
+        "html": {
+          "kind": "html",
+          "localPath": "book-uploads/staging/rat/rat.html",
+          "sha256": "b5c548307e9ba5d3b16e51da0acc69214ed2b6cef1e253a9aa42992e807be145",
+          "size": 73760,
+          "pathname": "books/rat/html/b5c548307e9ba5d3-rat.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rat/html/b5c548307e9ba5d3-rat.html",
+          "skipped": false
+        },
+        "cover": {
+          "kind": "cover",
+          "localPath": "book-uploads/staging/rat/rat-cover.png",
+          "sha256": "7fedfa36aa012f232a9c6da3d11f8126698fc20c72356c161ab7cc7481303239",
+          "size": 2577890,
+          "pathname": "books/rat/cover/7fedfa36aa012f23-rat-cover.png",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rat/cover/7fedfa36aa012f23-rat-cover.png",
+          "skipped": false
+        },
+        "headboard": {
+          "kind": "headboard",
+          "localPath": "book-uploads/staging/rat/rat-headboard.png",
+          "sha256": "e126a2275b92395ddb7adc6302e2820bbb46f43df23996c8f2098c93d9d40f0a",
+          "size": 2783130,
+          "pathname": "books/rat/headboard/e126a2275b92395d-rat-headboard.png",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rat/headboard/e126a2275b92395d-rat-headboard.png",
+          "skipped": false
+        },
+        "htmlChapters": {
+          "kind": "htmlChapters",
+          "localPath": "book-uploads/staging/rat/rat-chapters",
+          "sha256": "47d41328ebcd5b3c79a1f71e242e925393bb03e2e2e95ecfe289da0ab871bbcc",
+          "pathnamePrefix": "books/rat/chapters/47d41328ebcd5b3c",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rat/chapters/47d41328ebcd5b3c/index.html",
+          "skipped": false,
+          "files": [
+            {
+              "localPath": "book-uploads/staging/rat/rat-chapters/book.css",
+              "relativePath": "book.css",
+              "sha256": "31183ab786987f1514aded247d1ae08cf797d7d9d9d92c53b253c3ba77b3272e",
+              "size": 1971,
+              "pathname": "books/rat/chapters/47d41328ebcd5b3c/book.css",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rat/chapters/47d41328ebcd5b3c/book.css",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/rat/rat-chapters/chapter-001.html",
+              "relativePath": "chapter-001.html",
+              "sha256": "a9ebe1437dd1ae10544e5acc3d1a51917d26bb6aeb851d1bb45bfd69090fbb19",
+              "size": 4251,
+              "pathname": "books/rat/chapters/47d41328ebcd5b3c/chapter-001.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rat/chapters/47d41328ebcd5b3c/chapter-001.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/rat/rat-chapters/chapter-002.html",
+              "relativePath": "chapter-002.html",
+              "sha256": "6dd30dcabfd7a0859454bb7f13b0671299fb95f7284ac869be1a24ab9359f144",
+              "size": 14178,
+              "pathname": "books/rat/chapters/47d41328ebcd5b3c/chapter-002.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rat/chapters/47d41328ebcd5b3c/chapter-002.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/rat/rat-chapters/chapter-003.html",
+              "relativePath": "chapter-003.html",
+              "sha256": "75325c29187ff212052b264a9314a4bf85ae711179ad8b82423c58cb339976f0",
+              "size": 10018,
+              "pathname": "books/rat/chapters/47d41328ebcd5b3c/chapter-003.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rat/chapters/47d41328ebcd5b3c/chapter-003.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/rat/rat-chapters/chapter-004.html",
+              "relativePath": "chapter-004.html",
+              "sha256": "6df8731fb7d80d4433ec269a8a630673bd7df063939512e38d79e1cb34eceb0a",
+              "size": 8177,
+              "pathname": "books/rat/chapters/47d41328ebcd5b3c/chapter-004.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rat/chapters/47d41328ebcd5b3c/chapter-004.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/rat/rat-chapters/chapter-005.html",
+              "relativePath": "chapter-005.html",
+              "sha256": "80ac11fdd58f5c3887523e5dd70961d89cf301c07215150b7a1c9af84bea89f8",
+              "size": 12124,
+              "pathname": "books/rat/chapters/47d41328ebcd5b3c/chapter-005.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rat/chapters/47d41328ebcd5b3c/chapter-005.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/rat/rat-chapters/chapter-006.html",
+              "relativePath": "chapter-006.html",
+              "sha256": "06f556c92e9625e6f80b73753c882a9927b9bd84fb4a044c45094f10271b0202",
+              "size": 10441,
+              "pathname": "books/rat/chapters/47d41328ebcd5b3c/chapter-006.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rat/chapters/47d41328ebcd5b3c/chapter-006.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/rat/rat-chapters/chapter-007.html",
+              "relativePath": "chapter-007.html",
+              "sha256": "fb153df4b99bc0254f96dd01593628f5d218f67c7394aed58a58fe0fa3ec69d1",
+              "size": 12704,
+              "pathname": "books/rat/chapters/47d41328ebcd5b3c/chapter-007.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rat/chapters/47d41328ebcd5b3c/chapter-007.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/rat/rat-chapters/chapter-008.html",
+              "relativePath": "chapter-008.html",
+              "sha256": "ed8837714d35caf19383ff2db8c128adcc0e2cdc073011ca8b7b982a651c2189",
+              "size": 12033,
+              "pathname": "books/rat/chapters/47d41328ebcd5b3c/chapter-008.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rat/chapters/47d41328ebcd5b3c/chapter-008.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/rat/rat-chapters/chapter-009.html",
+              "relativePath": "chapter-009.html",
+              "sha256": "f0e1a509448ae7758e5d2e1c9eb8dfb90be5f5794e24db46e5f829bdd8f2320f",
+              "size": 11817,
+              "pathname": "books/rat/chapters/47d41328ebcd5b3c/chapter-009.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rat/chapters/47d41328ebcd5b3c/chapter-009.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/rat/rat-chapters/chapter-010.html",
+              "relativePath": "chapter-010.html",
+              "sha256": "1f41a422a1c9e14a320cbc19706c9644eb657e1fbac932be2fcb0a973fd7f831",
+              "size": 9739,
+              "pathname": "books/rat/chapters/47d41328ebcd5b3c/chapter-010.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rat/chapters/47d41328ebcd5b3c/chapter-010.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/rat/rat-chapters/index.html",
+              "relativePath": "index.html",
+              "sha256": "efa24e567dbdf38b9ae7385b4f78c44d7ad862fa6046f002bc828646055916e3",
+              "size": 10484,
+              "pathname": "books/rat/chapters/47d41328ebcd5b3c/index.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rat/chapters/47d41328ebcd5b3c/index.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/rat/rat-chapters/sitemap.json",
+              "relativePath": "sitemap.json",
+              "sha256": "ca9a5249cf00b737d685303183f810e00d3bc7d3db052374bd7584e34d097e38",
+              "size": 8532,
+              "pathname": "books/rat/chapters/47d41328ebcd5b3c/sitemap.json",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rat/chapters/47d41328ebcd5b3c/sitemap.json",
+              "skipped": false
+            }
+          ]
+        }
+      }
     }
   },
   "objects": {
@@ -38692,6 +38870,31 @@
       "pathname": "books/rox/headboard/fd01ac972b594095-rox-headboard.png",
       "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rox/headboard/fd01ac972b594095-rox-headboard.png",
       "size": 2694973
+    },
+    "0abc7449bf69b4c34b7ecf361e52b2697b96c63fdd45b4f0f3d9b1524d31498a:3787284": {
+      "pathname": "books/rat/pdf/0abc7449bf69b4c3-rat.pdf",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rat/pdf/0abc7449bf69b4c3-rat.pdf",
+      "size": 3787284
+    },
+    "0e0ff213972f75eed67953793c1ce0413c7cf4ab0f531733ccad59a72634daee:2559550": {
+      "pathname": "books/rat/epub/0e0ff213972f75ee-rat.epub",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rat/epub/0e0ff213972f75ee-rat.epub",
+      "size": 2559550
+    },
+    "b5c548307e9ba5d3b16e51da0acc69214ed2b6cef1e253a9aa42992e807be145:73760": {
+      "pathname": "books/rat/html/b5c548307e9ba5d3-rat.html",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rat/html/b5c548307e9ba5d3-rat.html",
+      "size": 73760
+    },
+    "7fedfa36aa012f232a9c6da3d11f8126698fc20c72356c161ab7cc7481303239:2577890": {
+      "pathname": "books/rat/cover/7fedfa36aa012f23-rat-cover.png",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rat/cover/7fedfa36aa012f23-rat-cover.png",
+      "size": 2577890
+    },
+    "e126a2275b92395ddb7adc6302e2820bbb46f43df23996c8f2098c93d9d40f0a:2783130": {
+      "pathname": "books/rat/headboard/e126a2275b92395d-rat-headboard.png",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rat/headboard/e126a2275b92395d-rat-headboard.png",
+      "size": 2783130
     }
   },
   "chapterPackages": {
@@ -118407,6 +118610,129 @@
           "size": 4071,
           "pathname": "books/rox/chapters/2ef16c4aefa74045/sitemap.json",
           "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rox/chapters/2ef16c4aefa74045/sitemap.json",
+          "skipped": false
+        }
+      ]
+    },
+    "47d41328ebcd5b3c79a1f71e242e925393bb03e2e2e95ecfe289da0ab871bbcc": {
+      "pathnamePrefix": "books/rat/chapters/47d41328ebcd5b3c",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rat/chapters/47d41328ebcd5b3c/index.html",
+      "files": [
+        {
+          "localPath": "book-uploads/staging/rat/rat-chapters/book.css",
+          "relativePath": "book.css",
+          "sha256": "31183ab786987f1514aded247d1ae08cf797d7d9d9d92c53b253c3ba77b3272e",
+          "size": 1971,
+          "pathname": "books/rat/chapters/47d41328ebcd5b3c/book.css",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rat/chapters/47d41328ebcd5b3c/book.css",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/rat/rat-chapters/chapter-001.html",
+          "relativePath": "chapter-001.html",
+          "sha256": "a9ebe1437dd1ae10544e5acc3d1a51917d26bb6aeb851d1bb45bfd69090fbb19",
+          "size": 4251,
+          "pathname": "books/rat/chapters/47d41328ebcd5b3c/chapter-001.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rat/chapters/47d41328ebcd5b3c/chapter-001.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/rat/rat-chapters/chapter-002.html",
+          "relativePath": "chapter-002.html",
+          "sha256": "6dd30dcabfd7a0859454bb7f13b0671299fb95f7284ac869be1a24ab9359f144",
+          "size": 14178,
+          "pathname": "books/rat/chapters/47d41328ebcd5b3c/chapter-002.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rat/chapters/47d41328ebcd5b3c/chapter-002.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/rat/rat-chapters/chapter-003.html",
+          "relativePath": "chapter-003.html",
+          "sha256": "75325c29187ff212052b264a9314a4bf85ae711179ad8b82423c58cb339976f0",
+          "size": 10018,
+          "pathname": "books/rat/chapters/47d41328ebcd5b3c/chapter-003.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rat/chapters/47d41328ebcd5b3c/chapter-003.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/rat/rat-chapters/chapter-004.html",
+          "relativePath": "chapter-004.html",
+          "sha256": "6df8731fb7d80d4433ec269a8a630673bd7df063939512e38d79e1cb34eceb0a",
+          "size": 8177,
+          "pathname": "books/rat/chapters/47d41328ebcd5b3c/chapter-004.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rat/chapters/47d41328ebcd5b3c/chapter-004.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/rat/rat-chapters/chapter-005.html",
+          "relativePath": "chapter-005.html",
+          "sha256": "80ac11fdd58f5c3887523e5dd70961d89cf301c07215150b7a1c9af84bea89f8",
+          "size": 12124,
+          "pathname": "books/rat/chapters/47d41328ebcd5b3c/chapter-005.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rat/chapters/47d41328ebcd5b3c/chapter-005.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/rat/rat-chapters/chapter-006.html",
+          "relativePath": "chapter-006.html",
+          "sha256": "06f556c92e9625e6f80b73753c882a9927b9bd84fb4a044c45094f10271b0202",
+          "size": 10441,
+          "pathname": "books/rat/chapters/47d41328ebcd5b3c/chapter-006.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rat/chapters/47d41328ebcd5b3c/chapter-006.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/rat/rat-chapters/chapter-007.html",
+          "relativePath": "chapter-007.html",
+          "sha256": "fb153df4b99bc0254f96dd01593628f5d218f67c7394aed58a58fe0fa3ec69d1",
+          "size": 12704,
+          "pathname": "books/rat/chapters/47d41328ebcd5b3c/chapter-007.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rat/chapters/47d41328ebcd5b3c/chapter-007.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/rat/rat-chapters/chapter-008.html",
+          "relativePath": "chapter-008.html",
+          "sha256": "ed8837714d35caf19383ff2db8c128adcc0e2cdc073011ca8b7b982a651c2189",
+          "size": 12033,
+          "pathname": "books/rat/chapters/47d41328ebcd5b3c/chapter-008.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rat/chapters/47d41328ebcd5b3c/chapter-008.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/rat/rat-chapters/chapter-009.html",
+          "relativePath": "chapter-009.html",
+          "sha256": "f0e1a509448ae7758e5d2e1c9eb8dfb90be5f5794e24db46e5f829bdd8f2320f",
+          "size": 11817,
+          "pathname": "books/rat/chapters/47d41328ebcd5b3c/chapter-009.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rat/chapters/47d41328ebcd5b3c/chapter-009.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/rat/rat-chapters/chapter-010.html",
+          "relativePath": "chapter-010.html",
+          "sha256": "1f41a422a1c9e14a320cbc19706c9644eb657e1fbac932be2fcb0a973fd7f831",
+          "size": 9739,
+          "pathname": "books/rat/chapters/47d41328ebcd5b3c/chapter-010.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rat/chapters/47d41328ebcd5b3c/chapter-010.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/rat/rat-chapters/index.html",
+          "relativePath": "index.html",
+          "sha256": "efa24e567dbdf38b9ae7385b4f78c44d7ad862fa6046f002bc828646055916e3",
+          "size": 10484,
+          "pathname": "books/rat/chapters/47d41328ebcd5b3c/index.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rat/chapters/47d41328ebcd5b3c/index.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/rat/rat-chapters/sitemap.json",
+          "relativePath": "sitemap.json",
+          "sha256": "ca9a5249cf00b737d685303183f810e00d3bc7d3db052374bd7584e34d097e38",
+          "size": 8532,
+          "pathname": "books/rat/chapters/47d41328ebcd5b3c/sitemap.json",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rat/chapters/47d41328ebcd5b3c/sitemap.json",
           "skipped": false
         }
       ]
