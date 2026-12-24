@@ -1741,7 +1741,20 @@
       "versionLabel": "English",
       "lang": "en",
       "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/quran-town/cover/f24024e05ff3af1f-quran-town-cover.png",
-      "headboard": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/quran-town/headboard/0d0c4ee7fd9d4def-quran-town-headboard.png"
+      "headboard": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/quran-town/headboard/0d0c4ee7fd9d4def-quran-town-headboard.png",
+      "versions": [
+        {
+          "id": "ru",
+          "label": "Русский",
+          "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/quran-town/ru/pdf/24882b13b6077d02-quran-town-ru.pdf",
+          "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/quran-town/ru/epub/a17b13b22a6664f3-quran-town-ru.epub",
+          "html": "/read/quran-town/ru/",
+          "htmlChapters": "/read/quran-town/ru/chapters/",
+          "htmlSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/quran-town/ru/html/041e4feecf68ebd0-quran-town-ru.html",
+          "htmlChaptersSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/quran-town/ru/chapters/256c31eb89ca6e53/index.html",
+          "lang": "ru"
+        }
+      ]
     },
     {
       "slug": "rox",

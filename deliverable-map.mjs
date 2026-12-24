@@ -498,7 +498,13 @@ export const deliverableBooks = [
     "title": "Verified Quran and Muwatta",
     "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/quran-town/pdf/3031712a8ff6f9a3-quran-town.pdf",
     "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/quran-town/epub/3644c0b63fd0bedd-quran-town.epub",
-    "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/quran-town/cover/f24024e05ff3af1f-quran-town-cover.png"
+    "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/quran-town/cover/f24024e05ff3af1f-quran-town-cover.png",
+    "versions": {
+      "ru": {
+        "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/quran-town/ru/pdf/24882b13b6077d02-quran-town-ru.pdf",
+        "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/quran-town/ru/epub/a17b13b22a6664f3-quran-town-ru.epub"
+      }
+    }
   },
   {
     "slug": "rox",

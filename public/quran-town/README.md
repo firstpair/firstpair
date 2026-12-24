@@ -10,5 +10,10 @@ Is the invocation a numbered verse? In surah 1 it is, before surah 9 it is absen
 - [Chapter reader](/read/quran-town/chapters/)
 
 
+## Versions
+
+- English: the links above
+- Русский: [PDF](/quran-town/ru/pdf/) · [EPUB](/quran-town/ru/epub/) · [Read online](/read/quran-town/ru/) · [Chapter reader](/read/quran-town/ru/chapters/)
+
 
 [Web edition](https://quran.town/) · [Source](https://github.com/firstpair/verifiedquran)
