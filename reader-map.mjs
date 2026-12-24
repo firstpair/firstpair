@@ -454,8 +454,8 @@ export const readerBooks = [
   },
   {
     "slug": "rat",
-    "htmlSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rat/html/51d54476b4eec7ef-rat.html",
-    "htmlChaptersSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rat/chapters/c0abb677bb344079/index.html",
-    "htmlChaptersBase": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rat/chapters/c0abb677bb344079"
+    "htmlSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rat/html/4e45b5899a4048e0-rat.html",
+    "htmlChaptersSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rat/chapters/f9945bdd9a1ccdcc/index.html",
+    "htmlChaptersBase": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rat/chapters/f9945bdd9a1ccdcc"
   }
 ]

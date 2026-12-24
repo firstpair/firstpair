@@ -1,6 +1,6 @@
 # The Rat Guide
 
-Make a Rattle package, prove what it promises, and use other people's code without taking their word for it. Every command was run, and what it printed is in the book. Ends with a zlib whose decompressor is proved to undo its compressor.
+Make a Rattle package, prove what it promises, and use other people's code without taking their word for it. The book shows each command with what it printed. Ends with a zlib whose decompressor is proved to undo its compressor.
 
 ## Current Public Editions
 
