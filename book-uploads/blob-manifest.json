@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T04:05:25.681Z",
+  "updatedAt": "2026-12-24T06:20:41.583Z",
   "books": {
     "typesec": {
       "updatedAt": "2026-12-19T22:08:54.343Z",
@@ -12522,34 +12522,34 @@
       }
     },
     "lightroom-repair": {
-      "updatedAt": "2026-11-17T20:48:28.755Z",
+      "updatedAt": "2026-12-24T06:20:41.582Z",
       "dryRun": false,
       "units": {
         "pdf": {
           "kind": "pdf",
           "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair.pdf",
-          "sha256": "6466b0be3999a3a89e9d790d3873d1c7de0a52ab177ffbada6d75001f5d18d12",
-          "size": 4222971,
-          "pathname": "books/lightroom-repair/pdf/6466b0be3999a3a8-lightroom-repair.pdf",
-          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/pdf/6466b0be3999a3a8-lightroom-repair.pdf",
+          "sha256": "98f858dd43825c402e5ee4e670ea06dc2b6257d24b41aca7ed64cd2422a62363",
+          "size": 4231409,
+          "pathname": "books/lightroom-repair/pdf/98f858dd43825c40-lightroom-repair.pdf",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/pdf/98f858dd43825c40-lightroom-repair.pdf",
           "skipped": false
         },
         "epub": {
           "kind": "epub",
           "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair.epub",
-          "sha256": "b023b36891f69621620ac4168e8c4991f4c1b525f235718c9aef596171c68e60",
-          "size": 5491362,
-          "pathname": "books/lightroom-repair/epub/b023b36891f69621-lightroom-repair.epub",
-          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/epub/b023b36891f69621-lightroom-repair.epub",
+          "sha256": "8bcea4aaedd2fb2fe361fb7759e3c1fb7cadd8af79c1cb638867e6b26c1703c5",
+          "size": 5492538,
+          "pathname": "books/lightroom-repair/epub/8bcea4aaedd2fb2f-lightroom-repair.epub",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/epub/8bcea4aaedd2fb2f-lightroom-repair.epub",
           "skipped": false
         },
         "html": {
           "kind": "html",
           "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair.html",
-          "sha256": "b887918bd3391033c9833c28ad486151395f72d6cf2ff70f7b2f23611116b376",
-          "size": 3817855,
-          "pathname": "books/lightroom-repair/html/b887918bd3391033-lightroom-repair.html",
-          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/html/b887918bd3391033-lightroom-repair.html",
+          "sha256": "d055190dfc9ee659b3c13da7010d64bdc4c548910f8bbf7d0609569926ce113b",
+          "size": 3821577,
+          "pathname": "books/lightroom-repair/html/d055190dfc9ee659-lightroom-repair.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/html/d055190dfc9ee659-lightroom-repair.html",
           "skipped": false
         },
         "cover": {
@@ -12573,9 +12573,9 @@
         "htmlChapters": {
           "kind": "htmlChapters",
           "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters",
-          "sha256": "750a6374c4e058ea8b1c205285f0217e87befbd151dc9f5beb56b0eba60a95f8",
-          "pathnamePrefix": "books/lightroom-repair/chapters/750a6374c4e058ea",
-          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/750a6374c4e058ea/index.html",
+          "sha256": "34a60902c2e6b738686f3eb8a543d7b2734ef4a52d1155a73fe4ef276bb077fb",
+          "pathnamePrefix": "books/lightroom-repair/chapters/34a60902c2e6b738",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/index.html",
           "skipped": false,
           "files": [
             {
@@ -12583,422 +12583,431 @@
               "relativePath": "book.css",
               "sha256": "a6efef22e66280a60216b5a37840c39275c264bbd992524e9187523aceb1fb70",
               "size": 1008,
-              "pathname": "books/lightroom-repair/chapters/750a6374c4e058ea/book.css",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/750a6374c4e058ea/book.css",
+              "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/book.css",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/book.css",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-001.html",
               "relativePath": "chapter-001.html",
-              "sha256": "cfe9afadb9d129c7faab5440944ecf8372e7b31a263911025b30a43a6c94b5b5",
-              "size": 2530,
-              "pathname": "books/lightroom-repair/chapters/750a6374c4e058ea/chapter-001.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/750a6374c4e058ea/chapter-001.html",
+              "sha256": "a1897c603f2b3bd24b0b1074f6076732c48a1f6426809078cefdbc387585916d",
+              "size": 2654,
+              "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-001.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-001.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-002.html",
               "relativePath": "chapter-002.html",
-              "sha256": "760343b8b1002d7d8cda22ff94b61807c71ccce2a942b01dbc69587df37685a9",
-              "size": 3415,
-              "pathname": "books/lightroom-repair/chapters/750a6374c4e058ea/chapter-002.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/750a6374c4e058ea/chapter-002.html",
+              "sha256": "3535d683a9af858962ba2ac9da5bb40fb439bdbed228efe0b57c7595e69cf18b",
+              "size": 3546,
+              "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-002.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-002.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-003.html",
               "relativePath": "chapter-003.html",
-              "sha256": "0f243fe13b0fcbc63e2654d981a829ba6b580a045df8d7f78f22a8a799d7ed28",
-              "size": 6997,
-              "pathname": "books/lightroom-repair/chapters/750a6374c4e058ea/chapter-003.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/750a6374c4e058ea/chapter-003.html",
+              "sha256": "21973734519a12b868503472caebe33afb3a87ad5eb18f994120585fe80e505b",
+              "size": 7121,
+              "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-003.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-003.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-004.html",
               "relativePath": "chapter-004.html",
-              "sha256": "0368bb7577fa65b498eb47193baf232e5ac951c70bd5f76a76dae23fa0d9b919",
-              "size": 6047,
-              "pathname": "books/lightroom-repair/chapters/750a6374c4e058ea/chapter-004.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/750a6374c4e058ea/chapter-004.html",
+              "sha256": "ab2fc30222165d4bce25792f8f0375da82301144be3dd1e4e2b35b60a440528a",
+              "size": 6389,
+              "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-004.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-004.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-005.html",
               "relativePath": "chapter-005.html",
-              "sha256": "3fc13d30d2b2637ab69b325a532eba682426dc706bcb057beccce47d1cc9e5df",
-              "size": 4616,
-              "pathname": "books/lightroom-repair/chapters/750a6374c4e058ea/chapter-005.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/750a6374c4e058ea/chapter-005.html",
+              "sha256": "b2da199b8404d0d47e05adc4e288ccaf1c09677361cba7d44aaeed5dd0940aae",
+              "size": 4740,
+              "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-005.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-005.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-006.html",
               "relativePath": "chapter-006.html",
-              "sha256": "5a7c877fd3600955d3c596ab2faf2c976c62d7308ced8734891ac67acfad565d",
-              "size": 9353,
-              "pathname": "books/lightroom-repair/chapters/750a6374c4e058ea/chapter-006.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/750a6374c4e058ea/chapter-006.html",
+              "sha256": "5a66c4429a1867049facfe0ebe7cc998c93f087b76c097c017a0c30316898b96",
+              "size": 9506,
+              "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-006.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-006.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-007.html",
               "relativePath": "chapter-007.html",
-              "sha256": "c2478aff237260cd5cb0a5c87c5b11026431ea9c8a11ad8c1568ce0e32d4c75a",
-              "size": 6503,
-              "pathname": "books/lightroom-repair/chapters/750a6374c4e058ea/chapter-007.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/750a6374c4e058ea/chapter-007.html",
+              "sha256": "2c866d4be8a2b86efe8a1494a944a17a487b7285fb75c621b4d4a2616dbf7ac4",
+              "size": 6627,
+              "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-007.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-007.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-008.html",
               "relativePath": "chapter-008.html",
-              "sha256": "70b00d968cd4765d67d4537f71c2e439fa434e28957b6901f9106377f3c109ab",
-              "size": 4610,
-              "pathname": "books/lightroom-repair/chapters/750a6374c4e058ea/chapter-008.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/750a6374c4e058ea/chapter-008.html",
+              "sha256": "3cfd279ff60179440b2a8571acba48466f89a9b8ff44ebb4236b6787602c2bbc",
+              "size": 4734,
+              "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-008.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-008.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-009.html",
               "relativePath": "chapter-009.html",
-              "sha256": "4d222560d56c14d1211f82dea73d2be1f99071e5f1cbfeab8ee47941c4c0ed5e",
-              "size": 4381,
-              "pathname": "books/lightroom-repair/chapters/750a6374c4e058ea/chapter-009.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/750a6374c4e058ea/chapter-009.html",
+              "sha256": "7dadc9823465c9ed4836dcf460d8c2f65b56bd7b453e910697ff1e21611c7763",
+              "size": 4505,
+              "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-009.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-009.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-010.html",
               "relativePath": "chapter-010.html",
-              "sha256": "fb305efbae8e65e195ba2fae1dd597f370c8e14747705845d2b4e40735dffd35",
-              "size": 4768,
-              "pathname": "books/lightroom-repair/chapters/750a6374c4e058ea/chapter-010.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/750a6374c4e058ea/chapter-010.html",
+              "sha256": "b75bee26d2edbfd440f56638d7e03aa151db74e20a9a3e5aa6dc1cb6133ab516",
+              "size": 4892,
+              "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-010.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-010.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-011.html",
               "relativePath": "chapter-011.html",
-              "sha256": "5abe94b7b3321a36f6bb12d281b0af875e02f84a5c9012f2bc9311e7305cfa63",
-              "size": 4093,
-              "pathname": "books/lightroom-repair/chapters/750a6374c4e058ea/chapter-011.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/750a6374c4e058ea/chapter-011.html",
+              "sha256": "67becd6b49719144f2228174cc32dc082e90774b3a70abea5263e216be666d68",
+              "size": 4217,
+              "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-011.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-011.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-012.html",
               "relativePath": "chapter-012.html",
-              "sha256": "e1122c11c7677b4289815b33fd0d53f0a4b4672d42ebe19e667a486ecf506ead",
-              "size": 4685,
-              "pathname": "books/lightroom-repair/chapters/750a6374c4e058ea/chapter-012.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/750a6374c4e058ea/chapter-012.html",
+              "sha256": "306cf7490d8993d3f89d6f94ace80ea6acac4a6cfb66c1ed9555ac3cbb71647f",
+              "size": 4809,
+              "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-012.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-012.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-013.html",
               "relativePath": "chapter-013.html",
-              "sha256": "793b290a0b070e359f867a2d6c48fef151b8d8a19be975baf59d438f3382a665",
-              "size": 5405,
-              "pathname": "books/lightroom-repair/chapters/750a6374c4e058ea/chapter-013.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/750a6374c4e058ea/chapter-013.html",
+              "sha256": "bcafee53feb8b4cc6705d7447d7d0e641bd195eb77d217996c887ab5a37e1342",
+              "size": 5529,
+              "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-013.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-013.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-014.html",
               "relativePath": "chapter-014.html",
-              "sha256": "e1d39e5254b0acc3d5b51efaef78d65e2eb063c73914425931d159cb8924cd75",
-              "size": 10328,
-              "pathname": "books/lightroom-repair/chapters/750a6374c4e058ea/chapter-014.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/750a6374c4e058ea/chapter-014.html",
+              "sha256": "46e119698a406635bc50ee85fc960891de55968330abf24a64de77ddb02a699e",
+              "size": 10481,
+              "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-014.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-014.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-015.html",
               "relativePath": "chapter-015.html",
-              "sha256": "4709ff752fee7e8805e761b8967be699f284029f39dfab572f15bc8ed854aab4",
-              "size": 7150,
-              "pathname": "books/lightroom-repair/chapters/750a6374c4e058ea/chapter-015.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/750a6374c4e058ea/chapter-015.html",
+              "sha256": "46744b80fbc0cec7e22d246ceb1794cf5d323d89811d7a8e141b2e348f7efc33",
+              "size": 7274,
+              "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-015.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-015.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-016.html",
               "relativePath": "chapter-016.html",
-              "sha256": "fadb4c47e105f4e6b1a5f1a57e48ad1ea94ff581eeae4465f272f4cd5de6c912",
-              "size": 5287,
-              "pathname": "books/lightroom-repair/chapters/750a6374c4e058ea/chapter-016.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/750a6374c4e058ea/chapter-016.html",
+              "sha256": "7b4a3df0dac28fbf92aca46016b91a4fd320258078397f9e2a038192d5bfd220",
+              "size": 5411,
+              "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-016.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-016.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-017.html",
               "relativePath": "chapter-017.html",
-              "sha256": "63464ee1c38bf8cc5b9b8d35f2a911780fb45c4712f709a82dde228820f20c09",
-              "size": 4922,
-              "pathname": "books/lightroom-repair/chapters/750a6374c4e058ea/chapter-017.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/750a6374c4e058ea/chapter-017.html",
+              "sha256": "b9d10a56e6e1e255946b6201c4d088c78ad27cb208b4d708b45a0acba2c435a1",
+              "size": 5046,
+              "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-017.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-017.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-018.html",
               "relativePath": "chapter-018.html",
-              "sha256": "3ae6bf38ef843a1cb5a1b07d81e3cdc747c02eda1d911045efbcd379171fc06b",
-              "size": 4593,
-              "pathname": "books/lightroom-repair/chapters/750a6374c4e058ea/chapter-018.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/750a6374c4e058ea/chapter-018.html",
+              "sha256": "9ec23de226b88da7affd671497d3b9c42d342419289d25688649968d733e4b01",
+              "size": 4717,
+              "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-018.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-018.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-019.html",
               "relativePath": "chapter-019.html",
-              "sha256": "17b185cadefa5f2d06b0769aaf2349d8243813bd5148b8d3b79f93236480f093",
-              "size": 4471,
-              "pathname": "books/lightroom-repair/chapters/750a6374c4e058ea/chapter-019.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/750a6374c4e058ea/chapter-019.html",
+              "sha256": "cbab1ad802fe5f965e1f7553cbf698b03b9f15503e77c4577bc0e1ca04a0426a",
+              "size": 4595,
+              "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-019.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-019.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-020.html",
               "relativePath": "chapter-020.html",
-              "sha256": "3c0f4c57e418988602b53735934e57daa5187d7c5c964e728bf9f124aa635b7a",
-              "size": 5066,
-              "pathname": "books/lightroom-repair/chapters/750a6374c4e058ea/chapter-020.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/750a6374c4e058ea/chapter-020.html",
+              "sha256": "b5ef92905532aa77363bf24b5526840b1df54736bd189046decc0b55928e9c2b",
+              "size": 5188,
+              "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-020.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-020.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-021.html",
               "relativePath": "chapter-021.html",
-              "sha256": "86205b2080acd8a4fff44b5be5c0fffe75d586719e85c3e613af09d9206d075a",
-              "size": 4854,
-              "pathname": "books/lightroom-repair/chapters/750a6374c4e058ea/chapter-021.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/750a6374c4e058ea/chapter-021.html",
+              "sha256": "77efe655295e9d4a16e6b0076d24015f5254cfa1ee64be002e4efb9148d5fb21",
+              "size": 5467,
+              "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-021.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-021.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-022.html",
               "relativePath": "chapter-022.html",
-              "sha256": "b3e5f49e0861471d69cf90c8c333bd64c341d595b0659b6d5f3420807bbc74a5",
-              "size": 5243,
-              "pathname": "books/lightroom-repair/chapters/750a6374c4e058ea/chapter-022.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/750a6374c4e058ea/chapter-022.html",
+              "sha256": "94c5321931a83657f25c5e1efbbef2ed674ffa19beba0f178ad7221a65cf0fff",
+              "size": 5138,
+              "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-022.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-022.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-023.html",
               "relativePath": "chapter-023.html",
-              "sha256": "2f5ece5afdf6f15edd139dca9bda4e432ef7270e2d59d4ca0030ae88337ef7ff",
-              "size": 4743,
-              "pathname": "books/lightroom-repair/chapters/750a6374c4e058ea/chapter-023.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/750a6374c4e058ea/chapter-023.html",
+              "sha256": "dd7293960f9a2c741d92195e292b6c24dd53574231880f724fc92dbffabdff50",
+              "size": 5368,
+              "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-023.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-023.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-024.html",
               "relativePath": "chapter-024.html",
-              "sha256": "68d699ad15c14c6a3c219df9e1226ce2eabd4322c3d86f9cceffbc087a88ae3d",
-              "size": 4636,
-              "pathname": "books/lightroom-repair/chapters/750a6374c4e058ea/chapter-024.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/750a6374c4e058ea/chapter-024.html",
+              "sha256": "da7c3d8b4d2169f245540268b83186278d7aa78ef3090245a05995be0a85b96d",
+              "size": 4867,
+              "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-024.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-024.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-025.html",
               "relativePath": "chapter-025.html",
-              "sha256": "c6c9a910defacedeece241d4afd132c4239b83b81697df1b44eb5941cbbac170",
-              "size": 7883,
-              "pathname": "books/lightroom-repair/chapters/750a6374c4e058ea/chapter-025.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/750a6374c4e058ea/chapter-025.html",
+              "sha256": "957893b10f853a1562a5d644b7c09c350987e0ef1d4f484825413103e527f632",
+              "size": 4760,
+              "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-025.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-025.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-026.html",
               "relativePath": "chapter-026.html",
-              "sha256": "75fb8e1dc02107c8c1e7852733616d8a3feee22166d66b5d7d3c73fa28446b80",
-              "size": 8170,
-              "pathname": "books/lightroom-repair/chapters/750a6374c4e058ea/chapter-026.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/750a6374c4e058ea/chapter-026.html",
+              "sha256": "474db0ddca3e26a4ca1ba6d5da6c0a5abdf10da3646e3b5fc0a627ce14994a67",
+              "size": 8007,
+              "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-026.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-026.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-027.html",
               "relativePath": "chapter-027.html",
-              "sha256": "aa69d7160baf25ba6501b00cacff9b702d7162707da58efddae024a325c122ec",
-              "size": 5279,
-              "pathname": "books/lightroom-repair/chapters/750a6374c4e058ea/chapter-027.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/750a6374c4e058ea/chapter-027.html",
+              "sha256": "831e292e1d75d979e3994a898913f80894f0144a0c346814940c817b5e7092a6",
+              "size": 8323,
+              "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-027.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-027.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-028.html",
               "relativePath": "chapter-028.html",
-              "sha256": "3f7e557dc8f39cfd82ba53e04e40e004ffd4f202c3bbf1be09d8ea444f037b75",
-              "size": 5473,
-              "pathname": "books/lightroom-repair/chapters/750a6374c4e058ea/chapter-028.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/750a6374c4e058ea/chapter-028.html",
+              "sha256": "68cf1988bfe3153291d98eb3ca79fcc28e1b3f61aa3da7647372462548e442e2",
+              "size": 5403,
+              "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-028.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-028.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-029.html",
               "relativePath": "chapter-029.html",
-              "sha256": "b642ad00015f0492591c5d4bce6bf31270192d6609f556c95227efc808c66145",
-              "size": 5644,
-              "pathname": "books/lightroom-repair/chapters/750a6374c4e058ea/chapter-029.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/750a6374c4e058ea/chapter-029.html",
+              "sha256": "2751dcc42233344625bc1105d9b2296f8ed5611c0a4fdce0b776ec567bae1e49",
+              "size": 5597,
+              "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-029.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-029.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-030.html",
               "relativePath": "chapter-030.html",
-              "sha256": "b2b9cff9a36f7404c5dcd645fcab15933085d59e54432854e08aa2a6198e7612",
-              "size": 4867,
-              "pathname": "books/lightroom-repair/chapters/750a6374c4e058ea/chapter-030.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/750a6374c4e058ea/chapter-030.html",
+              "sha256": "e7f8fcd67379988f96305cb4d1ffba5987925b1ec0f0ed6574cb61dbf40d0d66",
+              "size": 5768,
+              "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-030.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-030.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-031.html",
               "relativePath": "chapter-031.html",
-              "sha256": "a82f5f5118e211fe5e3a72258d390d66f515b413fd6136c2dfcc06baf62c29b0",
-              "size": 5202,
-              "pathname": "books/lightroom-repair/chapters/750a6374c4e058ea/chapter-031.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/750a6374c4e058ea/chapter-031.html",
+              "sha256": "b1cf7afdbeaf5e75137564ffdb5fb392ee8cf3130ca6602d4350fcd4dbfa4639",
+              "size": 4991,
+              "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-031.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-031.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-032.html",
               "relativePath": "chapter-032.html",
-              "sha256": "e3e1398ab9aa73abd1e687edc82de68b0988d1a150972adf3dee75f56c6ad8fa",
-              "size": 5391,
-              "pathname": "books/lightroom-repair/chapters/750a6374c4e058ea/chapter-032.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/750a6374c4e058ea/chapter-032.html",
+              "sha256": "6245db78bb09f7e8e02d367ef0c23b6283754974f9373f192a7047c89c689ad1",
+              "size": 5326,
+              "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-032.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-032.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-033.html",
               "relativePath": "chapter-033.html",
-              "sha256": "afaf7379439ef738f13cd6339dae192b6dc7f09e84a94b6016ef6413c3416070",
-              "size": 7969,
-              "pathname": "books/lightroom-repair/chapters/750a6374c4e058ea/chapter-033.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/750a6374c4e058ea/chapter-033.html",
+              "sha256": "bdb4f82c66dd910bb2ba04c9455ee04bfde9fc447cf8c924f2b6a1b788bcb0ca",
+              "size": 5515,
+              "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-033.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-033.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-034.html",
               "relativePath": "chapter-034.html",
-              "sha256": "71d1cba0345e47ac0b8b13a0dfbd664f6d74bd95f45a59c25b02489261040d5b",
-              "size": 5181,
-              "pathname": "books/lightroom-repair/chapters/750a6374c4e058ea/chapter-034.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/750a6374c4e058ea/chapter-034.html",
+              "sha256": "a448324b60893cd7a527c42003671cf14f21d8ebd9b9bca17b9651f233979307",
+              "size": 8122,
+              "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-034.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-034.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-035.html",
               "relativePath": "chapter-035.html",
-              "sha256": "4fc54e86b1eeb1cd8934998ecd2c624a1975e33555e845eaff36a7784b322507",
-              "size": 5965,
-              "pathname": "books/lightroom-repair/chapters/750a6374c4e058ea/chapter-035.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/750a6374c4e058ea/chapter-035.html",
+              "sha256": "fcc28d876fc4b4373e5d83deae0d4e8d2b77f5af3ad1cfda9f673fd5b6b7c352",
+              "size": 5305,
+              "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-035.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-035.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-036.html",
               "relativePath": "chapter-036.html",
-              "sha256": "bf6f00455a421919e9c67aac73dfb15c7d51d2650e481dd176dd6b977957bf4c",
-              "size": 12211,
-              "pathname": "books/lightroom-repair/chapters/750a6374c4e058ea/chapter-036.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/750a6374c4e058ea/chapter-036.html",
+              "sha256": "899c49a6d621f7d3c3f14bc94f24e2a4c9973f832c0d93daa87898d2b6cabc78",
+              "size": 6089,
+              "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-036.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-036.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-037.html",
               "relativePath": "chapter-037.html",
-              "sha256": "f3fd17a625f1f6b8d147917c066d27b816407d8b8474982b20c19e3fed3d5a1e",
-              "size": 6051,
-              "pathname": "books/lightroom-repair/chapters/750a6374c4e058ea/chapter-037.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/750a6374c4e058ea/chapter-037.html",
+              "sha256": "559cb5f2811d9da98114ed69b6d95b044f3d87ecd625be42c591cf625ebc7374",
+              "size": 12364,
+              "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-037.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-037.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-038.html",
               "relativePath": "chapter-038.html",
-              "sha256": "bca82bda75d51354d8763dab812d1136fe21e01866633aa91ec52fb0dd88394d",
-              "size": 5822,
-              "pathname": "books/lightroom-repair/chapters/750a6374c4e058ea/chapter-038.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/750a6374c4e058ea/chapter-038.html",
+              "sha256": "d42b4aea431d3963a7668079a14a70247f0538f4829e4da04b5a4b97064d4d89",
+              "size": 6175,
+              "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-038.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-038.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-039.html",
               "relativePath": "chapter-039.html",
-              "sha256": "7a1b7066ed6ef06e03ba3208f95a6b7e547c3ad7b50ff1e29c8eb72ac57205a2",
-              "size": 5192,
-              "pathname": "books/lightroom-repair/chapters/750a6374c4e058ea/chapter-039.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/750a6374c4e058ea/chapter-039.html",
+              "sha256": "3de9dbacd18d48753f019e7fe252774ea158599a9924cd744b3354bc9835fc59",
+              "size": 5946,
+              "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-039.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-039.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-040.html",
               "relativePath": "chapter-040.html",
-              "sha256": "41d8adad4e14ca8551fbf3ff9c2e63cdd06c7f40ea383caeede8c4e9b0cb3ee5",
-              "size": 3296,
-              "pathname": "books/lightroom-repair/chapters/750a6374c4e058ea/chapter-040.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/750a6374c4e058ea/chapter-040.html",
+              "sha256": "9b89c207f4c70a1d7c9183a034be8d1064829ff746c40a28acc866ea309d05f8",
+              "size": 5316,
+              "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-040.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-040.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-041.html",
               "relativePath": "chapter-041.html",
-              "sha256": "0f9dbe52865a4a508a610c14b275e5574f885dddc31c1360d5e8e6305885723d",
-              "size": 4028,
-              "pathname": "books/lightroom-repair/chapters/750a6374c4e058ea/chapter-041.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/750a6374c4e058ea/chapter-041.html",
+              "sha256": "a751db940404ae6c3380195dc5cc110efd8dd403479d45fe89de509631eff6aa",
+              "size": 3420,
+              "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-041.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-041.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-042.html",
               "relativePath": "chapter-042.html",
-              "sha256": "ff9045cbbbb3d1b3c6819b18bd9b45644f775e4ce42ceaf189a246a2d644a1d4",
-              "size": 3801,
-              "pathname": "books/lightroom-repair/chapters/750a6374c4e058ea/chapter-042.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/750a6374c4e058ea/chapter-042.html",
+              "sha256": "47b85ba30a4d94b4d67240429ae13c780930d42bce5347e27eb7f968c8d00038",
+              "size": 4152,
+              "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-042.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-042.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-043.html",
               "relativePath": "chapter-043.html",
-              "sha256": "ffb71e83719708ece0ac77f25fca4ea336703c9d47690472c8759cd6b8e6f6fe",
-              "size": 4296,
-              "pathname": "books/lightroom-repair/chapters/750a6374c4e058ea/chapter-043.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/750a6374c4e058ea/chapter-043.html",
+              "sha256": "60cbf6494b2cba5ba79c483553cd0774d25f3e3cbf6b5048701bafc985a5fdcb",
+              "size": 3925,
+              "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-043.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-043.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-044.html",
               "relativePath": "chapter-044.html",
-              "sha256": "3ddae5bf960a7e301c007ad0b714ff2147af81c9f676bc42c6dd951afd294e28",
-              "size": 4437,
-              "pathname": "books/lightroom-repair/chapters/750a6374c4e058ea/chapter-044.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/750a6374c4e058ea/chapter-044.html",
+              "sha256": "e6fc8bcc2cb9ba77f2bd001aeb143dea2031508d2128a62826a9feac4a235652",
+              "size": 4420,
+              "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-044.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-044.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-045.html",
               "relativePath": "chapter-045.html",
-              "sha256": "2c39c2a1430222ecb8cc629d929e8c25c441cde348783402417b018819d54ce8",
-              "size": 3386,
-              "pathname": "books/lightroom-repair/chapters/750a6374c4e058ea/chapter-045.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/750a6374c4e058ea/chapter-045.html",
+              "sha256": "3ffd24430ada362d556c015cad984ffd04f638388dfe2cd03a9a2c08d3d6f764",
+              "size": 4561,
+              "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-045.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-045.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-046.html",
               "relativePath": "chapter-046.html",
-              "sha256": "e463584fff3c5ea37ad33d399327f6dbdb7d775cac534291c8f2f025e63c8438",
-              "size": 3103,
-              "pathname": "books/lightroom-repair/chapters/750a6374c4e058ea/chapter-046.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/750a6374c4e058ea/chapter-046.html",
+              "sha256": "d06a896efcd4468efbe76b5c8298abb13c9339c398462677d3aa47a7ade24d9e",
+              "size": 3510,
+              "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-046.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-046.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-047.html",
+              "relativePath": "chapter-047.html",
+              "sha256": "605e7a119229daf40e4bf89a44ac680e162997211be21df9dd883ce4db542487",
+              "size": 3227,
+              "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-047.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-047.html",
               "skipped": false
             },
             {
@@ -13006,26 +13015,26 @@
               "relativePath": "cover/lightroom-halfdome.png",
               "sha256": "0189f72c3b5edbd02cb873867c1bfccb9ce30604c0dc85cf5d0e83b64682aa3c",
               "size": 2756948,
-              "pathname": "books/lightroom-repair/chapters/750a6374c4e058ea/cover/lightroom-halfdome.png",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/750a6374c4e058ea/cover/lightroom-halfdome.png",
+              "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/cover/lightroom-halfdome.png",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/cover/lightroom-halfdome.png",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/index.html",
               "relativePath": "index.html",
-              "sha256": "29dea8287719c43c5b27ce95812bb48112cb45061fe9ed4ef4d2f16e7741d796",
-              "size": 12386,
-              "pathname": "books/lightroom-repair/chapters/750a6374c4e058ea/index.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/750a6374c4e058ea/index.html",
+              "sha256": "0613aea38fd3c997f0ccab4a1cbf27f2bd4bb4d6ed705051ff94ae90ab1d5310",
+              "size": 12716,
+              "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/index.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/index.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/sitemap.json",
               "relativePath": "sitemap.json",
-              "sha256": "d8a31ed17f959705ebb2587add1bd5676ced749dd6690a53b4930b3af2ae302c",
-              "size": 10654,
-              "pathname": "books/lightroom-repair/chapters/750a6374c4e058ea/sitemap.json",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/750a6374c4e058ea/sitemap.json",
+              "sha256": "4d68c6453a820a7f9f6cc13bdb83ed67019e091c0cb01b6e3a42e449f5129ed3",
+              "size": 10855,
+              "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/sitemap.json",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/sitemap.json",
               "skipped": false
             }
           ]
@@ -38925,6 +38934,21 @@
       "pathname": "books/rat/html/4e45b5899a4048e0-rat.html",
       "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rat/html/4e45b5899a4048e0-rat.html",
       "size": 75617
+    },
+    "98f858dd43825c402e5ee4e670ea06dc2b6257d24b41aca7ed64cd2422a62363:4231409": {
+      "pathname": "books/lightroom-repair/pdf/98f858dd43825c40-lightroom-repair.pdf",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/pdf/98f858dd43825c40-lightroom-repair.pdf",
+      "size": 4231409
+    },
+    "8bcea4aaedd2fb2fe361fb7759e3c1fb7cadd8af79c1cb638867e6b26c1703c5:5492538": {
+      "pathname": "books/lightroom-repair/epub/8bcea4aaedd2fb2f-lightroom-repair.epub",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/epub/8bcea4aaedd2fb2f-lightroom-repair.epub",
+      "size": 5492538
+    },
+    "d055190dfc9ee659b3c13da7010d64bdc4c548910f8bbf7d0609569926ce113b:3821577": {
+      "pathname": "books/lightroom-repair/html/d055190dfc9ee659-lightroom-repair.html",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/html/d055190dfc9ee659-lightroom-repair.html",
+      "size": 3821577
     }
   },
   "chapterPackages": {
@@ -119009,6 +119033,471 @@
           "size": 8532,
           "pathname": "books/rat/chapters/f9945bdd9a1ccdcc/sitemap.json",
           "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rat/chapters/f9945bdd9a1ccdcc/sitemap.json",
+          "skipped": false
+        }
+      ]
+    },
+    "34a60902c2e6b738686f3eb8a543d7b2734ef4a52d1155a73fe4ef276bb077fb": {
+      "pathnamePrefix": "books/lightroom-repair/chapters/34a60902c2e6b738",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/index.html",
+      "files": [
+        {
+          "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/book.css",
+          "relativePath": "book.css",
+          "sha256": "a6efef22e66280a60216b5a37840c39275c264bbd992524e9187523aceb1fb70",
+          "size": 1008,
+          "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/book.css",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/book.css",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-001.html",
+          "relativePath": "chapter-001.html",
+          "sha256": "a1897c603f2b3bd24b0b1074f6076732c48a1f6426809078cefdbc387585916d",
+          "size": 2654,
+          "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-001.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-001.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-002.html",
+          "relativePath": "chapter-002.html",
+          "sha256": "3535d683a9af858962ba2ac9da5bb40fb439bdbed228efe0b57c7595e69cf18b",
+          "size": 3546,
+          "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-002.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-002.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-003.html",
+          "relativePath": "chapter-003.html",
+          "sha256": "21973734519a12b868503472caebe33afb3a87ad5eb18f994120585fe80e505b",
+          "size": 7121,
+          "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-003.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-003.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-004.html",
+          "relativePath": "chapter-004.html",
+          "sha256": "ab2fc30222165d4bce25792f8f0375da82301144be3dd1e4e2b35b60a440528a",
+          "size": 6389,
+          "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-004.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-004.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-005.html",
+          "relativePath": "chapter-005.html",
+          "sha256": "b2da199b8404d0d47e05adc4e288ccaf1c09677361cba7d44aaeed5dd0940aae",
+          "size": 4740,
+          "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-005.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-005.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-006.html",
+          "relativePath": "chapter-006.html",
+          "sha256": "5a66c4429a1867049facfe0ebe7cc998c93f087b76c097c017a0c30316898b96",
+          "size": 9506,
+          "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-006.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-006.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-007.html",
+          "relativePath": "chapter-007.html",
+          "sha256": "2c866d4be8a2b86efe8a1494a944a17a487b7285fb75c621b4d4a2616dbf7ac4",
+          "size": 6627,
+          "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-007.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-007.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-008.html",
+          "relativePath": "chapter-008.html",
+          "sha256": "3cfd279ff60179440b2a8571acba48466f89a9b8ff44ebb4236b6787602c2bbc",
+          "size": 4734,
+          "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-008.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-008.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-009.html",
+          "relativePath": "chapter-009.html",
+          "sha256": "7dadc9823465c9ed4836dcf460d8c2f65b56bd7b453e910697ff1e21611c7763",
+          "size": 4505,
+          "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-009.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-009.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-010.html",
+          "relativePath": "chapter-010.html",
+          "sha256": "b75bee26d2edbfd440f56638d7e03aa151db74e20a9a3e5aa6dc1cb6133ab516",
+          "size": 4892,
+          "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-010.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-010.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-011.html",
+          "relativePath": "chapter-011.html",
+          "sha256": "67becd6b49719144f2228174cc32dc082e90774b3a70abea5263e216be666d68",
+          "size": 4217,
+          "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-011.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-011.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-012.html",
+          "relativePath": "chapter-012.html",
+          "sha256": "306cf7490d8993d3f89d6f94ace80ea6acac4a6cfb66c1ed9555ac3cbb71647f",
+          "size": 4809,
+          "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-012.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-012.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-013.html",
+          "relativePath": "chapter-013.html",
+          "sha256": "bcafee53feb8b4cc6705d7447d7d0e641bd195eb77d217996c887ab5a37e1342",
+          "size": 5529,
+          "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-013.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-013.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-014.html",
+          "relativePath": "chapter-014.html",
+          "sha256": "46e119698a406635bc50ee85fc960891de55968330abf24a64de77ddb02a699e",
+          "size": 10481,
+          "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-014.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-014.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-015.html",
+          "relativePath": "chapter-015.html",
+          "sha256": "46744b80fbc0cec7e22d246ceb1794cf5d323d89811d7a8e141b2e348f7efc33",
+          "size": 7274,
+          "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-015.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-015.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-016.html",
+          "relativePath": "chapter-016.html",
+          "sha256": "7b4a3df0dac28fbf92aca46016b91a4fd320258078397f9e2a038192d5bfd220",
+          "size": 5411,
+          "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-016.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-016.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-017.html",
+          "relativePath": "chapter-017.html",
+          "sha256": "b9d10a56e6e1e255946b6201c4d088c78ad27cb208b4d708b45a0acba2c435a1",
+          "size": 5046,
+          "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-017.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-017.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-018.html",
+          "relativePath": "chapter-018.html",
+          "sha256": "9ec23de226b88da7affd671497d3b9c42d342419289d25688649968d733e4b01",
+          "size": 4717,
+          "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-018.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-018.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-019.html",
+          "relativePath": "chapter-019.html",
+          "sha256": "cbab1ad802fe5f965e1f7553cbf698b03b9f15503e77c4577bc0e1ca04a0426a",
+          "size": 4595,
+          "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-019.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-019.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-020.html",
+          "relativePath": "chapter-020.html",
+          "sha256": "b5ef92905532aa77363bf24b5526840b1df54736bd189046decc0b55928e9c2b",
+          "size": 5188,
+          "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-020.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-020.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-021.html",
+          "relativePath": "chapter-021.html",
+          "sha256": "77efe655295e9d4a16e6b0076d24015f5254cfa1ee64be002e4efb9148d5fb21",
+          "size": 5467,
+          "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-021.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-021.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-022.html",
+          "relativePath": "chapter-022.html",
+          "sha256": "94c5321931a83657f25c5e1efbbef2ed674ffa19beba0f178ad7221a65cf0fff",
+          "size": 5138,
+          "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-022.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-022.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-023.html",
+          "relativePath": "chapter-023.html",
+          "sha256": "dd7293960f9a2c741d92195e292b6c24dd53574231880f724fc92dbffabdff50",
+          "size": 5368,
+          "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-023.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-023.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-024.html",
+          "relativePath": "chapter-024.html",
+          "sha256": "da7c3d8b4d2169f245540268b83186278d7aa78ef3090245a05995be0a85b96d",
+          "size": 4867,
+          "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-024.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-024.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-025.html",
+          "relativePath": "chapter-025.html",
+          "sha256": "957893b10f853a1562a5d644b7c09c350987e0ef1d4f484825413103e527f632",
+          "size": 4760,
+          "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-025.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-025.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-026.html",
+          "relativePath": "chapter-026.html",
+          "sha256": "474db0ddca3e26a4ca1ba6d5da6c0a5abdf10da3646e3b5fc0a627ce14994a67",
+          "size": 8007,
+          "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-026.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-026.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-027.html",
+          "relativePath": "chapter-027.html",
+          "sha256": "831e292e1d75d979e3994a898913f80894f0144a0c346814940c817b5e7092a6",
+          "size": 8323,
+          "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-027.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-027.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-028.html",
+          "relativePath": "chapter-028.html",
+          "sha256": "68cf1988bfe3153291d98eb3ca79fcc28e1b3f61aa3da7647372462548e442e2",
+          "size": 5403,
+          "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-028.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-028.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-029.html",
+          "relativePath": "chapter-029.html",
+          "sha256": "2751dcc42233344625bc1105d9b2296f8ed5611c0a4fdce0b776ec567bae1e49",
+          "size": 5597,
+          "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-029.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-029.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-030.html",
+          "relativePath": "chapter-030.html",
+          "sha256": "e7f8fcd67379988f96305cb4d1ffba5987925b1ec0f0ed6574cb61dbf40d0d66",
+          "size": 5768,
+          "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-030.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-030.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-031.html",
+          "relativePath": "chapter-031.html",
+          "sha256": "b1cf7afdbeaf5e75137564ffdb5fb392ee8cf3130ca6602d4350fcd4dbfa4639",
+          "size": 4991,
+          "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-031.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-031.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-032.html",
+          "relativePath": "chapter-032.html",
+          "sha256": "6245db78bb09f7e8e02d367ef0c23b6283754974f9373f192a7047c89c689ad1",
+          "size": 5326,
+          "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-032.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-032.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-033.html",
+          "relativePath": "chapter-033.html",
+          "sha256": "bdb4f82c66dd910bb2ba04c9455ee04bfde9fc447cf8c924f2b6a1b788bcb0ca",
+          "size": 5515,
+          "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-033.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-033.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-034.html",
+          "relativePath": "chapter-034.html",
+          "sha256": "a448324b60893cd7a527c42003671cf14f21d8ebd9b9bca17b9651f233979307",
+          "size": 8122,
+          "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-034.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-034.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-035.html",
+          "relativePath": "chapter-035.html",
+          "sha256": "fcc28d876fc4b4373e5d83deae0d4e8d2b77f5af3ad1cfda9f673fd5b6b7c352",
+          "size": 5305,
+          "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-035.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-035.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-036.html",
+          "relativePath": "chapter-036.html",
+          "sha256": "899c49a6d621f7d3c3f14bc94f24e2a4c9973f832c0d93daa87898d2b6cabc78",
+          "size": 6089,
+          "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-036.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-036.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-037.html",
+          "relativePath": "chapter-037.html",
+          "sha256": "559cb5f2811d9da98114ed69b6d95b044f3d87ecd625be42c591cf625ebc7374",
+          "size": 12364,
+          "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-037.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-037.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-038.html",
+          "relativePath": "chapter-038.html",
+          "sha256": "d42b4aea431d3963a7668079a14a70247f0538f4829e4da04b5a4b97064d4d89",
+          "size": 6175,
+          "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-038.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-038.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-039.html",
+          "relativePath": "chapter-039.html",
+          "sha256": "3de9dbacd18d48753f019e7fe252774ea158599a9924cd744b3354bc9835fc59",
+          "size": 5946,
+          "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-039.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-039.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-040.html",
+          "relativePath": "chapter-040.html",
+          "sha256": "9b89c207f4c70a1d7c9183a034be8d1064829ff746c40a28acc866ea309d05f8",
+          "size": 5316,
+          "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-040.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-040.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-041.html",
+          "relativePath": "chapter-041.html",
+          "sha256": "a751db940404ae6c3380195dc5cc110efd8dd403479d45fe89de509631eff6aa",
+          "size": 3420,
+          "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-041.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-041.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-042.html",
+          "relativePath": "chapter-042.html",
+          "sha256": "47b85ba30a4d94b4d67240429ae13c780930d42bce5347e27eb7f968c8d00038",
+          "size": 4152,
+          "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-042.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-042.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-043.html",
+          "relativePath": "chapter-043.html",
+          "sha256": "60cbf6494b2cba5ba79c483553cd0774d25f3e3cbf6b5048701bafc985a5fdcb",
+          "size": 3925,
+          "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-043.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-043.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-044.html",
+          "relativePath": "chapter-044.html",
+          "sha256": "e6fc8bcc2cb9ba77f2bd001aeb143dea2031508d2128a62826a9feac4a235652",
+          "size": 4420,
+          "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-044.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-044.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-045.html",
+          "relativePath": "chapter-045.html",
+          "sha256": "3ffd24430ada362d556c015cad984ffd04f638388dfe2cd03a9a2c08d3d6f764",
+          "size": 4561,
+          "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-045.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-045.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-046.html",
+          "relativePath": "chapter-046.html",
+          "sha256": "d06a896efcd4468efbe76b5c8298abb13c9339c398462677d3aa47a7ade24d9e",
+          "size": 3510,
+          "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-046.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-046.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/chapter-047.html",
+          "relativePath": "chapter-047.html",
+          "sha256": "605e7a119229daf40e4bf89a44ac680e162997211be21df9dd883ce4db542487",
+          "size": 3227,
+          "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/chapter-047.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/chapter-047.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/cover/lightroom-halfdome.png",
+          "relativePath": "cover/lightroom-halfdome.png",
+          "sha256": "0189f72c3b5edbd02cb873867c1bfccb9ce30604c0dc85cf5d0e83b64682aa3c",
+          "size": 2756948,
+          "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/cover/lightroom-halfdome.png",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/cover/lightroom-halfdome.png",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/index.html",
+          "relativePath": "index.html",
+          "sha256": "0613aea38fd3c997f0ccab4a1cbf27f2bd4bb4d6ed705051ff94ae90ab1d5310",
+          "size": 12716,
+          "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/index.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/index.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/lightroom-repair/lightroom-repair-chapters/sitemap.json",
+          "relativePath": "sitemap.json",
+          "sha256": "4d68c6453a820a7f9f6cc13bdb83ed67019e091c0cb01b6e3a42e449f5129ed3",
+          "size": 10855,
+          "pathname": "books/lightroom-repair/chapters/34a60902c2e6b738/sitemap.json",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/lightroom-repair/chapters/34a60902c2e6b738/sitemap.json",
           "skipped": false
         }
       ]
