@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T21:09:30.828Z",
+  "updatedAt": "2026-12-24T21:10:09.953Z",
   "books": {
     "typesec": {
       "updatedAt": "2026-12-19T22:08:54.343Z",
@@ -32695,7 +32695,7 @@
       }
     },
     "quran-town": {
-      "updatedAt": "2026-12-24T21:09:30.827Z",
+      "updatedAt": "2026-12-24T21:10:09.951Z",
       "dryRun": false,
       "units": {
         "pdf": {
@@ -32705,7 +32705,7 @@
           "size": 28014573,
           "pathname": "books/quran-town/pdf/3031712a8ff6f9a3-quran-town.pdf",
           "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/quran-town/pdf/3031712a8ff6f9a3-quran-town.pdf",
-          "skipped": false
+          "skipped": true
         },
         "epub": {
           "kind": "epub",
@@ -32714,7 +32714,7 @@
           "size": 5313751,
           "pathname": "books/quran-town/epub/3644c0b63fd0bedd-quran-town.epub",
           "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/quran-town/epub/3644c0b63fd0bedd-quran-town.epub",
-          "skipped": false
+          "skipped": true
         },
         "html": {
           "kind": "html",
@@ -32723,7 +32723,7 @@
           "size": 12402385,
           "pathname": "books/quran-town/html/5b0dadd754ea6fed-quran-town.html",
           "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/quran-town/html/5b0dadd754ea6fed-quran-town.html",
-          "skipped": false
+          "skipped": true
         },
         "cover": {
           "kind": "cover",
@@ -32732,7 +32732,7 @@
           "size": 3260671,
           "pathname": "books/quran-town/cover/f24024e05ff3af1f-quran-town-cover.png",
           "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/quran-town/cover/f24024e05ff3af1f-quran-town-cover.png",
-          "skipped": false
+          "skipped": true
         },
         "headboard": {
           "kind": "headboard",
@@ -32749,7 +32749,7 @@
           "sha256": "b14842d156b67b1169b34017a96392b87cdb9d8bd1819d76f4c4663ad1453f3e",
           "pathnamePrefix": "books/quran-town/chapters/b14842d156b67b11",
           "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/quran-town/chapters/b14842d156b67b11/index.html",
-          "skipped": false,
+          "skipped": true,
           "files": [
             {
               "localPath": "book-uploads/staging/quran-town/quran-town-chapters/assets/f24024e05ff3-quran-muwatta-cover.png",

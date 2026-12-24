@@ -495,7 +495,7 @@ export const deliverableBooks = [
   },
   {
     "slug": "quran-town",
-    "title": "Verified Quran",
+    "title": "Verified Quran and Muwatta",
     "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/quran-town/pdf/3031712a8ff6f9a3-quran-town.pdf",
     "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/quran-town/epub/3644c0b63fd0bedd-quran-town.epub",
     "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/quran-town/cover/f24024e05ff3af1f-quran-town-cover.png"
