@@ -496,8 +496,8 @@ export const deliverableBooks = [
   {
     "slug": "quran-town",
     "title": "Verified Quran",
-    "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/quran-town/pdf/29d92b452bc854fc-quran-town.pdf",
-    "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/quran-town/epub/bdfc8b4e9f48b58f-quran-town.epub",
+    "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/quran-town/pdf/30fa3118d36684f2-quran-town.pdf",
+    "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/quran-town/epub/51cf15fb03f7e715-quran-town.epub",
     "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/quran-town/cover/1f9bb58ba74798e5-quran-town-cover.png"
   },
   {

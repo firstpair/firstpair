@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T20:49:36.598Z",
+  "updatedAt": "2026-12-24T20:52:20.836Z",
   "books": {
     "typesec": {
       "updatedAt": "2026-12-19T22:08:54.343Z",
@@ -32695,25 +32695,25 @@
       }
     },
     "quran-town": {
-      "updatedAt": "2026-12-24T20:49:36.597Z",
+      "updatedAt": "2026-12-24T20:52:20.836Z",
       "dryRun": false,
       "units": {
         "pdf": {
           "kind": "pdf",
           "localPath": "book-uploads/staging/quran-town/quran-town.pdf",
-          "sha256": "29d92b452bc854fcdb43634ef99a28d9cedadafb132918307aebbc633fff174f",
-          "size": 28094675,
-          "pathname": "books/quran-town/pdf/29d92b452bc854fc-quran-town.pdf",
-          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/quran-town/pdf/29d92b452bc854fc-quran-town.pdf",
+          "sha256": "30fa3118d36684f2d56a51dd64a4f8617e9bb220dc7cbebc80fe08bb9a4d5fc4",
+          "size": 28093697,
+          "pathname": "books/quran-town/pdf/30fa3118d36684f2-quran-town.pdf",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/quran-town/pdf/30fa3118d36684f2-quran-town.pdf",
           "skipped": false
         },
         "epub": {
           "kind": "epub",
           "localPath": "book-uploads/staging/quran-town/quran-town.epub",
-          "sha256": "bdfc8b4e9f48b58f7657e01055104062ed45ebcceaac25967296f77da1978f2c",
-          "size": 5541677,
-          "pathname": "books/quran-town/epub/bdfc8b4e9f48b58f-quran-town.epub",
-          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/quran-town/epub/bdfc8b4e9f48b58f-quran-town.epub",
+          "sha256": "51cf15fb03f7e7153c0a3126c9566df5ecd310bad17395b442e3ee7947e60287",
+          "size": 5541680,
+          "pathname": "books/quran-town/epub/51cf15fb03f7e715-quran-town.epub",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/quran-town/epub/51cf15fb03f7e715-quran-town.epub",
           "skipped": false
         },
         "html": {
@@ -32723,7 +32723,7 @@
           "size": 12726584,
           "pathname": "books/quran-town/html/5f8b1482006f98f5-quran-town.html",
           "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/quran-town/html/5f8b1482006f98f5-quran-town.html",
-          "skipped": false
+          "skipped": true
         },
         "cover": {
           "kind": "cover",
@@ -32749,7 +32749,7 @@
           "sha256": "30cc3d916657b669064ec104c0949969462815427639954201bd886021f12e7c",
           "pathnamePrefix": "books/quran-town/chapters/30cc3d916657b669",
           "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/quran-town/chapters/30cc3d916657b669/index.html",
-          "skipped": false,
+          "skipped": true,
           "files": [
             {
               "localPath": "book-uploads/staging/quran-town/quran-town-chapters/assets/1f9bb58ba747-quran-cover-no-author.png",
@@ -39537,6 +39537,16 @@
       "pathname": "books/quran-town/html/5f8b1482006f98f5-quran-town.html",
       "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/quran-town/html/5f8b1482006f98f5-quran-town.html",
       "size": 12726584
+    },
+    "30fa3118d36684f2d56a51dd64a4f8617e9bb220dc7cbebc80fe08bb9a4d5fc4:28093697": {
+      "pathname": "books/quran-town/pdf/30fa3118d36684f2-quran-town.pdf",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/quran-town/pdf/30fa3118d36684f2-quran-town.pdf",
+      "size": 28093697
+    },
+    "51cf15fb03f7e7153c0a3126c9566df5ecd310bad17395b442e3ee7947e60287:5541680": {
+      "pathname": "books/quran-town/epub/51cf15fb03f7e715-quran-town.epub",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/quran-town/epub/51cf15fb03f7e715-quran-town.epub",
+      "size": 5541680
     }
   },
   "chapterPackages": {
