@@ -503,8 +503,8 @@ export const deliverableBooks = [
   {
     "slug": "rox",
     "title": "The Rox Guide",
-    "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rox/pdf/07154e7a7f1d07d5-rox.pdf",
-    "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rox/epub/c83472294957be81-rox.epub",
+    "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rox/pdf/06baae5023761d35-rox.pdf",
+    "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rox/epub/81f132e62a2dc747-rox.epub",
     "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rox/cover/dd4cbbd5f469fa03-rox-cover.png"
   },
   {
