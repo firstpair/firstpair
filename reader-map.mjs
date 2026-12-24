@@ -442,9 +442,9 @@ export const readerBooks = [
   },
   {
     "slug": "quran-town",
-    "htmlSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/quran-town/html/b2ec0abb6c432071-quran-town.html",
-    "htmlChaptersSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/quran-town/chapters/9234f16cbe1a1d9a/index.html",
-    "htmlChaptersBase": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/quran-town/chapters/9234f16cbe1a1d9a"
+    "htmlSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/quran-town/html/5f8b1482006f98f5-quran-town.html",
+    "htmlChaptersSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/quran-town/chapters/30cc3d916657b669/index.html",
+    "htmlChaptersBase": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/quran-town/chapters/30cc3d916657b669"
   },
   {
     "slug": "rox",

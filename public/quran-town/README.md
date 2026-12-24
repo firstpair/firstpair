@@ -1,6 +1,6 @@
 # Verified Quran
 
-Is the invocation a numbered verse? In surah 1 it is, before surah 9 it is absent, and everywhere else it stands outside the count. Read all 114 surahs in Arabic and English, follow 112 names through the text, and compare the proofs in Lean and AnTT at quran.town.
+Is the invocation a numbered verse? In surah 1 it is, before surah 9 it is absent, and everywhere else it stands outside the count. Read all 114 surahs in Arabic and English and follow 112 names through the text. Then read the 61 books of Malik's Muwatta in Arabic with a new machine translation into English, not yet reviewed by a scholar. Compare the proofs in Lean and AnTT at quran.town.
 
 ## Current Public Editions
 
