@@ -519,5 +519,12 @@ export const deliverableBooks = [
     "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rat/pdf/bb687bfd07416525-rat.pdf",
     "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rat/epub/4e8c1164d65eaa81-rat.epub",
     "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rat/cover/7fedfa36aa012f23-rat-cover.png"
+  },
+  {
+    "slug": "leanox",
+    "title": "The LeanOx Guide",
+    "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/pdf/e0791102985234bc-leanox.pdf",
+    "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/epub/89800e989c3c4eb0-leanox.epub",
+    "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/cover/447478f3e5671382-leanox-cover.png"
   }
 ]

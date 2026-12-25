@@ -464,5 +464,11 @@ export const readerBooks = [
     "htmlSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rat/html/4e45b5899a4048e0-rat.html",
     "htmlChaptersSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rat/chapters/f9945bdd9a1ccdcc/index.html",
     "htmlChaptersBase": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rat/chapters/f9945bdd9a1ccdcc"
+  },
+  {
+    "slug": "leanox",
+    "htmlSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/html/129e9e6b8dc07ee6-leanox.html",
+    "htmlChaptersSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/chapters/81234dff824a8344/index.html",
+    "htmlChaptersBase": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/chapters/81234dff824a8344"
   }
 ]

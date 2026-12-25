@@ -1819,6 +1819,37 @@
       "lang": "en",
       "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rat/cover/7fedfa36aa012f23-rat-cover.png",
       "headboard": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rat/headboard/e126a2275b92395d-rat-headboard.png"
+    },
+    {
+      "slug": "leanox",
+      "title": "The LeanOx Guide",
+      "author": "Alexy Khrabrov",
+      "kicker": "A second checker for Lean proofs",
+      "description": "Check a compiled Lean proof again, with a second kernel. Catch a false theorem that builds without a warning, find out what a proof takes on trust, edit a proof by hand, and see how a wrong addition proves that 0 is 1. Every command is shown with what it printed.",
+      "accent": "#b8391a",
+      "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/pdf/e0791102985234bc-leanox.pdf",
+      "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/epub/89800e989c3c4eb0-leanox.epub",
+      "html": "/read/leanox/",
+      "htmlChapters": "/read/leanox/chapters/",
+      "htmlSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/html/129e9e6b8dc07ee6-leanox.html",
+      "htmlChaptersSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/chapters/81234dff824a8344/index.html",
+      "tags": [
+        "LeanOx",
+        "Lean",
+        "OxCaml",
+        "Proof checker",
+        "Formal verification",
+        "Mathlib"
+      ],
+      "shelf": "programming",
+      "shelves": [
+        "programming",
+        "querygraph"
+      ],
+      "source": "https://github.com/querygraph/leanox",
+      "lang": "en",
+      "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/cover/447478f3e5671382-leanox-cover.png",
+      "headboard": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/headboard/fc88d0966bfa2433-leanox-headboard.png"
     }
   ]
 }
