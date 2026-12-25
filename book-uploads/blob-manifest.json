@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T04:48:11.213Z",
+  "updatedAt": "2026-12-25T05:13:36.141Z",
   "books": {
     "typesec": {
       "updatedAt": "2026-12-19T22:08:54.343Z",
@@ -36530,34 +36530,34 @@
       }
     },
     "leanox": {
-      "updatedAt": "2026-12-25T04:48:11.213Z",
+      "updatedAt": "2026-12-25T05:13:36.141Z",
       "dryRun": false,
       "units": {
         "pdf": {
           "kind": "pdf",
           "localPath": "book-uploads/staging/leanox/leanox.pdf",
-          "sha256": "e0791102985234bc0c6c09173593e9b8851e73a2981a8a1d7c60e7e1e9a6cf55",
-          "size": 3517834,
-          "pathname": "books/leanox/pdf/e0791102985234bc-leanox.pdf",
-          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/pdf/e0791102985234bc-leanox.pdf",
+          "sha256": "ce41ac75df8aa95b703422ec3bd1ae3108f8a1425ed6be27da8e395c31561bbb",
+          "size": 3518281,
+          "pathname": "books/leanox/pdf/ce41ac75df8aa95b-leanox.pdf",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/pdf/ce41ac75df8aa95b-leanox.pdf",
           "skipped": false
         },
         "epub": {
           "kind": "epub",
           "localPath": "book-uploads/staging/leanox/leanox.epub",
-          "sha256": "89800e989c3c4eb0db1df0e217f4ab18832fac6373bfbcd73b568aa8a634ab44",
-          "size": 2457689,
-          "pathname": "books/leanox/epub/89800e989c3c4eb0-leanox.epub",
-          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/epub/89800e989c3c4eb0-leanox.epub",
+          "sha256": "baf0294f96687cf2b679f31d1cb455fe2f5756d9a846317ff0bce0885543fd0b",
+          "size": 2457767,
+          "pathname": "books/leanox/epub/baf0294f96687cf2-leanox.epub",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/epub/baf0294f96687cf2-leanox.epub",
           "skipped": false
         },
         "html": {
           "kind": "html",
           "localPath": "book-uploads/staging/leanox/leanox.html",
-          "sha256": "129e9e6b8dc07ee6e238d22b7e11fab2b48ca7c00a0a79db9498ab645fbd4b9b",
-          "size": 65697,
-          "pathname": "books/leanox/html/129e9e6b8dc07ee6-leanox.html",
-          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/html/129e9e6b8dc07ee6-leanox.html",
+          "sha256": "d35a72300d8febc80f09410cc7841bb4f91b2a359dd92fea887da71fddb1fb9f",
+          "size": 65893,
+          "pathname": "books/leanox/html/d35a72300d8febc8-leanox.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/html/d35a72300d8febc8-leanox.html",
           "skipped": false
         },
         "cover": {
@@ -36567,7 +36567,7 @@
           "size": 2422367,
           "pathname": "books/leanox/cover/447478f3e5671382-leanox-cover.png",
           "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/cover/447478f3e5671382-leanox-cover.png",
-          "skipped": false
+          "skipped": true
         },
         "headboard": {
           "kind": "headboard",
@@ -36576,14 +36576,14 @@
           "size": 2671861,
           "pathname": "books/leanox/headboard/fc88d0966bfa2433-leanox-headboard.png",
           "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/headboard/fc88d0966bfa2433-leanox-headboard.png",
-          "skipped": false
+          "skipped": true
         },
         "htmlChapters": {
           "kind": "htmlChapters",
           "localPath": "book-uploads/staging/leanox/leanox-chapters",
-          "sha256": "81234dff824a8344ee46b700a43802a44254218ad8284c00bea7a0f9319871c2",
-          "pathnamePrefix": "books/leanox/chapters/81234dff824a8344",
-          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/chapters/81234dff824a8344/index.html",
+          "sha256": "87c95dd5055257890072e0e4a0a60c56cbcc64522de2627d8a34cfe97abe213c",
+          "pathnamePrefix": "books/leanox/chapters/87c95dd505525789",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/chapters/87c95dd505525789/index.html",
           "skipped": false,
           "files": [
             {
@@ -36591,26 +36591,26 @@
               "relativePath": "book.css",
               "sha256": "0394f6976132d35d812f5f884853ffa62cc1475cc3e4de9b66057c321918a7c9",
               "size": 2114,
-              "pathname": "books/leanox/chapters/81234dff824a8344/book.css",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/chapters/81234dff824a8344/book.css",
+              "pathname": "books/leanox/chapters/87c95dd505525789/book.css",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/chapters/87c95dd505525789/book.css",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/leanox/leanox-chapters/chapter-001.html",
               "relativePath": "chapter-001.html",
-              "sha256": "2fc8079347e11159257f68b4bb3af465f37d07066f7706ec1df8ea6d15db12ff",
+              "sha256": "c91d7f54bb6fbe299483868c6e04e2fb5077ec9cc072afc54796c129450c6515",
               "size": 4209,
-              "pathname": "books/leanox/chapters/81234dff824a8344/chapter-001.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/chapters/81234dff824a8344/chapter-001.html",
+              "pathname": "books/leanox/chapters/87c95dd505525789/chapter-001.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/chapters/87c95dd505525789/chapter-001.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/leanox/leanox-chapters/chapter-002.html",
               "relativePath": "chapter-002.html",
-              "sha256": "9b4ea50805f1aa8c9acc2c63cd09ebaec17149c8e3ed9427877bf943b104b459",
+              "sha256": "cbab4b7f9e685f4770034db372eb3125eea9028e7ed785337b4555e45d52153e",
               "size": 15284,
-              "pathname": "books/leanox/chapters/81234dff824a8344/chapter-002.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/chapters/81234dff824a8344/chapter-002.html",
+              "pathname": "books/leanox/chapters/87c95dd505525789/chapter-002.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/chapters/87c95dd505525789/chapter-002.html",
               "skipped": false
             },
             {
@@ -36618,8 +36618,8 @@
               "relativePath": "chapter-003.html",
               "sha256": "2dc167c2f0541d40b62aec76140ebbaf7774bde5999329b1268469737fcd8454",
               "size": 6512,
-              "pathname": "books/leanox/chapters/81234dff824a8344/chapter-003.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/chapters/81234dff824a8344/chapter-003.html",
+              "pathname": "books/leanox/chapters/87c95dd505525789/chapter-003.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/chapters/87c95dd505525789/chapter-003.html",
               "skipped": false
             },
             {
@@ -36627,44 +36627,44 @@
               "relativePath": "chapter-004.html",
               "sha256": "e9a9b1fbbec0b781509c0b4457e2e9cd997e72ede8eb2009b6ae995d548fa1ad",
               "size": 7728,
-              "pathname": "books/leanox/chapters/81234dff824a8344/chapter-004.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/chapters/81234dff824a8344/chapter-004.html",
+              "pathname": "books/leanox/chapters/87c95dd505525789/chapter-004.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/chapters/87c95dd505525789/chapter-004.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/leanox/leanox-chapters/chapter-005.html",
               "relativePath": "chapter-005.html",
-              "sha256": "34af586931af52f824b95b67688a43cffe4e1a0e89bfb33ce6ba68bb0e9dd624",
-              "size": 7379,
-              "pathname": "books/leanox/chapters/81234dff824a8344/chapter-005.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/chapters/81234dff824a8344/chapter-005.html",
+              "sha256": "d997784325490f04221b29c34270a9351bda1ebeca3ff0ed25942e254c02501e",
+              "size": 7425,
+              "pathname": "books/leanox/chapters/87c95dd505525789/chapter-005.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/chapters/87c95dd505525789/chapter-005.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/leanox/leanox-chapters/chapter-006.html",
               "relativePath": "chapter-006.html",
-              "sha256": "692727fc240ff4a795b5adaebebc2bce8f3117933a08c9d706b8ed53b12cf235",
-              "size": 10709,
-              "pathname": "books/leanox/chapters/81234dff824a8344/chapter-006.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/chapters/81234dff824a8344/chapter-006.html",
+              "sha256": "83b0cd1f5c6899682a7a1a00c3601ca6d20b97f23ae1bd2a784f6d0db8908302",
+              "size": 10667,
+              "pathname": "books/leanox/chapters/87c95dd505525789/chapter-006.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/chapters/87c95dd505525789/chapter-006.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/leanox/leanox-chapters/chapter-007.html",
               "relativePath": "chapter-007.html",
-              "sha256": "ee48279e6d10d7c4b3b6fc1c7eb3153fd83df0eb12a367de3838f3c67621d57e",
-              "size": 10557,
-              "pathname": "books/leanox/chapters/81234dff824a8344/chapter-007.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/chapters/81234dff824a8344/chapter-007.html",
+              "sha256": "f21856db763c1e24336466bfd1b35ef61fcbbef534c788301b7273dc00731885",
+              "size": 10573,
+              "pathname": "books/leanox/chapters/87c95dd505525789/chapter-007.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/chapters/87c95dd505525789/chapter-007.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/leanox/leanox-chapters/chapter-008.html",
               "relativePath": "chapter-008.html",
-              "sha256": "2b54d8611b40e6158798637d6a02e9bbccaae118bbd77df684a5fe59df81666f",
-              "size": 13313,
-              "pathname": "books/leanox/chapters/81234dff824a8344/chapter-008.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/chapters/81234dff824a8344/chapter-008.html",
+              "sha256": "2ec0e3fcd3ab0135900079ba4629b6dea176dea4f8cf10e8504af957ab2f0157",
+              "size": 13443,
+              "pathname": "books/leanox/chapters/87c95dd505525789/chapter-008.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/chapters/87c95dd505525789/chapter-008.html",
               "skipped": false
             },
             {
@@ -36672,26 +36672,26 @@
               "relativePath": "chapter-009.html",
               "sha256": "d69bc4b711a80d84cbf3fc517fed7493ffb390fc758ccc122b6f3708ad2b8076",
               "size": 6662,
-              "pathname": "books/leanox/chapters/81234dff824a8344/chapter-009.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/chapters/81234dff824a8344/chapter-009.html",
+              "pathname": "books/leanox/chapters/87c95dd505525789/chapter-009.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/chapters/87c95dd505525789/chapter-009.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/leanox/leanox-chapters/chapter-010.html",
               "relativePath": "chapter-010.html",
-              "sha256": "695d0b18f5fe2240edbb1996fea03c44670266b3b7148e85cb44fc707a7d7bb0",
-              "size": 6392,
-              "pathname": "books/leanox/chapters/81234dff824a8344/chapter-010.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/chapters/81234dff824a8344/chapter-010.html",
+              "sha256": "e1fb91a8cc7706caa31bffa9d9b44bb3aede692ecf8b1b61c168899336ca0ead",
+              "size": 6412,
+              "pathname": "books/leanox/chapters/87c95dd505525789/chapter-010.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/chapters/87c95dd505525789/chapter-010.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/leanox/leanox-chapters/chapter-011.html",
               "relativePath": "chapter-011.html",
-              "sha256": "1edf8a722a482cb4b181210211cbf9cdd15e76e8a8c5ee8854e59ab81216d3bb",
-              "size": 5436,
-              "pathname": "books/leanox/chapters/81234dff824a8344/chapter-011.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/chapters/81234dff824a8344/chapter-011.html",
+              "sha256": "66494c8019212628f5c17964e0096a7ec67bd9f328e8d0ec78fe754912bad5c7",
+              "size": 5478,
+              "pathname": "books/leanox/chapters/87c95dd505525789/chapter-011.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/chapters/87c95dd505525789/chapter-011.html",
               "skipped": false
             },
             {
@@ -36699,8 +36699,8 @@
               "relativePath": "index.html",
               "sha256": "ad97dd24f748f597f1897be70fa6562318fde6e5a688da7304645d2466d24b50",
               "size": 9552,
-              "pathname": "books/leanox/chapters/81234dff824a8344/index.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/chapters/81234dff824a8344/index.html",
+              "pathname": "books/leanox/chapters/87c95dd505525789/index.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/chapters/87c95dd505525789/index.html",
               "skipped": false
             },
             {
@@ -36708,8 +36708,8 @@
               "relativePath": "sitemap.json",
               "sha256": "7c54ba372ab6b029812b330557f23c4d1182cfad8431d7d0eed4ac3df2921539",
               "size": 7516,
-              "pathname": "books/leanox/chapters/81234dff824a8344/sitemap.json",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/chapters/81234dff824a8344/sitemap.json",
+              "pathname": "books/leanox/chapters/87c95dd505525789/sitemap.json",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/chapters/87c95dd505525789/sitemap.json",
               "skipped": false
             }
           ]
@@ -41502,6 +41502,21 @@
       "pathname": "books/leanox/headboard/fc88d0966bfa2433-leanox-headboard.png",
       "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/headboard/fc88d0966bfa2433-leanox-headboard.png",
       "size": 2671861
+    },
+    "ce41ac75df8aa95b703422ec3bd1ae3108f8a1425ed6be27da8e395c31561bbb:3518281": {
+      "pathname": "books/leanox/pdf/ce41ac75df8aa95b-leanox.pdf",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/pdf/ce41ac75df8aa95b-leanox.pdf",
+      "size": 3518281
+    },
+    "baf0294f96687cf2b679f31d1cb455fe2f5756d9a846317ff0bce0885543fd0b:2457767": {
+      "pathname": "books/leanox/epub/baf0294f96687cf2-leanox.epub",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/epub/baf0294f96687cf2-leanox.epub",
+      "size": 2457767
+    },
+    "d35a72300d8febc80f09410cc7841bb4f91b2a359dd92fea887da71fddb1fb9f:65893": {
+      "pathname": "books/leanox/html/d35a72300d8febc8-leanox.html",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/html/d35a72300d8febc8-leanox.html",
+      "size": 65893
     }
   },
   "chapterPackages": {
@@ -127364,6 +127379,138 @@
           "size": 7516,
           "pathname": "books/leanox/chapters/81234dff824a8344/sitemap.json",
           "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/chapters/81234dff824a8344/sitemap.json",
+          "skipped": false
+        }
+      ]
+    },
+    "87c95dd5055257890072e0e4a0a60c56cbcc64522de2627d8a34cfe97abe213c": {
+      "pathnamePrefix": "books/leanox/chapters/87c95dd505525789",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/chapters/87c95dd505525789/index.html",
+      "files": [
+        {
+          "localPath": "book-uploads/staging/leanox/leanox-chapters/book.css",
+          "relativePath": "book.css",
+          "sha256": "0394f6976132d35d812f5f884853ffa62cc1475cc3e4de9b66057c321918a7c9",
+          "size": 2114,
+          "pathname": "books/leanox/chapters/87c95dd505525789/book.css",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/chapters/87c95dd505525789/book.css",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/leanox/leanox-chapters/chapter-001.html",
+          "relativePath": "chapter-001.html",
+          "sha256": "c91d7f54bb6fbe299483868c6e04e2fb5077ec9cc072afc54796c129450c6515",
+          "size": 4209,
+          "pathname": "books/leanox/chapters/87c95dd505525789/chapter-001.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/chapters/87c95dd505525789/chapter-001.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/leanox/leanox-chapters/chapter-002.html",
+          "relativePath": "chapter-002.html",
+          "sha256": "cbab4b7f9e685f4770034db372eb3125eea9028e7ed785337b4555e45d52153e",
+          "size": 15284,
+          "pathname": "books/leanox/chapters/87c95dd505525789/chapter-002.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/chapters/87c95dd505525789/chapter-002.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/leanox/leanox-chapters/chapter-003.html",
+          "relativePath": "chapter-003.html",
+          "sha256": "2dc167c2f0541d40b62aec76140ebbaf7774bde5999329b1268469737fcd8454",
+          "size": 6512,
+          "pathname": "books/leanox/chapters/87c95dd505525789/chapter-003.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/chapters/87c95dd505525789/chapter-003.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/leanox/leanox-chapters/chapter-004.html",
+          "relativePath": "chapter-004.html",
+          "sha256": "e9a9b1fbbec0b781509c0b4457e2e9cd997e72ede8eb2009b6ae995d548fa1ad",
+          "size": 7728,
+          "pathname": "books/leanox/chapters/87c95dd505525789/chapter-004.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/chapters/87c95dd505525789/chapter-004.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/leanox/leanox-chapters/chapter-005.html",
+          "relativePath": "chapter-005.html",
+          "sha256": "d997784325490f04221b29c34270a9351bda1ebeca3ff0ed25942e254c02501e",
+          "size": 7425,
+          "pathname": "books/leanox/chapters/87c95dd505525789/chapter-005.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/chapters/87c95dd505525789/chapter-005.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/leanox/leanox-chapters/chapter-006.html",
+          "relativePath": "chapter-006.html",
+          "sha256": "83b0cd1f5c6899682a7a1a00c3601ca6d20b97f23ae1bd2a784f6d0db8908302",
+          "size": 10667,
+          "pathname": "books/leanox/chapters/87c95dd505525789/chapter-006.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/chapters/87c95dd505525789/chapter-006.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/leanox/leanox-chapters/chapter-007.html",
+          "relativePath": "chapter-007.html",
+          "sha256": "f21856db763c1e24336466bfd1b35ef61fcbbef534c788301b7273dc00731885",
+          "size": 10573,
+          "pathname": "books/leanox/chapters/87c95dd505525789/chapter-007.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/chapters/87c95dd505525789/chapter-007.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/leanox/leanox-chapters/chapter-008.html",
+          "relativePath": "chapter-008.html",
+          "sha256": "2ec0e3fcd3ab0135900079ba4629b6dea176dea4f8cf10e8504af957ab2f0157",
+          "size": 13443,
+          "pathname": "books/leanox/chapters/87c95dd505525789/chapter-008.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/chapters/87c95dd505525789/chapter-008.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/leanox/leanox-chapters/chapter-009.html",
+          "relativePath": "chapter-009.html",
+          "sha256": "d69bc4b711a80d84cbf3fc517fed7493ffb390fc758ccc122b6f3708ad2b8076",
+          "size": 6662,
+          "pathname": "books/leanox/chapters/87c95dd505525789/chapter-009.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/chapters/87c95dd505525789/chapter-009.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/leanox/leanox-chapters/chapter-010.html",
+          "relativePath": "chapter-010.html",
+          "sha256": "e1fb91a8cc7706caa31bffa9d9b44bb3aede692ecf8b1b61c168899336ca0ead",
+          "size": 6412,
+          "pathname": "books/leanox/chapters/87c95dd505525789/chapter-010.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/chapters/87c95dd505525789/chapter-010.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/leanox/leanox-chapters/chapter-011.html",
+          "relativePath": "chapter-011.html",
+          "sha256": "66494c8019212628f5c17964e0096a7ec67bd9f328e8d0ec78fe754912bad5c7",
+          "size": 5478,
+          "pathname": "books/leanox/chapters/87c95dd505525789/chapter-011.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/chapters/87c95dd505525789/chapter-011.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/leanox/leanox-chapters/index.html",
+          "relativePath": "index.html",
+          "sha256": "ad97dd24f748f597f1897be70fa6562318fde6e5a688da7304645d2466d24b50",
+          "size": 9552,
+          "pathname": "books/leanox/chapters/87c95dd505525789/index.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/chapters/87c95dd505525789/index.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/leanox/leanox-chapters/sitemap.json",
+          "relativePath": "sitemap.json",
+          "sha256": "7c54ba372ab6b029812b330557f23c4d1182cfad8431d7d0eed4ac3df2921539",
+          "size": 7516,
+          "pathname": "books/leanox/chapters/87c95dd505525789/sitemap.json",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/chapters/87c95dd505525789/sitemap.json",
           "skipped": false
         }
       ]

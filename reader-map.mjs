@@ -467,8 +467,8 @@ export const readerBooks = [
   },
   {
     "slug": "leanox",
-    "htmlSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/html/129e9e6b8dc07ee6-leanox.html",
-    "htmlChaptersSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/chapters/81234dff824a8344/index.html",
-    "htmlChaptersBase": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/chapters/81234dff824a8344"
+    "htmlSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/html/d35a72300d8febc8-leanox.html",
+    "htmlChaptersSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/chapters/87c95dd505525789/index.html",
+    "htmlChaptersBase": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/chapters/87c95dd505525789"
   }
 ]
