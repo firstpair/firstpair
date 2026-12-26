@@ -476,5 +476,11 @@ export const readerBooks = [
     "htmlSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blood-guide/html/cce009269bfee93a-blood-guide.html",
     "htmlChaptersSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blood-guide/chapters/33ee7becdfde1cb5/index.html",
     "htmlChaptersBase": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blood-guide/chapters/33ee7becdfde1cb5"
+  },
+  {
+    "slug": "brattle",
+    "htmlSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/html/9e042430d8d266ac-brattle.html",
+    "htmlChaptersSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/chapters/1c771f16d5f31a8e/index.html",
+    "htmlChaptersBase": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/chapters/1c771f16d5f31a8e"
   }
 ]
