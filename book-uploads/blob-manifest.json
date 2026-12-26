@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T20:12:48.544Z",
+  "updatedAt": "2026-12-26T20:13:30.675Z",
   "books": {
     "typesec": {
       "updatedAt": "2026-12-19T22:08:54.343Z",
@@ -36715,6 +36715,265 @@
           ]
         }
       }
+    },
+    "blood-guide": {
+      "updatedAt": "2026-12-26T20:13:30.675Z",
+      "dryRun": false,
+      "units": {
+        "pdf": {
+          "kind": "pdf",
+          "localPath": "book-uploads/staging/blood-guide/blood-guide.pdf",
+          "sha256": "414b7cbf6cbe6a606bbb4cb109145ca642f9adcbc32f1410d700992d0e5fdded",
+          "size": 4010891,
+          "pathname": "books/blood-guide/pdf/414b7cbf6cbe6a60-blood-guide.pdf",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blood-guide/pdf/414b7cbf6cbe6a60-blood-guide.pdf",
+          "skipped": false
+        },
+        "epub": {
+          "kind": "epub",
+          "localPath": "book-uploads/staging/blood-guide/blood-guide.epub",
+          "sha256": "b632a1827f21d59518f94bc374bda12b1d20549cc6cb6ac2190e637bf031b3ef",
+          "size": 2531715,
+          "pathname": "books/blood-guide/epub/b632a1827f21d595-blood-guide.epub",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blood-guide/epub/b632a1827f21d595-blood-guide.epub",
+          "skipped": false
+        },
+        "html": {
+          "kind": "html",
+          "localPath": "book-uploads/staging/blood-guide/blood-guide.html",
+          "sha256": "cce009269bfee93a7cdfdec168caec2ef0aef1a0f6e49cfd49023d37f8667565",
+          "size": 182577,
+          "pathname": "books/blood-guide/html/cce009269bfee93a-blood-guide.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blood-guide/html/cce009269bfee93a-blood-guide.html",
+          "skipped": false
+        },
+        "cover": {
+          "kind": "cover",
+          "localPath": "book-uploads/staging/blood-guide/blood-guide-cover.png",
+          "sha256": "3b7ec12bbc250a3686bbd3f958b883d1be8f746b8bd726747971f1aa33cb6b87",
+          "size": 2451230,
+          "pathname": "books/blood-guide/cover/3b7ec12bbc250a36-blood-guide-cover.png",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blood-guide/cover/3b7ec12bbc250a36-blood-guide-cover.png",
+          "skipped": false
+        },
+        "headboard": {
+          "kind": "headboard",
+          "localPath": "book-uploads/staging/blood-guide/blood-guide-headboard.png",
+          "sha256": "9a97c6bb670d4ae78ce496ccf82e3e916ff54672a518420d4afd00d7b6f04d68",
+          "size": 2506472,
+          "pathname": "books/blood-guide/headboard/9a97c6bb670d4ae7-blood-guide-headboard.png",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blood-guide/headboard/9a97c6bb670d4ae7-blood-guide-headboard.png",
+          "skipped": false
+        },
+        "htmlChapters": {
+          "kind": "htmlChapters",
+          "localPath": "book-uploads/staging/blood-guide/blood-guide-chapters",
+          "sha256": "33ee7becdfde1cb51eb56668178905c02accc235b35fc8fdbd12f1f7a16c1780",
+          "pathnamePrefix": "books/blood-guide/chapters/33ee7becdfde1cb5",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blood-guide/chapters/33ee7becdfde1cb5/index.html",
+          "skipped": false,
+          "files": [
+            {
+              "localPath": "book-uploads/staging/blood-guide/blood-guide-chapters/book.css",
+              "relativePath": "book.css",
+              "sha256": "639bae25c08ee14f91997367f5835d3b7ed9dafb47e1bbe02d9d46d13ed98ba5",
+              "size": 2114,
+              "pathname": "books/blood-guide/chapters/33ee7becdfde1cb5/book.css",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blood-guide/chapters/33ee7becdfde1cb5/book.css",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/blood-guide/blood-guide-chapters/chapter-001.html",
+              "relativePath": "chapter-001.html",
+              "sha256": "30bfa2f29bb6a426b85af1a29827dc88b3a728f8335bc57ed71ad0b88842f99b",
+              "size": 8618,
+              "pathname": "books/blood-guide/chapters/33ee7becdfde1cb5/chapter-001.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blood-guide/chapters/33ee7becdfde1cb5/chapter-001.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/blood-guide/blood-guide-chapters/chapter-002.html",
+              "relativePath": "chapter-002.html",
+              "sha256": "5e64245b66fb88f7262142a6bee68fbc79981d6bf74d424885487ac920b9cdf4",
+              "size": 5061,
+              "pathname": "books/blood-guide/chapters/33ee7becdfde1cb5/chapter-002.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blood-guide/chapters/33ee7becdfde1cb5/chapter-002.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/blood-guide/blood-guide-chapters/chapter-003.html",
+              "relativePath": "chapter-003.html",
+              "sha256": "8860af391809ba502ce8a6433c2e46cdc1a17d12b4773b431d187bd8ddbc9aaa",
+              "size": 8433,
+              "pathname": "books/blood-guide/chapters/33ee7becdfde1cb5/chapter-003.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blood-guide/chapters/33ee7becdfde1cb5/chapter-003.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/blood-guide/blood-guide-chapters/chapter-004.html",
+              "relativePath": "chapter-004.html",
+              "sha256": "ecda7c401275689963f9376bd168537094b286a366d74685b19c32f9c7494f02",
+              "size": 16533,
+              "pathname": "books/blood-guide/chapters/33ee7becdfde1cb5/chapter-004.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blood-guide/chapters/33ee7becdfde1cb5/chapter-004.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/blood-guide/blood-guide-chapters/chapter-005.html",
+              "relativePath": "chapter-005.html",
+              "sha256": "327031aff88750410d03bc8a2c118331fa499434f0286893800671ce9674a21c",
+              "size": 9147,
+              "pathname": "books/blood-guide/chapters/33ee7becdfde1cb5/chapter-005.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blood-guide/chapters/33ee7becdfde1cb5/chapter-005.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/blood-guide/blood-guide-chapters/chapter-006.html",
+              "relativePath": "chapter-006.html",
+              "sha256": "268b5f50222fc5331969863e432c18e5dc0cd0a5d7e05ab5ee6573614e9bff26",
+              "size": 18079,
+              "pathname": "books/blood-guide/chapters/33ee7becdfde1cb5/chapter-006.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blood-guide/chapters/33ee7becdfde1cb5/chapter-006.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/blood-guide/blood-guide-chapters/chapter-007.html",
+              "relativePath": "chapter-007.html",
+              "sha256": "091eff7e6db8bb557fd1a79bfb0bf0f4e5563ed63ec7f77cb11c725537b38fb9",
+              "size": 9299,
+              "pathname": "books/blood-guide/chapters/33ee7becdfde1cb5/chapter-007.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blood-guide/chapters/33ee7becdfde1cb5/chapter-007.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/blood-guide/blood-guide-chapters/chapter-008.html",
+              "relativePath": "chapter-008.html",
+              "sha256": "83103e6780b49a1977e6ac0f4abc719bff66e4ff0f0978925436582597cedfaa",
+              "size": 23569,
+              "pathname": "books/blood-guide/chapters/33ee7becdfde1cb5/chapter-008.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blood-guide/chapters/33ee7becdfde1cb5/chapter-008.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/blood-guide/blood-guide-chapters/chapter-009.html",
+              "relativePath": "chapter-009.html",
+              "sha256": "013e67adb66bad3c7028b6e4a185001a3bcb1acffcdcc698096f411c84616464",
+              "size": 9367,
+              "pathname": "books/blood-guide/chapters/33ee7becdfde1cb5/chapter-009.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blood-guide/chapters/33ee7becdfde1cb5/chapter-009.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/blood-guide/blood-guide-chapters/chapter-010.html",
+              "relativePath": "chapter-010.html",
+              "sha256": "1575a122bc7cf3c89b7467f966c03f90f22afe8d2ac87e8b49061a28335e6685",
+              "size": 14140,
+              "pathname": "books/blood-guide/chapters/33ee7becdfde1cb5/chapter-010.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blood-guide/chapters/33ee7becdfde1cb5/chapter-010.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/blood-guide/blood-guide-chapters/chapter-011.html",
+              "relativePath": "chapter-011.html",
+              "sha256": "e064016cbb032bb7cf247ec6bb00a031b7aafc38c67037dbd62d389a8195b141",
+              "size": 20058,
+              "pathname": "books/blood-guide/chapters/33ee7becdfde1cb5/chapter-011.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blood-guide/chapters/33ee7becdfde1cb5/chapter-011.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/blood-guide/blood-guide-chapters/chapter-012.html",
+              "relativePath": "chapter-012.html",
+              "sha256": "63b7c217961ba2aa669aee9abd8823c408921f58473d0447d2a0f6e1e2beeef4",
+              "size": 15442,
+              "pathname": "books/blood-guide/chapters/33ee7becdfde1cb5/chapter-012.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blood-guide/chapters/33ee7becdfde1cb5/chapter-012.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/blood-guide/blood-guide-chapters/chapter-013.html",
+              "relativePath": "chapter-013.html",
+              "sha256": "c9665ac583280c56fe9e13ebc2df93b864d3905c8e5c245d28d5df05bcbe4ed7",
+              "size": 16230,
+              "pathname": "books/blood-guide/chapters/33ee7becdfde1cb5/chapter-013.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blood-guide/chapters/33ee7becdfde1cb5/chapter-013.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/blood-guide/blood-guide-chapters/chapter-014.html",
+              "relativePath": "chapter-014.html",
+              "sha256": "55785f3da57f3a6484e0d32a11e77bf21f4046c037173af5d987e0993d100f5b",
+              "size": 15079,
+              "pathname": "books/blood-guide/chapters/33ee7becdfde1cb5/chapter-014.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blood-guide/chapters/33ee7becdfde1cb5/chapter-014.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/blood-guide/blood-guide-chapters/chapter-015.html",
+              "relativePath": "chapter-015.html",
+              "sha256": "cc7ba09fdaba62e8c1361e1b1449e7b9f2d20bca26e3324207a97f95a6bbc7a0",
+              "size": 12626,
+              "pathname": "books/blood-guide/chapters/33ee7becdfde1cb5/chapter-015.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blood-guide/chapters/33ee7becdfde1cb5/chapter-015.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/blood-guide/blood-guide-chapters/chapter-016.html",
+              "relativePath": "chapter-016.html",
+              "sha256": "55624073788ad08f318b287fbd44ac964f119b3d5de22fb52bd5ed006dbc9627",
+              "size": 10012,
+              "pathname": "books/blood-guide/chapters/33ee7becdfde1cb5/chapter-016.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blood-guide/chapters/33ee7becdfde1cb5/chapter-016.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/blood-guide/blood-guide-chapters/chapter-017.html",
+              "relativePath": "chapter-017.html",
+              "sha256": "9f7290bd36e7db768e66c418a5cead054bc63704e160db96fb3e437da9a299f2",
+              "size": 15778,
+              "pathname": "books/blood-guide/chapters/33ee7becdfde1cb5/chapter-017.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blood-guide/chapters/33ee7becdfde1cb5/chapter-017.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/blood-guide/blood-guide-chapters/chapter-018.html",
+              "relativePath": "chapter-018.html",
+              "sha256": "7abbe34e42317aca1850c705cf21fff542944007d8cba516e260cb94808e8236",
+              "size": 12411,
+              "pathname": "books/blood-guide/chapters/33ee7becdfde1cb5/chapter-018.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blood-guide/chapters/33ee7becdfde1cb5/chapter-018.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/blood-guide/blood-guide-chapters/chapter-019.html",
+              "relativePath": "chapter-019.html",
+              "sha256": "40804f90f3d2e773f9c8c75c68bf4bb88396add9f6a6b0fd2cbadadbf8f36486",
+              "size": 3659,
+              "pathname": "books/blood-guide/chapters/33ee7becdfde1cb5/chapter-019.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blood-guide/chapters/33ee7becdfde1cb5/chapter-019.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/blood-guide/blood-guide-chapters/index.html",
+              "relativePath": "index.html",
+              "sha256": "70deb24ca5643d3a8bd317e99c23a8b95166a344d98d8fd41a11440db1d49230",
+              "size": 18587,
+              "pathname": "books/blood-guide/chapters/33ee7becdfde1cb5/index.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blood-guide/chapters/33ee7becdfde1cb5/index.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/blood-guide/blood-guide-chapters/sitemap.json",
+              "relativePath": "sitemap.json",
+              "sha256": "1eaa358dd89a84b0d3598a0f04cb8e75bc888b8a560f9993239fe9735c36d514",
+              "size": 16768,
+              "pathname": "books/blood-guide/chapters/33ee7becdfde1cb5/sitemap.json",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blood-guide/chapters/33ee7becdfde1cb5/sitemap.json",
+              "skipped": false
+            }
+          ]
+        }
+      }
     }
   },
   "objects": {
@@ -41532,6 +41791,31 @@
       "pathname": "books/leanox/html/9f440cbf3f4a4199-leanox.html",
       "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/html/9f440cbf3f4a4199-leanox.html",
       "size": 67266
+    },
+    "414b7cbf6cbe6a606bbb4cb109145ca642f9adcbc32f1410d700992d0e5fdded:4010891": {
+      "pathname": "books/blood-guide/pdf/414b7cbf6cbe6a60-blood-guide.pdf",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blood-guide/pdf/414b7cbf6cbe6a60-blood-guide.pdf",
+      "size": 4010891
+    },
+    "b632a1827f21d59518f94bc374bda12b1d20549cc6cb6ac2190e637bf031b3ef:2531715": {
+      "pathname": "books/blood-guide/epub/b632a1827f21d595-blood-guide.epub",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blood-guide/epub/b632a1827f21d595-blood-guide.epub",
+      "size": 2531715
+    },
+    "cce009269bfee93a7cdfdec168caec2ef0aef1a0f6e49cfd49023d37f8667565:182577": {
+      "pathname": "books/blood-guide/html/cce009269bfee93a-blood-guide.html",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blood-guide/html/cce009269bfee93a-blood-guide.html",
+      "size": 182577
+    },
+    "3b7ec12bbc250a3686bbd3f958b883d1be8f746b8bd726747971f1aa33cb6b87:2451230": {
+      "pathname": "books/blood-guide/cover/3b7ec12bbc250a36-blood-guide-cover.png",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blood-guide/cover/3b7ec12bbc250a36-blood-guide-cover.png",
+      "size": 2451230
+    },
+    "9a97c6bb670d4ae78ce496ccf82e3e916ff54672a518420d4afd00d7b6f04d68:2506472": {
+      "pathname": "books/blood-guide/headboard/9a97c6bb670d4ae7-blood-guide-headboard.png",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blood-guide/headboard/9a97c6bb670d4ae7-blood-guide-headboard.png",
+      "size": 2506472
     }
   },
   "chapterPackages": {
@@ -127658,6 +127942,210 @@
           "size": 7516,
           "pathname": "books/leanox/chapters/9f49c6dcc8cb5439/sitemap.json",
           "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/chapters/9f49c6dcc8cb5439/sitemap.json",
+          "skipped": false
+        }
+      ]
+    },
+    "33ee7becdfde1cb51eb56668178905c02accc235b35fc8fdbd12f1f7a16c1780": {
+      "pathnamePrefix": "books/blood-guide/chapters/33ee7becdfde1cb5",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blood-guide/chapters/33ee7becdfde1cb5/index.html",
+      "files": [
+        {
+          "localPath": "book-uploads/staging/blood-guide/blood-guide-chapters/book.css",
+          "relativePath": "book.css",
+          "sha256": "639bae25c08ee14f91997367f5835d3b7ed9dafb47e1bbe02d9d46d13ed98ba5",
+          "size": 2114,
+          "pathname": "books/blood-guide/chapters/33ee7becdfde1cb5/book.css",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blood-guide/chapters/33ee7becdfde1cb5/book.css",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/blood-guide/blood-guide-chapters/chapter-001.html",
+          "relativePath": "chapter-001.html",
+          "sha256": "30bfa2f29bb6a426b85af1a29827dc88b3a728f8335bc57ed71ad0b88842f99b",
+          "size": 8618,
+          "pathname": "books/blood-guide/chapters/33ee7becdfde1cb5/chapter-001.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blood-guide/chapters/33ee7becdfde1cb5/chapter-001.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/blood-guide/blood-guide-chapters/chapter-002.html",
+          "relativePath": "chapter-002.html",
+          "sha256": "5e64245b66fb88f7262142a6bee68fbc79981d6bf74d424885487ac920b9cdf4",
+          "size": 5061,
+          "pathname": "books/blood-guide/chapters/33ee7becdfde1cb5/chapter-002.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blood-guide/chapters/33ee7becdfde1cb5/chapter-002.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/blood-guide/blood-guide-chapters/chapter-003.html",
+          "relativePath": "chapter-003.html",
+          "sha256": "8860af391809ba502ce8a6433c2e46cdc1a17d12b4773b431d187bd8ddbc9aaa",
+          "size": 8433,
+          "pathname": "books/blood-guide/chapters/33ee7becdfde1cb5/chapter-003.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blood-guide/chapters/33ee7becdfde1cb5/chapter-003.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/blood-guide/blood-guide-chapters/chapter-004.html",
+          "relativePath": "chapter-004.html",
+          "sha256": "ecda7c401275689963f9376bd168537094b286a366d74685b19c32f9c7494f02",
+          "size": 16533,
+          "pathname": "books/blood-guide/chapters/33ee7becdfde1cb5/chapter-004.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blood-guide/chapters/33ee7becdfde1cb5/chapter-004.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/blood-guide/blood-guide-chapters/chapter-005.html",
+          "relativePath": "chapter-005.html",
+          "sha256": "327031aff88750410d03bc8a2c118331fa499434f0286893800671ce9674a21c",
+          "size": 9147,
+          "pathname": "books/blood-guide/chapters/33ee7becdfde1cb5/chapter-005.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blood-guide/chapters/33ee7becdfde1cb5/chapter-005.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/blood-guide/blood-guide-chapters/chapter-006.html",
+          "relativePath": "chapter-006.html",
+          "sha256": "268b5f50222fc5331969863e432c18e5dc0cd0a5d7e05ab5ee6573614e9bff26",
+          "size": 18079,
+          "pathname": "books/blood-guide/chapters/33ee7becdfde1cb5/chapter-006.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blood-guide/chapters/33ee7becdfde1cb5/chapter-006.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/blood-guide/blood-guide-chapters/chapter-007.html",
+          "relativePath": "chapter-007.html",
+          "sha256": "091eff7e6db8bb557fd1a79bfb0bf0f4e5563ed63ec7f77cb11c725537b38fb9",
+          "size": 9299,
+          "pathname": "books/blood-guide/chapters/33ee7becdfde1cb5/chapter-007.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blood-guide/chapters/33ee7becdfde1cb5/chapter-007.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/blood-guide/blood-guide-chapters/chapter-008.html",
+          "relativePath": "chapter-008.html",
+          "sha256": "83103e6780b49a1977e6ac0f4abc719bff66e4ff0f0978925436582597cedfaa",
+          "size": 23569,
+          "pathname": "books/blood-guide/chapters/33ee7becdfde1cb5/chapter-008.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blood-guide/chapters/33ee7becdfde1cb5/chapter-008.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/blood-guide/blood-guide-chapters/chapter-009.html",
+          "relativePath": "chapter-009.html",
+          "sha256": "013e67adb66bad3c7028b6e4a185001a3bcb1acffcdcc698096f411c84616464",
+          "size": 9367,
+          "pathname": "books/blood-guide/chapters/33ee7becdfde1cb5/chapter-009.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blood-guide/chapters/33ee7becdfde1cb5/chapter-009.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/blood-guide/blood-guide-chapters/chapter-010.html",
+          "relativePath": "chapter-010.html",
+          "sha256": "1575a122bc7cf3c89b7467f966c03f90f22afe8d2ac87e8b49061a28335e6685",
+          "size": 14140,
+          "pathname": "books/blood-guide/chapters/33ee7becdfde1cb5/chapter-010.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blood-guide/chapters/33ee7becdfde1cb5/chapter-010.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/blood-guide/blood-guide-chapters/chapter-011.html",
+          "relativePath": "chapter-011.html",
+          "sha256": "e064016cbb032bb7cf247ec6bb00a031b7aafc38c67037dbd62d389a8195b141",
+          "size": 20058,
+          "pathname": "books/blood-guide/chapters/33ee7becdfde1cb5/chapter-011.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blood-guide/chapters/33ee7becdfde1cb5/chapter-011.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/blood-guide/blood-guide-chapters/chapter-012.html",
+          "relativePath": "chapter-012.html",
+          "sha256": "63b7c217961ba2aa669aee9abd8823c408921f58473d0447d2a0f6e1e2beeef4",
+          "size": 15442,
+          "pathname": "books/blood-guide/chapters/33ee7becdfde1cb5/chapter-012.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blood-guide/chapters/33ee7becdfde1cb5/chapter-012.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/blood-guide/blood-guide-chapters/chapter-013.html",
+          "relativePath": "chapter-013.html",
+          "sha256": "c9665ac583280c56fe9e13ebc2df93b864d3905c8e5c245d28d5df05bcbe4ed7",
+          "size": 16230,
+          "pathname": "books/blood-guide/chapters/33ee7becdfde1cb5/chapter-013.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blood-guide/chapters/33ee7becdfde1cb5/chapter-013.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/blood-guide/blood-guide-chapters/chapter-014.html",
+          "relativePath": "chapter-014.html",
+          "sha256": "55785f3da57f3a6484e0d32a11e77bf21f4046c037173af5d987e0993d100f5b",
+          "size": 15079,
+          "pathname": "books/blood-guide/chapters/33ee7becdfde1cb5/chapter-014.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blood-guide/chapters/33ee7becdfde1cb5/chapter-014.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/blood-guide/blood-guide-chapters/chapter-015.html",
+          "relativePath": "chapter-015.html",
+          "sha256": "cc7ba09fdaba62e8c1361e1b1449e7b9f2d20bca26e3324207a97f95a6bbc7a0",
+          "size": 12626,
+          "pathname": "books/blood-guide/chapters/33ee7becdfde1cb5/chapter-015.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blood-guide/chapters/33ee7becdfde1cb5/chapter-015.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/blood-guide/blood-guide-chapters/chapter-016.html",
+          "relativePath": "chapter-016.html",
+          "sha256": "55624073788ad08f318b287fbd44ac964f119b3d5de22fb52bd5ed006dbc9627",
+          "size": 10012,
+          "pathname": "books/blood-guide/chapters/33ee7becdfde1cb5/chapter-016.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blood-guide/chapters/33ee7becdfde1cb5/chapter-016.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/blood-guide/blood-guide-chapters/chapter-017.html",
+          "relativePath": "chapter-017.html",
+          "sha256": "9f7290bd36e7db768e66c418a5cead054bc63704e160db96fb3e437da9a299f2",
+          "size": 15778,
+          "pathname": "books/blood-guide/chapters/33ee7becdfde1cb5/chapter-017.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blood-guide/chapters/33ee7becdfde1cb5/chapter-017.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/blood-guide/blood-guide-chapters/chapter-018.html",
+          "relativePath": "chapter-018.html",
+          "sha256": "7abbe34e42317aca1850c705cf21fff542944007d8cba516e260cb94808e8236",
+          "size": 12411,
+          "pathname": "books/blood-guide/chapters/33ee7becdfde1cb5/chapter-018.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blood-guide/chapters/33ee7becdfde1cb5/chapter-018.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/blood-guide/blood-guide-chapters/chapter-019.html",
+          "relativePath": "chapter-019.html",
+          "sha256": "40804f90f3d2e773f9c8c75c68bf4bb88396add9f6a6b0fd2cbadadbf8f36486",
+          "size": 3659,
+          "pathname": "books/blood-guide/chapters/33ee7becdfde1cb5/chapter-019.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blood-guide/chapters/33ee7becdfde1cb5/chapter-019.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/blood-guide/blood-guide-chapters/index.html",
+          "relativePath": "index.html",
+          "sha256": "70deb24ca5643d3a8bd317e99c23a8b95166a344d98d8fd41a11440db1d49230",
+          "size": 18587,
+          "pathname": "books/blood-guide/chapters/33ee7becdfde1cb5/index.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blood-guide/chapters/33ee7becdfde1cb5/index.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/blood-guide/blood-guide-chapters/sitemap.json",
+          "relativePath": "sitemap.json",
+          "sha256": "1eaa358dd89a84b0d3598a0f04cb8e75bc888b8a560f9993239fe9735c36d514",
+          "size": 16768,
+          "pathname": "books/blood-guide/chapters/33ee7becdfde1cb5/sitemap.json",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blood-guide/chapters/33ee7becdfde1cb5/sitemap.json",
           "skipped": false
         }
       ]

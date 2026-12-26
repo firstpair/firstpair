@@ -526,5 +526,12 @@ export const deliverableBooks = [
     "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/pdf/b35cf31e4ae10cda-leanox.pdf",
     "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/epub/5aa93eccc4036e51-leanox.epub",
     "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/cover/447478f3e5671382-leanox-cover.png"
+  },
+  {
+    "slug": "blood-guide",
+    "title": "Blood Guide",
+    "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blood-guide/pdf/414b7cbf6cbe6a60-blood-guide.pdf",
+    "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blood-guide/epub/b632a1827f21d595-blood-guide.epub",
+    "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blood-guide/cover/3b7ec12bbc250a36-blood-guide-cover.png"
   }
 ]
