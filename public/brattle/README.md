@@ -1,4 +1,4 @@
-# Blood and Rattle, Side by Side
+# The Brattle Ferry
 
 Five seats remain. Three parties of three, three and two are waiting. Who gets on? Build the same boarding desk in Blood and Rattle, break a charter sale, and see which checks catch it. Includes six paired examples, two Rattle compilers and a hands-on guide to rat and the Den.
 

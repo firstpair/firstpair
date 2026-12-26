@@ -479,8 +479,8 @@ export const readerBooks = [
   },
   {
     "slug": "brattle",
-    "htmlSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/html/9e042430d8d266ac-brattle.html",
-    "htmlChaptersSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/chapters/1c771f16d5f31a8e/index.html",
-    "htmlChaptersBase": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/chapters/1c771f16d5f31a8e"
+    "htmlSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/html/1cac554ffa8221e7-brattle.html",
+    "htmlChaptersSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/chapters/16607dc4fc2a64f4/index.html",
+    "htmlChaptersBase": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/chapters/16607dc4fc2a64f4"
   }
 ]

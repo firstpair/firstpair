@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T22:25:44.331Z",
+  "updatedAt": "2026-12-26T22:43:49.576Z",
   "books": {
     "typesec": {
       "updatedAt": "2026-12-19T22:08:54.343Z",
@@ -36976,204 +36976,213 @@
       }
     },
     "brattle": {
-      "updatedAt": "2026-12-26T22:25:44.331Z",
+      "updatedAt": "2026-12-26T22:43:49.575Z",
       "dryRun": false,
       "units": {
         "pdf": {
           "kind": "pdf",
           "localPath": "book-uploads/staging/brattle/brattle.pdf",
-          "sha256": "e89b3e3edaaf38744eebe2be0a0e0e5727c9bba8904f7e3fa09ac5e59dbd9b39",
-          "size": 303047,
-          "pathname": "books/brattle/pdf/e89b3e3edaaf3874-brattle.pdf",
-          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/pdf/e89b3e3edaaf3874-brattle.pdf",
+          "sha256": "ab845aad320198c7e0d84a8cb5a6969ed62294f90834aec090f01d2e8375318a",
+          "size": 8368596,
+          "pathname": "books/brattle/pdf/ab845aad320198c7-brattle.pdf",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/pdf/ab845aad320198c7-brattle.pdf",
           "skipped": false
         },
         "epub": {
           "kind": "epub",
           "localPath": "book-uploads/staging/brattle/brattle.epub",
-          "sha256": "ae8180eed5d0d37750319625d7dba9092bf4f956872f306c9242c5586f0f3efb",
-          "size": 270792,
-          "pathname": "books/brattle/epub/ae8180eed5d0d377-brattle.epub",
-          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/epub/ae8180eed5d0d377-brattle.epub",
+          "sha256": "5fada4027257c027e614f0eefa2e7f6f39f090ad48c75bf4d5e990e1c6d8729a",
+          "size": 9643775,
+          "pathname": "books/brattle/epub/5fada4027257c027-brattle.epub",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/epub/5fada4027257c027-brattle.epub",
           "skipped": false
         },
         "html": {
           "kind": "html",
           "localPath": "book-uploads/staging/brattle/brattle.html",
-          "sha256": "9e042430d8d266accff79cbd679ed4c6cca1268dc253f2d55563166690263576",
-          "size": 103079,
-          "pathname": "books/brattle/html/9e042430d8d266ac-brattle.html",
-          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/html/9e042430d8d266ac-brattle.html",
+          "sha256": "1cac554ffa8221e723ff554a8769593bbe415e77f2d588e92bb9762c07666da1",
+          "size": 5086736,
+          "pathname": "books/brattle/html/1cac554ffa8221e7-brattle.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/html/1cac554ffa8221e7-brattle.html",
           "skipped": false
         },
         "cover": {
           "kind": "cover",
           "localPath": "book-uploads/staging/brattle/brattle-cover.png",
-          "sha256": "e25016e465620d4978ae6f190eab5c09162c09d093fc3d08031a63faa46ff4a2",
-          "size": 120903,
-          "pathname": "books/brattle/cover/e25016e465620d49-brattle-cover.png",
-          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/cover/e25016e465620d49-brattle-cover.png",
+          "sha256": "22cb685eb0433ad83f517ac9dedb1801b6ad6128d2d797df18ba87ef7936a1a8",
+          "size": 2928252,
+          "pathname": "books/brattle/cover/22cb685eb0433ad8-brattle-cover.png",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/cover/22cb685eb0433ad8-brattle-cover.png",
           "skipped": false
         },
         "headboard": {
           "kind": "headboard",
           "localPath": "book-uploads/staging/brattle/brattle-headboard.png",
-          "sha256": "df10e105c736ce430d614484fa4f35377642d1e2bc837e16ac971248eaa00836",
-          "size": 71921,
-          "pathname": "books/brattle/headboard/df10e105c736ce43-brattle-headboard.png",
-          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/headboard/df10e105c736ce43-brattle-headboard.png",
+          "sha256": "e27bd285ac4c5d3baf9c454ffe94890cc49512240bebe93827c6ebba44703e28",
+          "size": 3734068,
+          "pathname": "books/brattle/headboard/e27bd285ac4c5d3b-brattle-headboard.png",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/headboard/e27bd285ac4c5d3b-brattle-headboard.png",
           "skipped": false
         },
         "htmlChapters": {
           "kind": "htmlChapters",
           "localPath": "book-uploads/staging/brattle/brattle-chapters",
-          "sha256": "1c771f16d5f31a8edc45653b45652ff5f30ec255d8f7ba9ceb315d9b319e1331",
-          "pathnamePrefix": "books/brattle/chapters/1c771f16d5f31a8e",
-          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/chapters/1c771f16d5f31a8e/index.html",
+          "sha256": "16607dc4fc2a64f4f67d01966e9c65c81d8c4476e619c51f7d4acf3779f12679",
+          "pathnamePrefix": "books/brattle/chapters/16607dc4fc2a64f4",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/chapters/16607dc4fc2a64f4/index.html",
           "skipped": false,
           "files": [
             {
               "localPath": "book-uploads/staging/brattle/brattle-chapters/book.css",
               "relativePath": "book.css",
-              "sha256": "56408677fca38de7101eb24cf234b4ef96c1a03a7e934823606d050fc4247b65",
-              "size": 2131,
-              "pathname": "books/brattle/chapters/1c771f16d5f31a8e/book.css",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/chapters/1c771f16d5f31a8e/book.css",
+              "sha256": "b8b761436d1d8ff633a1a366387e2f6d99abc4bffdd81ec293d803995b502ef9",
+              "size": 2327,
+              "pathname": "books/brattle/chapters/16607dc4fc2a64f4/book.css",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/chapters/16607dc4fc2a64f4/book.css",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/brattle/brattle-chapters/chapter-001.html",
               "relativePath": "chapter-001.html",
-              "sha256": "0b520e3ee929caccd500bdd9bb5048d46e9bd9713373d7c8dda2e1a0d26a47f2",
-              "size": 7234,
-              "pathname": "books/brattle/chapters/1c771f16d5f31a8e/chapter-001.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/chapters/1c771f16d5f31a8e/chapter-001.html",
+              "sha256": "88bc091208afc666373601e0530f1e8c878c632d8fdab0238b10010ce5d9215d",
+              "size": 7509,
+              "pathname": "books/brattle/chapters/16607dc4fc2a64f4/chapter-001.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/chapters/16607dc4fc2a64f4/chapter-001.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/brattle/brattle-chapters/chapter-002.html",
               "relativePath": "chapter-002.html",
-              "sha256": "d4bc64ab4d0e9f5e3542af91a90a832b94d1c74a74dac8d03bd687a9eec48ecb",
-              "size": 14308,
-              "pathname": "books/brattle/chapters/1c771f16d5f31a8e/chapter-002.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/chapters/1c771f16d5f31a8e/chapter-002.html",
+              "sha256": "09782d05e84f5f6c962bfacca0d38ba333a4fa8d77f8c52e5e4fcc7a9f335e72",
+              "size": 14282,
+              "pathname": "books/brattle/chapters/16607dc4fc2a64f4/chapter-002.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/chapters/16607dc4fc2a64f4/chapter-002.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/brattle/brattle-chapters/chapter-003.html",
               "relativePath": "chapter-003.html",
-              "sha256": "8471e4e3e1700a84d46d1104262f56ef22b1081bc631eff1730d4318e8c59a89",
-              "size": 11193,
-              "pathname": "books/brattle/chapters/1c771f16d5f31a8e/chapter-003.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/chapters/1c771f16d5f31a8e/chapter-003.html",
+              "sha256": "0c2b91b9f41d8bc635877cdc4f7888c9604d1d67206dd6eb88133c2ed9481ae2",
+              "size": 11167,
+              "pathname": "books/brattle/chapters/16607dc4fc2a64f4/chapter-003.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/chapters/16607dc4fc2a64f4/chapter-003.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/brattle/brattle-chapters/chapter-004.html",
               "relativePath": "chapter-004.html",
-              "sha256": "e1e38eeb45ca6e06fc071c1ff9cf4ef833e78f3115e319592c0bae09a14966a8",
-              "size": 6589,
-              "pathname": "books/brattle/chapters/1c771f16d5f31a8e/chapter-004.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/chapters/1c771f16d5f31a8e/chapter-004.html",
+              "sha256": "3ebd15b20c82c064158c4db1f43383b6f6009874ee598d24a5fac25dc9bc07c7",
+              "size": 6563,
+              "pathname": "books/brattle/chapters/16607dc4fc2a64f4/chapter-004.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/chapters/16607dc4fc2a64f4/chapter-004.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/brattle/brattle-chapters/chapter-005.html",
               "relativePath": "chapter-005.html",
-              "sha256": "10fe539df9b73e342efc698406f8c806526b57af4c16624f7f79c89c2c872f03",
-              "size": 9447,
-              "pathname": "books/brattle/chapters/1c771f16d5f31a8e/chapter-005.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/chapters/1c771f16d5f31a8e/chapter-005.html",
+              "sha256": "e3c52154ace52c1f04be9139cda82b88521d2e7246877ab1b7eeb09439c90829",
+              "size": 9421,
+              "pathname": "books/brattle/chapters/16607dc4fc2a64f4/chapter-005.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/chapters/16607dc4fc2a64f4/chapter-005.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/brattle/brattle-chapters/chapter-006.html",
               "relativePath": "chapter-006.html",
-              "sha256": "62818dcb522d8f25244c74a8a65c9109bc447df7139c0a9f146472d96ab59dbf",
-              "size": 8159,
-              "pathname": "books/brattle/chapters/1c771f16d5f31a8e/chapter-006.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/chapters/1c771f16d5f31a8e/chapter-006.html",
+              "sha256": "35737f1c019a30b5b24de3d99e6e218acf2b55f89d0131689891ce277f34851e",
+              "size": 8133,
+              "pathname": "books/brattle/chapters/16607dc4fc2a64f4/chapter-006.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/chapters/16607dc4fc2a64f4/chapter-006.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/brattle/brattle-chapters/chapter-007.html",
               "relativePath": "chapter-007.html",
-              "sha256": "8225b1462b2368ec6970fdd783851658e4058fd671c56ea6ce7f99e92bd00aff",
-              "size": 9584,
-              "pathname": "books/brattle/chapters/1c771f16d5f31a8e/chapter-007.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/chapters/1c771f16d5f31a8e/chapter-007.html",
+              "sha256": "63f28c48d3b42787e50e519995d47caa42300a46b437a46396be985606e61c80",
+              "size": 9558,
+              "pathname": "books/brattle/chapters/16607dc4fc2a64f4/chapter-007.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/chapters/16607dc4fc2a64f4/chapter-007.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/brattle/brattle-chapters/chapter-008.html",
               "relativePath": "chapter-008.html",
-              "sha256": "144bccbcf33696a10d5537d0d3d8e2a743e806d83152756a097609114d638241",
-              "size": 9277,
-              "pathname": "books/brattle/chapters/1c771f16d5f31a8e/chapter-008.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/chapters/1c771f16d5f31a8e/chapter-008.html",
+              "sha256": "8312897c014edd2a63ecca56210458647cb794c0a2ea6e66002db087b1e7730c",
+              "size": 9251,
+              "pathname": "books/brattle/chapters/16607dc4fc2a64f4/chapter-008.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/chapters/16607dc4fc2a64f4/chapter-008.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/brattle/brattle-chapters/chapter-009.html",
               "relativePath": "chapter-009.html",
-              "sha256": "098d4574f7dc45e90f20732e6a7007aaa7cc93cb127c941ed51c24da5432da8e",
-              "size": 13197,
-              "pathname": "books/brattle/chapters/1c771f16d5f31a8e/chapter-009.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/chapters/1c771f16d5f31a8e/chapter-009.html",
+              "sha256": "74d7a571252e94ef1d2c1e9b206f40d5e6144f0b551b53a4bc72edef4d1ebe1c",
+              "size": 13171,
+              "pathname": "books/brattle/chapters/16607dc4fc2a64f4/chapter-009.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/chapters/16607dc4fc2a64f4/chapter-009.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/brattle/brattle-chapters/chapter-010.html",
               "relativePath": "chapter-010.html",
-              "sha256": "921b17a9d8639bce1a5a37151748407ae2a04b4dd3e20af909983813d99d7e57",
-              "size": 16730,
-              "pathname": "books/brattle/chapters/1c771f16d5f31a8e/chapter-010.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/chapters/1c771f16d5f31a8e/chapter-010.html",
+              "sha256": "94da0cbf0dbf64993e992c65384a2a6bd69f607f20ae41a838002fff656b1bbc",
+              "size": 16986,
+              "pathname": "books/brattle/chapters/16607dc4fc2a64f4/chapter-010.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/chapters/16607dc4fc2a64f4/chapter-010.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/brattle/brattle-chapters/chapter-011.html",
               "relativePath": "chapter-011.html",
-              "sha256": "873ae7ecdec8abc270bf4aadfd7b98164226917af2ff480ffa8597430d1aace6",
-              "size": 18062,
-              "pathname": "books/brattle/chapters/1c771f16d5f31a8e/chapter-011.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/chapters/1c771f16d5f31a8e/chapter-011.html",
+              "sha256": "069b6d5c6326b66f3a0b1b53060a520ed73fee8b0cb8c29fe78009710186c615",
+              "size": 21704,
+              "pathname": "books/brattle/chapters/16607dc4fc2a64f4/chapter-011.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/chapters/16607dc4fc2a64f4/chapter-011.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/brattle/brattle-chapters/chapter-012.html",
               "relativePath": "chapter-012.html",
-              "sha256": "2d8c3aa1e788c698088f48dd623a8c8d25d91493f9dcf305234fec163d1b3b7e",
-              "size": 7933,
-              "pathname": "books/brattle/chapters/1c771f16d5f31a8e/chapter-012.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/chapters/1c771f16d5f31a8e/chapter-012.html",
+              "sha256": "c03847473437ebd54ec3c1841e9fc7408da243459bb9ee8f7ae3a0c11603540d",
+              "size": 7907,
+              "pathname": "books/brattle/chapters/16607dc4fc2a64f4/chapter-012.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/chapters/16607dc4fc2a64f4/chapter-012.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/brattle/brattle-chapters/chapter-013.html",
               "relativePath": "chapter-013.html",
-              "sha256": "69680bc48c5ae20fc95f4968f712afe125dc3f1f17442eafe85ea3fbd234f8d9",
-              "size": 8421,
-              "pathname": "books/brattle/chapters/1c771f16d5f31a8e/chapter-013.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/chapters/1c771f16d5f31a8e/chapter-013.html",
+              "sha256": "01a9e5ad62a619b38aa1ae5bfe7b9754c865518b9e0a4a1e909ef06dcb84f3dc",
+              "size": 8748,
+              "pathname": "books/brattle/chapters/16607dc4fc2a64f4/chapter-013.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/chapters/16607dc4fc2a64f4/chapter-013.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/brattle/brattle-chapters/cover/headboard.png",
+              "relativePath": "cover/headboard.png",
+              "sha256": "e27bd285ac4c5d3baf9c454ffe94890cc49512240bebe93827c6ebba44703e28",
+              "size": 3734068,
+              "pathname": "books/brattle/chapters/16607dc4fc2a64f4/cover/headboard.png",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/chapters/16607dc4fc2a64f4/cover/headboard.png",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/brattle/brattle-chapters/index.html",
               "relativePath": "index.html",
-              "sha256": "1bcf227ed4fe8f86cb898ae6bb737fb882686c019e3cf04c728713d10007811d",
-              "size": 9537,
-              "pathname": "books/brattle/chapters/1c771f16d5f31a8e/index.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/chapters/1c771f16d5f31a8e/index.html",
+              "sha256": "6571cc6afa818be91a8614e1538d2fa2644c80837178a5ba284216a87d282240",
+              "size": 9611,
+              "pathname": "books/brattle/chapters/16607dc4fc2a64f4/index.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/chapters/16607dc4fc2a64f4/index.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/brattle/brattle-chapters/sitemap.json",
               "relativePath": "sitemap.json",
-              "sha256": "666ce393448b68c9b60816fdb49d74bb907bb3032ed4a59788d6e23ae356a4b6",
-              "size": 9701,
-              "pathname": "books/brattle/chapters/1c771f16d5f31a8e/sitemap.json",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/chapters/1c771f16d5f31a8e/sitemap.json",
+              "sha256": "fa32c3fe9837a36285f4dc1be83291fe9139000898e8e3d0f492f91210087402",
+              "size": 9848,
+              "pathname": "books/brattle/chapters/16607dc4fc2a64f4/sitemap.json",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/chapters/16607dc4fc2a64f4/sitemap.json",
               "skipped": false
             }
           ]
@@ -42056,6 +42065,31 @@
       "pathname": "books/brattle/headboard/df10e105c736ce43-brattle-headboard.png",
       "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/headboard/df10e105c736ce43-brattle-headboard.png",
       "size": 71921
+    },
+    "ab845aad320198c7e0d84a8cb5a6969ed62294f90834aec090f01d2e8375318a:8368596": {
+      "pathname": "books/brattle/pdf/ab845aad320198c7-brattle.pdf",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/pdf/ab845aad320198c7-brattle.pdf",
+      "size": 8368596
+    },
+    "5fada4027257c027e614f0eefa2e7f6f39f090ad48c75bf4d5e990e1c6d8729a:9643775": {
+      "pathname": "books/brattle/epub/5fada4027257c027-brattle.epub",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/epub/5fada4027257c027-brattle.epub",
+      "size": 9643775
+    },
+    "1cac554ffa8221e723ff554a8769593bbe415e77f2d588e92bb9762c07666da1:5086736": {
+      "pathname": "books/brattle/html/1cac554ffa8221e7-brattle.html",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/html/1cac554ffa8221e7-brattle.html",
+      "size": 5086736
+    },
+    "22cb685eb0433ad83f517ac9dedb1801b6ad6128d2d797df18ba87ef7936a1a8:2928252": {
+      "pathname": "books/brattle/cover/22cb685eb0433ad8-brattle-cover.png",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/cover/22cb685eb0433ad8-brattle-cover.png",
+      "size": 2928252
+    },
+    "e27bd285ac4c5d3baf9c454ffe94890cc49512240bebe93827c6ebba44703e28:3734068": {
+      "pathname": "books/brattle/headboard/e27bd285ac4c5d3b-brattle-headboard.png",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/headboard/e27bd285ac4c5d3b-brattle-headboard.png",
+      "size": 3734068
     }
   },
   "chapterPackages": {
@@ -128536,6 +128570,165 @@
           "size": 9701,
           "pathname": "books/brattle/chapters/1c771f16d5f31a8e/sitemap.json",
           "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/chapters/1c771f16d5f31a8e/sitemap.json",
+          "skipped": false
+        }
+      ]
+    },
+    "16607dc4fc2a64f4f67d01966e9c65c81d8c4476e619c51f7d4acf3779f12679": {
+      "pathnamePrefix": "books/brattle/chapters/16607dc4fc2a64f4",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/chapters/16607dc4fc2a64f4/index.html",
+      "files": [
+        {
+          "localPath": "book-uploads/staging/brattle/brattle-chapters/book.css",
+          "relativePath": "book.css",
+          "sha256": "b8b761436d1d8ff633a1a366387e2f6d99abc4bffdd81ec293d803995b502ef9",
+          "size": 2327,
+          "pathname": "books/brattle/chapters/16607dc4fc2a64f4/book.css",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/chapters/16607dc4fc2a64f4/book.css",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/brattle/brattle-chapters/chapter-001.html",
+          "relativePath": "chapter-001.html",
+          "sha256": "88bc091208afc666373601e0530f1e8c878c632d8fdab0238b10010ce5d9215d",
+          "size": 7509,
+          "pathname": "books/brattle/chapters/16607dc4fc2a64f4/chapter-001.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/chapters/16607dc4fc2a64f4/chapter-001.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/brattle/brattle-chapters/chapter-002.html",
+          "relativePath": "chapter-002.html",
+          "sha256": "09782d05e84f5f6c962bfacca0d38ba333a4fa8d77f8c52e5e4fcc7a9f335e72",
+          "size": 14282,
+          "pathname": "books/brattle/chapters/16607dc4fc2a64f4/chapter-002.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/chapters/16607dc4fc2a64f4/chapter-002.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/brattle/brattle-chapters/chapter-003.html",
+          "relativePath": "chapter-003.html",
+          "sha256": "0c2b91b9f41d8bc635877cdc4f7888c9604d1d67206dd6eb88133c2ed9481ae2",
+          "size": 11167,
+          "pathname": "books/brattle/chapters/16607dc4fc2a64f4/chapter-003.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/chapters/16607dc4fc2a64f4/chapter-003.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/brattle/brattle-chapters/chapter-004.html",
+          "relativePath": "chapter-004.html",
+          "sha256": "3ebd15b20c82c064158c4db1f43383b6f6009874ee598d24a5fac25dc9bc07c7",
+          "size": 6563,
+          "pathname": "books/brattle/chapters/16607dc4fc2a64f4/chapter-004.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/chapters/16607dc4fc2a64f4/chapter-004.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/brattle/brattle-chapters/chapter-005.html",
+          "relativePath": "chapter-005.html",
+          "sha256": "e3c52154ace52c1f04be9139cda82b88521d2e7246877ab1b7eeb09439c90829",
+          "size": 9421,
+          "pathname": "books/brattle/chapters/16607dc4fc2a64f4/chapter-005.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/chapters/16607dc4fc2a64f4/chapter-005.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/brattle/brattle-chapters/chapter-006.html",
+          "relativePath": "chapter-006.html",
+          "sha256": "35737f1c019a30b5b24de3d99e6e218acf2b55f89d0131689891ce277f34851e",
+          "size": 8133,
+          "pathname": "books/brattle/chapters/16607dc4fc2a64f4/chapter-006.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/chapters/16607dc4fc2a64f4/chapter-006.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/brattle/brattle-chapters/chapter-007.html",
+          "relativePath": "chapter-007.html",
+          "sha256": "63f28c48d3b42787e50e519995d47caa42300a46b437a46396be985606e61c80",
+          "size": 9558,
+          "pathname": "books/brattle/chapters/16607dc4fc2a64f4/chapter-007.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/chapters/16607dc4fc2a64f4/chapter-007.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/brattle/brattle-chapters/chapter-008.html",
+          "relativePath": "chapter-008.html",
+          "sha256": "8312897c014edd2a63ecca56210458647cb794c0a2ea6e66002db087b1e7730c",
+          "size": 9251,
+          "pathname": "books/brattle/chapters/16607dc4fc2a64f4/chapter-008.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/chapters/16607dc4fc2a64f4/chapter-008.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/brattle/brattle-chapters/chapter-009.html",
+          "relativePath": "chapter-009.html",
+          "sha256": "74d7a571252e94ef1d2c1e9b206f40d5e6144f0b551b53a4bc72edef4d1ebe1c",
+          "size": 13171,
+          "pathname": "books/brattle/chapters/16607dc4fc2a64f4/chapter-009.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/chapters/16607dc4fc2a64f4/chapter-009.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/brattle/brattle-chapters/chapter-010.html",
+          "relativePath": "chapter-010.html",
+          "sha256": "94da0cbf0dbf64993e992c65384a2a6bd69f607f20ae41a838002fff656b1bbc",
+          "size": 16986,
+          "pathname": "books/brattle/chapters/16607dc4fc2a64f4/chapter-010.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/chapters/16607dc4fc2a64f4/chapter-010.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/brattle/brattle-chapters/chapter-011.html",
+          "relativePath": "chapter-011.html",
+          "sha256": "069b6d5c6326b66f3a0b1b53060a520ed73fee8b0cb8c29fe78009710186c615",
+          "size": 21704,
+          "pathname": "books/brattle/chapters/16607dc4fc2a64f4/chapter-011.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/chapters/16607dc4fc2a64f4/chapter-011.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/brattle/brattle-chapters/chapter-012.html",
+          "relativePath": "chapter-012.html",
+          "sha256": "c03847473437ebd54ec3c1841e9fc7408da243459bb9ee8f7ae3a0c11603540d",
+          "size": 7907,
+          "pathname": "books/brattle/chapters/16607dc4fc2a64f4/chapter-012.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/chapters/16607dc4fc2a64f4/chapter-012.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/brattle/brattle-chapters/chapter-013.html",
+          "relativePath": "chapter-013.html",
+          "sha256": "01a9e5ad62a619b38aa1ae5bfe7b9754c865518b9e0a4a1e909ef06dcb84f3dc",
+          "size": 8748,
+          "pathname": "books/brattle/chapters/16607dc4fc2a64f4/chapter-013.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/chapters/16607dc4fc2a64f4/chapter-013.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/brattle/brattle-chapters/cover/headboard.png",
+          "relativePath": "cover/headboard.png",
+          "sha256": "e27bd285ac4c5d3baf9c454ffe94890cc49512240bebe93827c6ebba44703e28",
+          "size": 3734068,
+          "pathname": "books/brattle/chapters/16607dc4fc2a64f4/cover/headboard.png",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/chapters/16607dc4fc2a64f4/cover/headboard.png",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/brattle/brattle-chapters/index.html",
+          "relativePath": "index.html",
+          "sha256": "6571cc6afa818be91a8614e1538d2fa2644c80837178a5ba284216a87d282240",
+          "size": 9611,
+          "pathname": "books/brattle/chapters/16607dc4fc2a64f4/index.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/chapters/16607dc4fc2a64f4/index.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/brattle/brattle-chapters/sitemap.json",
+          "relativePath": "sitemap.json",
+          "sha256": "fa32c3fe9837a36285f4dc1be83291fe9139000898e8e3d0f492f91210087402",
+          "size": 9848,
+          "pathname": "books/brattle/chapters/16607dc4fc2a64f4/sitemap.json",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/chapters/16607dc4fc2a64f4/sitemap.json",
           "skipped": false
         }
       ]

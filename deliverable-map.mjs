@@ -536,9 +536,9 @@ export const deliverableBooks = [
   },
   {
     "slug": "brattle",
-    "title": "Blood and Rattle, Side by Side",
-    "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/pdf/e89b3e3edaaf3874-brattle.pdf",
-    "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/epub/ae8180eed5d0d377-brattle.epub",
-    "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/cover/e25016e465620d49-brattle-cover.png"
+    "title": "The Brattle Ferry",
+    "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/pdf/ab845aad320198c7-brattle.pdf",
+    "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/epub/5fada4027257c027-brattle.epub",
+    "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/cover/22cb685eb0433ad8-brattle-cover.png"
   }
 ]
