@@ -530,8 +530,8 @@ export const deliverableBooks = [
   {
     "slug": "blood-guide",
     "title": "Blood Guide",
-    "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blood-guide/pdf/414b7cbf6cbe6a60-blood-guide.pdf",
-    "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blood-guide/epub/b632a1827f21d595-blood-guide.epub",
+    "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blood-guide/pdf/db19ec05e97a4ec5-blood-guide.pdf",
+    "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blood-guide/epub/6598a239727f415a-blood-guide.epub",
     "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blood-guide/cover/3b7ec12bbc250a36-blood-guide-cover.png"
   }
 ]

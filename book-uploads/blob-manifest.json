@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T20:13:30.675Z",
+  "updatedAt": "2026-12-26T20:41:54.288Z",
   "books": {
     "typesec": {
       "updatedAt": "2026-12-19T22:08:54.343Z",
@@ -36717,25 +36717,25 @@
       }
     },
     "blood-guide": {
-      "updatedAt": "2026-12-26T20:13:30.675Z",
+      "updatedAt": "2026-12-26T20:41:54.287Z",
       "dryRun": false,
       "units": {
         "pdf": {
           "kind": "pdf",
           "localPath": "book-uploads/staging/blood-guide/blood-guide.pdf",
-          "sha256": "414b7cbf6cbe6a606bbb4cb109145ca642f9adcbc32f1410d700992d0e5fdded",
-          "size": 4010891,
-          "pathname": "books/blood-guide/pdf/414b7cbf6cbe6a60-blood-guide.pdf",
-          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blood-guide/pdf/414b7cbf6cbe6a60-blood-guide.pdf",
+          "sha256": "db19ec05e97a4ec59ef08ff496af96c83f402c16dd0c6f7cb48d0f2306680483",
+          "size": 4011215,
+          "pathname": "books/blood-guide/pdf/db19ec05e97a4ec5-blood-guide.pdf",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blood-guide/pdf/db19ec05e97a4ec5-blood-guide.pdf",
           "skipped": false
         },
         "epub": {
           "kind": "epub",
           "localPath": "book-uploads/staging/blood-guide/blood-guide.epub",
-          "sha256": "b632a1827f21d59518f94bc374bda12b1d20549cc6cb6ac2190e637bf031b3ef",
-          "size": 2531715,
-          "pathname": "books/blood-guide/epub/b632a1827f21d595-blood-guide.epub",
-          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blood-guide/epub/b632a1827f21d595-blood-guide.epub",
+          "sha256": "6598a239727f415ad8bbb14ab9f6482d8f0d72d981a15fc29f48edd1dd65dc48",
+          "size": 2531712,
+          "pathname": "books/blood-guide/epub/6598a239727f415a-blood-guide.epub",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blood-guide/epub/6598a239727f415a-blood-guide.epub",
           "skipped": false
         },
         "html": {
@@ -36745,7 +36745,7 @@
           "size": 182577,
           "pathname": "books/blood-guide/html/cce009269bfee93a-blood-guide.html",
           "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blood-guide/html/cce009269bfee93a-blood-guide.html",
-          "skipped": false
+          "skipped": true
         },
         "cover": {
           "kind": "cover",
@@ -36754,7 +36754,7 @@
           "size": 2451230,
           "pathname": "books/blood-guide/cover/3b7ec12bbc250a36-blood-guide-cover.png",
           "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blood-guide/cover/3b7ec12bbc250a36-blood-guide-cover.png",
-          "skipped": false
+          "skipped": true
         },
         "headboard": {
           "kind": "headboard",
@@ -36763,7 +36763,7 @@
           "size": 2506472,
           "pathname": "books/blood-guide/headboard/9a97c6bb670d4ae7-blood-guide-headboard.png",
           "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blood-guide/headboard/9a97c6bb670d4ae7-blood-guide-headboard.png",
-          "skipped": false
+          "skipped": true
         },
         "htmlChapters": {
           "kind": "htmlChapters",
@@ -36771,7 +36771,7 @@
           "sha256": "33ee7becdfde1cb51eb56668178905c02accc235b35fc8fdbd12f1f7a16c1780",
           "pathnamePrefix": "books/blood-guide/chapters/33ee7becdfde1cb5",
           "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blood-guide/chapters/33ee7becdfde1cb5/index.html",
-          "skipped": false,
+          "skipped": true,
           "files": [
             {
               "localPath": "book-uploads/staging/blood-guide/blood-guide-chapters/book.css",
@@ -41816,6 +41816,16 @@
       "pathname": "books/blood-guide/headboard/9a97c6bb670d4ae7-blood-guide-headboard.png",
       "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blood-guide/headboard/9a97c6bb670d4ae7-blood-guide-headboard.png",
       "size": 2506472
+    },
+    "db19ec05e97a4ec59ef08ff496af96c83f402c16dd0c6f7cb48d0f2306680483:4011215": {
+      "pathname": "books/blood-guide/pdf/db19ec05e97a4ec5-blood-guide.pdf",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blood-guide/pdf/db19ec05e97a4ec5-blood-guide.pdf",
+      "size": 4011215
+    },
+    "6598a239727f415ad8bbb14ab9f6482d8f0d72d981a15fc29f48edd1dd65dc48:2531712": {
+      "pathname": "books/blood-guide/epub/6598a239727f415a-blood-guide.epub",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blood-guide/epub/6598a239727f415a-blood-guide.epub",
+      "size": 2531712
     }
   },
   "chapterPackages": {
