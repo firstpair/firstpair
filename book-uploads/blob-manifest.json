@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T23:31:13.836Z",
+  "updatedAt": "2026-12-27T23:31:57.809Z",
   "books": {
     "typesec": {
       "updatedAt": "2026-12-19T22:08:54.343Z",
@@ -38246,7 +38246,7 @@
       }
     },
     "orleans": {
-      "updatedAt": "2026-12-27T23:31:13.834Z",
+      "updatedAt": "2026-12-27T23:31:57.757Z",
       "dryRun": false,
       "units": {
         "pdf": {
@@ -38256,7 +38256,7 @@
           "size": 4386407,
           "pathname": "books/orleans/pdf/7c4a49618299750b-orleans.pdf",
           "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/pdf/7c4a49618299750b-orleans.pdf",
-          "skipped": false
+          "skipped": true
         },
         "epub": {
           "kind": "epub",
@@ -38265,7 +38265,7 @@
           "size": 3066101,
           "pathname": "books/orleans/epub/ca2c21b5c334ccd3-orleans.epub",
           "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/epub/ca2c21b5c334ccd3-orleans.epub",
-          "skipped": false
+          "skipped": true
         },
         "html": {
           "kind": "html",
@@ -38274,7 +38274,7 @@
           "size": 4843811,
           "pathname": "books/orleans/html/d4d02048144ffea0-orleans.html",
           "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/html/d4d02048144ffea0-orleans.html",
-          "skipped": false
+          "skipped": true
         },
         "tutorial": {
           "kind": "tutorial",
@@ -38283,7 +38283,7 @@
           "size": 3870462,
           "pathname": "books/orleans/tutorial/b479cc0b31462323-orleans-lab.html",
           "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/tutorial/b479cc0b31462323-orleans-lab.html",
-          "skipped": false
+          "skipped": true
         },
         "cover": {
           "kind": "cover",
@@ -38292,7 +38292,7 @@
           "size": 2434485,
           "pathname": "books/orleans/cover/ddee4c4edf7ce5de-orleans-cover.png",
           "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/cover/ddee4c4edf7ce5de-orleans-cover.png",
-          "skipped": false
+          "skipped": true
         },
         "headboard": {
           "kind": "headboard",
@@ -38301,7 +38301,7 @@
           "size": 2835943,
           "pathname": "books/orleans/headboard/fb7e2ea7725b39cb-orleans-headboard.png",
           "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/headboard/fb7e2ea7725b39cb-orleans-headboard.png",
-          "skipped": false
+          "skipped": true
         },
         "htmlChapters": {
           "kind": "htmlChapters",
@@ -38309,7 +38309,7 @@
           "sha256": "f74efe43e46f507ea0c1099b05ce383d706411431eca9511e95720868b64aae7",
           "pathnamePrefix": "books/orleans/chapters/f74efe43e46f507e",
           "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/chapters/f74efe43e46f507e/index.html",
-          "skipped": false,
+          "skipped": true,
           "files": [
             {
               "localPath": "book-uploads/staging/orleans/orleans-chapters/book.css",
