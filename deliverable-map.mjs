@@ -554,5 +554,12 @@ export const deliverableBooks = [
     "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/pluplu/pdf/400f73ebe6d8c754-pluplu.pdf",
     "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/pluplu/epub/9c3245081f24d117-pluplu.epub",
     "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/pluplu/cover/b2d7376b4f479db3-pluplu-cover.png"
+  },
+  {
+    "slug": "blean",
+    "title": "BLean",
+    "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/pdf/041653e7f9189a01-blean.pdf",
+    "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/epub/6009a738ad7ec15a-blean.epub",
+    "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/cover/06e2159a57b72b1f-blean-cover.png"
   }
 ]

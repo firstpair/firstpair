@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T23:07:51.495Z",
+  "updatedAt": "2026-12-27T23:19:36.687Z",
   "books": {
     "typesec": {
       "updatedAt": "2026-12-19T22:08:54.343Z",
@@ -37877,6 +37877,373 @@
           ]
         }
       }
+    },
+    "blean": {
+      "updatedAt": "2026-12-27T23:19:36.687Z",
+      "dryRun": false,
+      "units": {
+        "pdf": {
+          "kind": "pdf",
+          "localPath": "book-uploads/staging/blean/blean.pdf",
+          "sha256": "041653e7f9189a01fa1ad6b55b7ca81fca4b5352e39a741c7202c584dbaeaf5f",
+          "size": 4590649,
+          "pathname": "books/blean/pdf/041653e7f9189a01-blean.pdf",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/pdf/041653e7f9189a01-blean.pdf",
+          "skipped": false
+        },
+        "epub": {
+          "kind": "epub",
+          "localPath": "book-uploads/staging/blean/blean.epub",
+          "sha256": "6009a738ad7ec15a22fab93fb2d22076380c3fd52800a5bd386a60bb04e3e162",
+          "size": 5533810,
+          "pathname": "books/blean/epub/6009a738ad7ec15a-blean.epub",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/epub/6009a738ad7ec15a-blean.epub",
+          "skipped": false
+        },
+        "html": {
+          "kind": "html",
+          "localPath": "book-uploads/staging/blean/blean.html",
+          "sha256": "e1fe5010f4484cee0653f1cc1e5638fa2c9ef1326ea6103192381de053ebf0d5",
+          "size": 1266588,
+          "pathname": "books/blean/html/e1fe5010f4484cee-blean.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/html/e1fe5010f4484cee-blean.html",
+          "skipped": false
+        },
+        "cover": {
+          "kind": "cover",
+          "localPath": "book-uploads/staging/blean/blean-cover.png",
+          "sha256": "06e2159a57b72b1f1c240351f33e39cf9e9c9ede8b595efc9a3633bd289e834d",
+          "size": 2425160,
+          "pathname": "books/blean/cover/06e2159a57b72b1f-blean-cover.png",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/cover/06e2159a57b72b1f-blean-cover.png",
+          "skipped": false
+        },
+        "headboard": {
+          "kind": "headboard",
+          "localPath": "book-uploads/staging/blean/blean-headboard.png",
+          "sha256": "6de24aef0d028ead11bd9db27d41c083e26e062d7ad23163d0f0b072180cefa0",
+          "size": 2764950,
+          "pathname": "books/blean/headboard/6de24aef0d028ead-blean-headboard.png",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/headboard/6de24aef0d028ead-blean-headboard.png",
+          "skipped": false
+        },
+        "htmlChapters": {
+          "kind": "htmlChapters",
+          "localPath": "book-uploads/staging/blean/blean-chapters",
+          "sha256": "18e9ef4fc57b6d1356976f99f17426a912c2800e9c1ed855deadc5f1a540f5ba",
+          "pathnamePrefix": "books/blean/chapters/18e9ef4fc57b6d13",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/chapters/18e9ef4fc57b6d13/index.html",
+          "skipped": false,
+          "files": [
+            {
+              "localPath": "book-uploads/staging/blean/blean-chapters/book.css",
+              "relativePath": "book.css",
+              "sha256": "5f28ca93ed39e54a50e8f8f2d7991a71f0d1ef37765a445a1c1e1125380ba7b6",
+              "size": 2673,
+              "pathname": "books/blean/chapters/18e9ef4fc57b6d13/book.css",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/chapters/18e9ef4fc57b6d13/book.css",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/blean/blean-chapters/chapter-001.html",
+              "relativePath": "chapter-001.html",
+              "sha256": "99d29017d3e9e78ac92fed234e3efbf92b6839dfba3b0406e1739c3177a06f94",
+              "size": 16928,
+              "pathname": "books/blean/chapters/18e9ef4fc57b6d13/chapter-001.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/chapters/18e9ef4fc57b6d13/chapter-001.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/blean/blean-chapters/chapter-002.html",
+              "relativePath": "chapter-002.html",
+              "sha256": "e68affd2f5b936e0084eefc3f321af138f180a5819ae44f4333ccbe3ea8426e5",
+              "size": 16733,
+              "pathname": "books/blean/chapters/18e9ef4fc57b6d13/chapter-002.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/chapters/18e9ef4fc57b6d13/chapter-002.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/blean/blean-chapters/chapter-003.html",
+              "relativePath": "chapter-003.html",
+              "sha256": "1382018b0ee272ae9eb76cac535149feeb9c01807ad1e9e4ce702daebf126e45",
+              "size": 17199,
+              "pathname": "books/blean/chapters/18e9ef4fc57b6d13/chapter-003.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/chapters/18e9ef4fc57b6d13/chapter-003.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/blean/blean-chapters/chapter-004.html",
+              "relativePath": "chapter-004.html",
+              "sha256": "9c97cb55daa18960f6a8dfdb5e827d8bfe9721dd42a33f481d8fada9ab9165a5",
+              "size": 16992,
+              "pathname": "books/blean/chapters/18e9ef4fc57b6d13/chapter-004.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/chapters/18e9ef4fc57b6d13/chapter-004.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/blean/blean-chapters/chapter-005.html",
+              "relativePath": "chapter-005.html",
+              "sha256": "b0c7040501f88ffeead3809d1cd5bcd807550c0e6169dbbb3e223c6979c3062c",
+              "size": 17095,
+              "pathname": "books/blean/chapters/18e9ef4fc57b6d13/chapter-005.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/chapters/18e9ef4fc57b6d13/chapter-005.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/blean/blean-chapters/chapter-006.html",
+              "relativePath": "chapter-006.html",
+              "sha256": "7ff5e7fc0ad0a5a4058a9194dbba0db43f79188f26642e6c4337f1b6bf9c419e",
+              "size": 19009,
+              "pathname": "books/blean/chapters/18e9ef4fc57b6d13/chapter-006.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/chapters/18e9ef4fc57b6d13/chapter-006.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/blean/blean-chapters/chapter-007.html",
+              "relativePath": "chapter-007.html",
+              "sha256": "95c779ea1dfa8c0957dc1db51b3ca99a17174518cace8501490219e217c3eae2",
+              "size": 20258,
+              "pathname": "books/blean/chapters/18e9ef4fc57b6d13/chapter-007.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/chapters/18e9ef4fc57b6d13/chapter-007.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/blean/blean-chapters/chapter-008.html",
+              "relativePath": "chapter-008.html",
+              "sha256": "1eaab4eed7ad8352e44008b6713bf2ff8692dbc4e5ddb450338d9fab910f446b",
+              "size": 14039,
+              "pathname": "books/blean/chapters/18e9ef4fc57b6d13/chapter-008.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/chapters/18e9ef4fc57b6d13/chapter-008.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/blean/blean-chapters/chapter-009.html",
+              "relativePath": "chapter-009.html",
+              "sha256": "923a5ca01ca4dbb4cfbe82fe857c37a3455fe121185d21b683c186624d1b1838",
+              "size": 16086,
+              "pathname": "books/blean/chapters/18e9ef4fc57b6d13/chapter-009.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/chapters/18e9ef4fc57b6d13/chapter-009.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/blean/blean-chapters/chapter-010.html",
+              "relativePath": "chapter-010.html",
+              "sha256": "87f0116eda3d71da6494d3f271aafc5c29b6239d3b7c27b430d46477a1ecfcc5",
+              "size": 19154,
+              "pathname": "books/blean/chapters/18e9ef4fc57b6d13/chapter-010.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/chapters/18e9ef4fc57b6d13/chapter-010.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/blean/blean-chapters/chapter-011.html",
+              "relativePath": "chapter-011.html",
+              "sha256": "b22a5dd1597ffe00f8febc80cc2575e2eb6f7325a333486c3fa31af1be531af5",
+              "size": 18158,
+              "pathname": "books/blean/chapters/18e9ef4fc57b6d13/chapter-011.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/chapters/18e9ef4fc57b6d13/chapter-011.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/blean/blean-chapters/chapter-012.html",
+              "relativePath": "chapter-012.html",
+              "sha256": "c7fe3eb410bb8d49489ec51056d53516f5719c686ee45ea45e1b6e5603b14c7f",
+              "size": 13544,
+              "pathname": "books/blean/chapters/18e9ef4fc57b6d13/chapter-012.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/chapters/18e9ef4fc57b6d13/chapter-012.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/blean/blean-chapters/chapter-013.html",
+              "relativePath": "chapter-013.html",
+              "sha256": "7e7955e497b594dcc0137a66807888ada162ba4367a9c0f17da338b5481f66d9",
+              "size": 13545,
+              "pathname": "books/blean/chapters/18e9ef4fc57b6d13/chapter-013.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/chapters/18e9ef4fc57b6d13/chapter-013.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/blean/blean-chapters/chapter-014.html",
+              "relativePath": "chapter-014.html",
+              "sha256": "613024d343b22611636bfe4290d6fbbff78010519d9715c0b02bef83e6cd8bbb",
+              "size": 16158,
+              "pathname": "books/blean/chapters/18e9ef4fc57b6d13/chapter-014.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/chapters/18e9ef4fc57b6d13/chapter-014.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/blean/blean-chapters/chapter-015.html",
+              "relativePath": "chapter-015.html",
+              "sha256": "1b025765952f4af8f979c199fae9358be226d03d7f6e15a97f71b33cb6566696",
+              "size": 14132,
+              "pathname": "books/blean/chapters/18e9ef4fc57b6d13/chapter-015.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/chapters/18e9ef4fc57b6d13/chapter-015.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/blean/blean-chapters/chapter-016.html",
+              "relativePath": "chapter-016.html",
+              "sha256": "32243a84875a7b58a2964bd44f55230a0cd9e6976c253f9d6593f8f7c2548cf6",
+              "size": 17389,
+              "pathname": "books/blean/chapters/18e9ef4fc57b6d13/chapter-016.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/chapters/18e9ef4fc57b6d13/chapter-016.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/blean/blean-chapters/chapter-017.html",
+              "relativePath": "chapter-017.html",
+              "sha256": "48e22721a59339943ab1c3ae66bd7e29b22096321f5503129424ab89c18ae072",
+              "size": 19070,
+              "pathname": "books/blean/chapters/18e9ef4fc57b6d13/chapter-017.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/chapters/18e9ef4fc57b6d13/chapter-017.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/blean/blean-chapters/chapter-018.html",
+              "relativePath": "chapter-018.html",
+              "sha256": "79aff12c108dd95668ea493b96669e830be9e40f8168b93ce1c4e9026871544a",
+              "size": 20414,
+              "pathname": "books/blean/chapters/18e9ef4fc57b6d13/chapter-018.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/chapters/18e9ef4fc57b6d13/chapter-018.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/blean/blean-chapters/chapter-019.html",
+              "relativePath": "chapter-019.html",
+              "sha256": "39ef6197d7124b5bacb074a5fd8c0c8379c900dc862c4976bcaee80e81e1e797",
+              "size": 27672,
+              "pathname": "books/blean/chapters/18e9ef4fc57b6d13/chapter-019.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/chapters/18e9ef4fc57b6d13/chapter-019.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/blean/blean-chapters/chapter-020.html",
+              "relativePath": "chapter-020.html",
+              "sha256": "88f491283672676d2a73b42b28550db9defd890392728c745948fd0a94d26e66",
+              "size": 18089,
+              "pathname": "books/blean/chapters/18e9ef4fc57b6d13/chapter-020.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/chapters/18e9ef4fc57b6d13/chapter-020.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/blean/blean-chapters/chapter-021.html",
+              "relativePath": "chapter-021.html",
+              "sha256": "1128b9848acfc75065b8b6b4c0f4c741c8ffaaae9bb264f4215179057990972c",
+              "size": 12111,
+              "pathname": "books/blean/chapters/18e9ef4fc57b6d13/chapter-021.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/chapters/18e9ef4fc57b6d13/chapter-021.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/blean/blean-chapters/chapter-022.html",
+              "relativePath": "chapter-022.html",
+              "sha256": "bb643880b50af4d05f9ba4153d38605a7424ef34686ed195d0028f09be86d796",
+              "size": 31270,
+              "pathname": "books/blean/chapters/18e9ef4fc57b6d13/chapter-022.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/chapters/18e9ef4fc57b6d13/chapter-022.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/blean/blean-chapters/chapter-023.html",
+              "relativePath": "chapter-023.html",
+              "sha256": "63670975a3ac8362e538a2c267e5f36b5baa00e526546c2d9a92ec39362b67ff",
+              "size": 14912,
+              "pathname": "books/blean/chapters/18e9ef4fc57b6d13/chapter-023.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/chapters/18e9ef4fc57b6d13/chapter-023.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/blean/blean-chapters/figures/grid.png",
+              "relativePath": "figures/grid.png",
+              "sha256": "814d6a4b2ed6aa393d58fe99e05a0ec35b6168a6a6fbbd2ac9156eb90a32269f",
+              "size": 128558,
+              "pathname": "books/blean/chapters/18e9ef4fc57b6d13/figures/grid.png",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/chapters/18e9ef4fc57b6d13/figures/grid.png",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/blean/blean-chapters/figures/levels.png",
+              "relativePath": "figures/levels.png",
+              "sha256": "70b213254dfef34dbf11cb165e4709e21c13e0d2929e9aa8f63a8a4f18564b5e",
+              "size": 103218,
+              "pathname": "books/blean/chapters/18e9ef4fc57b6d13/figures/levels.png",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/chapters/18e9ef4fc57b6d13/figures/levels.png",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/blean/blean-chapters/figures/race.png",
+              "relativePath": "figures/race.png",
+              "sha256": "f1195c3d715470e7b4ab88083ab695a0901e6e3e4b635ec1c9bdcc27b454f1ce",
+              "size": 112945,
+              "pathname": "books/blean/chapters/18e9ef4fc57b6d13/figures/race.png",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/chapters/18e9ef4fc57b6d13/figures/race.png",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/blean/blean-chapters/figures/segments.png",
+              "relativePath": "figures/segments.png",
+              "sha256": "0e6d8c3dc740abdd26b359a8b3017e5123fb19ec2c6c7b8535e29812fc53c352",
+              "size": 59945,
+              "pathname": "books/blean/chapters/18e9ef4fc57b6d13/figures/segments.png",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/chapters/18e9ef4fc57b6d13/figures/segments.png",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/blean/blean-chapters/figures/slots.png",
+              "relativePath": "figures/slots.png",
+              "sha256": "e43420811d1d560b98592436507066821a212d88f10125658c876f61af8a884d",
+              "size": 83101,
+              "pathname": "books/blean/chapters/18e9ef4fc57b6d13/figures/slots.png",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/chapters/18e9ef4fc57b6d13/figures/slots.png",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/blean/blean-chapters/figures/stack.png",
+              "relativePath": "figures/stack.png",
+              "sha256": "942a695725baceafb951ce7aec045168d968e464f554b55ca6130ee5130128de",
+              "size": 71483,
+              "pathname": "books/blean/chapters/18e9ef4fc57b6d13/figures/stack.png",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/chapters/18e9ef4fc57b6d13/figures/stack.png",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/blean/blean-chapters/figures/ticket.png",
+              "relativePath": "figures/ticket.png",
+              "sha256": "aae02eef81b95f25ba10a5f5effc61a5e18eca2f4d6531b2e2c83f8fd774d01a",
+              "size": 71228,
+              "pathname": "books/blean/chapters/18e9ef4fc57b6d13/figures/ticket.png",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/chapters/18e9ef4fc57b6d13/figures/ticket.png",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/blean/blean-chapters/figures/turns.png",
+              "relativePath": "figures/turns.png",
+              "sha256": "b2de82790a18a20b5d35dcb5896136290902718b69d5dd5251d1f0f04b601e73",
+              "size": 73994,
+              "pathname": "books/blean/chapters/18e9ef4fc57b6d13/figures/turns.png",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/chapters/18e9ef4fc57b6d13/figures/turns.png",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/blean/blean-chapters/index.html",
+              "relativePath": "index.html",
+              "sha256": "82114b18560f4636a40176e00693f3fcd7bef49b26f9cc18d1454473935ccb4c",
+              "size": 26861,
+              "pathname": "books/blean/chapters/18e9ef4fc57b6d13/index.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/chapters/18e9ef4fc57b6d13/index.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/blean/blean-chapters/sitemap.json",
+              "relativePath": "sitemap.json",
+              "sha256": "1d6856948212720988ecae1d6f205aadc2c94241f4aa866befb1161c4e6bca09",
+              "size": 25379,
+              "pathname": "books/blean/chapters/18e9ef4fc57b6d13/sitemap.json",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/chapters/18e9ef4fc57b6d13/sitemap.json",
+              "skipped": false
+            }
+          ]
+        }
+      }
     }
   },
   "objects": {
@@ -42904,6 +43271,31 @@
       "pathname": "books/leanox/html/45b5135c36b918ce-leanox.html",
       "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/html/45b5135c36b918ce-leanox.html",
       "size": 67416
+    },
+    "041653e7f9189a01fa1ad6b55b7ca81fca4b5352e39a741c7202c584dbaeaf5f:4590649": {
+      "pathname": "books/blean/pdf/041653e7f9189a01-blean.pdf",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/pdf/041653e7f9189a01-blean.pdf",
+      "size": 4590649
+    },
+    "6009a738ad7ec15a22fab93fb2d22076380c3fd52800a5bd386a60bb04e3e162:5533810": {
+      "pathname": "books/blean/epub/6009a738ad7ec15a-blean.epub",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/epub/6009a738ad7ec15a-blean.epub",
+      "size": 5533810
+    },
+    "e1fe5010f4484cee0653f1cc1e5638fa2c9ef1326ea6103192381de053ebf0d5:1266588": {
+      "pathname": "books/blean/html/e1fe5010f4484cee-blean.html",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/html/e1fe5010f4484cee-blean.html",
+      "size": 1266588
+    },
+    "06e2159a57b72b1f1c240351f33e39cf9e9c9ede8b595efc9a3633bd289e834d:2425160": {
+      "pathname": "books/blean/cover/06e2159a57b72b1f-blean-cover.png",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/cover/06e2159a57b72b1f-blean-cover.png",
+      "size": 2425160
+    },
+    "6de24aef0d028ead11bd9db27d41c083e26e062d7ad23163d0f0b072180cefa0:2764950": {
+      "pathname": "books/blean/headboard/6de24aef0d028ead-blean-headboard.png",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/headboard/6de24aef0d028ead-blean-headboard.png",
+      "size": 2764950
     }
   },
   "chapterPackages": {
@@ -130872,6 +131264,318 @@
           "size": 7516,
           "pathname": "books/leanox/chapters/80437626b7460667/sitemap.json",
           "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/chapters/80437626b7460667/sitemap.json",
+          "skipped": false
+        }
+      ]
+    },
+    "18e9ef4fc57b6d1356976f99f17426a912c2800e9c1ed855deadc5f1a540f5ba": {
+      "pathnamePrefix": "books/blean/chapters/18e9ef4fc57b6d13",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/chapters/18e9ef4fc57b6d13/index.html",
+      "files": [
+        {
+          "localPath": "book-uploads/staging/blean/blean-chapters/book.css",
+          "relativePath": "book.css",
+          "sha256": "5f28ca93ed39e54a50e8f8f2d7991a71f0d1ef37765a445a1c1e1125380ba7b6",
+          "size": 2673,
+          "pathname": "books/blean/chapters/18e9ef4fc57b6d13/book.css",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/chapters/18e9ef4fc57b6d13/book.css",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/blean/blean-chapters/chapter-001.html",
+          "relativePath": "chapter-001.html",
+          "sha256": "99d29017d3e9e78ac92fed234e3efbf92b6839dfba3b0406e1739c3177a06f94",
+          "size": 16928,
+          "pathname": "books/blean/chapters/18e9ef4fc57b6d13/chapter-001.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/chapters/18e9ef4fc57b6d13/chapter-001.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/blean/blean-chapters/chapter-002.html",
+          "relativePath": "chapter-002.html",
+          "sha256": "e68affd2f5b936e0084eefc3f321af138f180a5819ae44f4333ccbe3ea8426e5",
+          "size": 16733,
+          "pathname": "books/blean/chapters/18e9ef4fc57b6d13/chapter-002.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/chapters/18e9ef4fc57b6d13/chapter-002.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/blean/blean-chapters/chapter-003.html",
+          "relativePath": "chapter-003.html",
+          "sha256": "1382018b0ee272ae9eb76cac535149feeb9c01807ad1e9e4ce702daebf126e45",
+          "size": 17199,
+          "pathname": "books/blean/chapters/18e9ef4fc57b6d13/chapter-003.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/chapters/18e9ef4fc57b6d13/chapter-003.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/blean/blean-chapters/chapter-004.html",
+          "relativePath": "chapter-004.html",
+          "sha256": "9c97cb55daa18960f6a8dfdb5e827d8bfe9721dd42a33f481d8fada9ab9165a5",
+          "size": 16992,
+          "pathname": "books/blean/chapters/18e9ef4fc57b6d13/chapter-004.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/chapters/18e9ef4fc57b6d13/chapter-004.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/blean/blean-chapters/chapter-005.html",
+          "relativePath": "chapter-005.html",
+          "sha256": "b0c7040501f88ffeead3809d1cd5bcd807550c0e6169dbbb3e223c6979c3062c",
+          "size": 17095,
+          "pathname": "books/blean/chapters/18e9ef4fc57b6d13/chapter-005.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/chapters/18e9ef4fc57b6d13/chapter-005.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/blean/blean-chapters/chapter-006.html",
+          "relativePath": "chapter-006.html",
+          "sha256": "7ff5e7fc0ad0a5a4058a9194dbba0db43f79188f26642e6c4337f1b6bf9c419e",
+          "size": 19009,
+          "pathname": "books/blean/chapters/18e9ef4fc57b6d13/chapter-006.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/chapters/18e9ef4fc57b6d13/chapter-006.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/blean/blean-chapters/chapter-007.html",
+          "relativePath": "chapter-007.html",
+          "sha256": "95c779ea1dfa8c0957dc1db51b3ca99a17174518cace8501490219e217c3eae2",
+          "size": 20258,
+          "pathname": "books/blean/chapters/18e9ef4fc57b6d13/chapter-007.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/chapters/18e9ef4fc57b6d13/chapter-007.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/blean/blean-chapters/chapter-008.html",
+          "relativePath": "chapter-008.html",
+          "sha256": "1eaab4eed7ad8352e44008b6713bf2ff8692dbc4e5ddb450338d9fab910f446b",
+          "size": 14039,
+          "pathname": "books/blean/chapters/18e9ef4fc57b6d13/chapter-008.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/chapters/18e9ef4fc57b6d13/chapter-008.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/blean/blean-chapters/chapter-009.html",
+          "relativePath": "chapter-009.html",
+          "sha256": "923a5ca01ca4dbb4cfbe82fe857c37a3455fe121185d21b683c186624d1b1838",
+          "size": 16086,
+          "pathname": "books/blean/chapters/18e9ef4fc57b6d13/chapter-009.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/chapters/18e9ef4fc57b6d13/chapter-009.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/blean/blean-chapters/chapter-010.html",
+          "relativePath": "chapter-010.html",
+          "sha256": "87f0116eda3d71da6494d3f271aafc5c29b6239d3b7c27b430d46477a1ecfcc5",
+          "size": 19154,
+          "pathname": "books/blean/chapters/18e9ef4fc57b6d13/chapter-010.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/chapters/18e9ef4fc57b6d13/chapter-010.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/blean/blean-chapters/chapter-011.html",
+          "relativePath": "chapter-011.html",
+          "sha256": "b22a5dd1597ffe00f8febc80cc2575e2eb6f7325a333486c3fa31af1be531af5",
+          "size": 18158,
+          "pathname": "books/blean/chapters/18e9ef4fc57b6d13/chapter-011.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/chapters/18e9ef4fc57b6d13/chapter-011.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/blean/blean-chapters/chapter-012.html",
+          "relativePath": "chapter-012.html",
+          "sha256": "c7fe3eb410bb8d49489ec51056d53516f5719c686ee45ea45e1b6e5603b14c7f",
+          "size": 13544,
+          "pathname": "books/blean/chapters/18e9ef4fc57b6d13/chapter-012.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/chapters/18e9ef4fc57b6d13/chapter-012.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/blean/blean-chapters/chapter-013.html",
+          "relativePath": "chapter-013.html",
+          "sha256": "7e7955e497b594dcc0137a66807888ada162ba4367a9c0f17da338b5481f66d9",
+          "size": 13545,
+          "pathname": "books/blean/chapters/18e9ef4fc57b6d13/chapter-013.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/chapters/18e9ef4fc57b6d13/chapter-013.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/blean/blean-chapters/chapter-014.html",
+          "relativePath": "chapter-014.html",
+          "sha256": "613024d343b22611636bfe4290d6fbbff78010519d9715c0b02bef83e6cd8bbb",
+          "size": 16158,
+          "pathname": "books/blean/chapters/18e9ef4fc57b6d13/chapter-014.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/chapters/18e9ef4fc57b6d13/chapter-014.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/blean/blean-chapters/chapter-015.html",
+          "relativePath": "chapter-015.html",
+          "sha256": "1b025765952f4af8f979c199fae9358be226d03d7f6e15a97f71b33cb6566696",
+          "size": 14132,
+          "pathname": "books/blean/chapters/18e9ef4fc57b6d13/chapter-015.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/chapters/18e9ef4fc57b6d13/chapter-015.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/blean/blean-chapters/chapter-016.html",
+          "relativePath": "chapter-016.html",
+          "sha256": "32243a84875a7b58a2964bd44f55230a0cd9e6976c253f9d6593f8f7c2548cf6",
+          "size": 17389,
+          "pathname": "books/blean/chapters/18e9ef4fc57b6d13/chapter-016.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/chapters/18e9ef4fc57b6d13/chapter-016.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/blean/blean-chapters/chapter-017.html",
+          "relativePath": "chapter-017.html",
+          "sha256": "48e22721a59339943ab1c3ae66bd7e29b22096321f5503129424ab89c18ae072",
+          "size": 19070,
+          "pathname": "books/blean/chapters/18e9ef4fc57b6d13/chapter-017.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/chapters/18e9ef4fc57b6d13/chapter-017.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/blean/blean-chapters/chapter-018.html",
+          "relativePath": "chapter-018.html",
+          "sha256": "79aff12c108dd95668ea493b96669e830be9e40f8168b93ce1c4e9026871544a",
+          "size": 20414,
+          "pathname": "books/blean/chapters/18e9ef4fc57b6d13/chapter-018.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/chapters/18e9ef4fc57b6d13/chapter-018.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/blean/blean-chapters/chapter-019.html",
+          "relativePath": "chapter-019.html",
+          "sha256": "39ef6197d7124b5bacb074a5fd8c0c8379c900dc862c4976bcaee80e81e1e797",
+          "size": 27672,
+          "pathname": "books/blean/chapters/18e9ef4fc57b6d13/chapter-019.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/chapters/18e9ef4fc57b6d13/chapter-019.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/blean/blean-chapters/chapter-020.html",
+          "relativePath": "chapter-020.html",
+          "sha256": "88f491283672676d2a73b42b28550db9defd890392728c745948fd0a94d26e66",
+          "size": 18089,
+          "pathname": "books/blean/chapters/18e9ef4fc57b6d13/chapter-020.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/chapters/18e9ef4fc57b6d13/chapter-020.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/blean/blean-chapters/chapter-021.html",
+          "relativePath": "chapter-021.html",
+          "sha256": "1128b9848acfc75065b8b6b4c0f4c741c8ffaaae9bb264f4215179057990972c",
+          "size": 12111,
+          "pathname": "books/blean/chapters/18e9ef4fc57b6d13/chapter-021.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/chapters/18e9ef4fc57b6d13/chapter-021.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/blean/blean-chapters/chapter-022.html",
+          "relativePath": "chapter-022.html",
+          "sha256": "bb643880b50af4d05f9ba4153d38605a7424ef34686ed195d0028f09be86d796",
+          "size": 31270,
+          "pathname": "books/blean/chapters/18e9ef4fc57b6d13/chapter-022.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/chapters/18e9ef4fc57b6d13/chapter-022.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/blean/blean-chapters/chapter-023.html",
+          "relativePath": "chapter-023.html",
+          "sha256": "63670975a3ac8362e538a2c267e5f36b5baa00e526546c2d9a92ec39362b67ff",
+          "size": 14912,
+          "pathname": "books/blean/chapters/18e9ef4fc57b6d13/chapter-023.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/chapters/18e9ef4fc57b6d13/chapter-023.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/blean/blean-chapters/figures/grid.png",
+          "relativePath": "figures/grid.png",
+          "sha256": "814d6a4b2ed6aa393d58fe99e05a0ec35b6168a6a6fbbd2ac9156eb90a32269f",
+          "size": 128558,
+          "pathname": "books/blean/chapters/18e9ef4fc57b6d13/figures/grid.png",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/chapters/18e9ef4fc57b6d13/figures/grid.png",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/blean/blean-chapters/figures/levels.png",
+          "relativePath": "figures/levels.png",
+          "sha256": "70b213254dfef34dbf11cb165e4709e21c13e0d2929e9aa8f63a8a4f18564b5e",
+          "size": 103218,
+          "pathname": "books/blean/chapters/18e9ef4fc57b6d13/figures/levels.png",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/chapters/18e9ef4fc57b6d13/figures/levels.png",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/blean/blean-chapters/figures/race.png",
+          "relativePath": "figures/race.png",
+          "sha256": "f1195c3d715470e7b4ab88083ab695a0901e6e3e4b635ec1c9bdcc27b454f1ce",
+          "size": 112945,
+          "pathname": "books/blean/chapters/18e9ef4fc57b6d13/figures/race.png",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/chapters/18e9ef4fc57b6d13/figures/race.png",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/blean/blean-chapters/figures/segments.png",
+          "relativePath": "figures/segments.png",
+          "sha256": "0e6d8c3dc740abdd26b359a8b3017e5123fb19ec2c6c7b8535e29812fc53c352",
+          "size": 59945,
+          "pathname": "books/blean/chapters/18e9ef4fc57b6d13/figures/segments.png",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/chapters/18e9ef4fc57b6d13/figures/segments.png",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/blean/blean-chapters/figures/slots.png",
+          "relativePath": "figures/slots.png",
+          "sha256": "e43420811d1d560b98592436507066821a212d88f10125658c876f61af8a884d",
+          "size": 83101,
+          "pathname": "books/blean/chapters/18e9ef4fc57b6d13/figures/slots.png",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/chapters/18e9ef4fc57b6d13/figures/slots.png",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/blean/blean-chapters/figures/stack.png",
+          "relativePath": "figures/stack.png",
+          "sha256": "942a695725baceafb951ce7aec045168d968e464f554b55ca6130ee5130128de",
+          "size": 71483,
+          "pathname": "books/blean/chapters/18e9ef4fc57b6d13/figures/stack.png",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/chapters/18e9ef4fc57b6d13/figures/stack.png",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/blean/blean-chapters/figures/ticket.png",
+          "relativePath": "figures/ticket.png",
+          "sha256": "aae02eef81b95f25ba10a5f5effc61a5e18eca2f4d6531b2e2c83f8fd774d01a",
+          "size": 71228,
+          "pathname": "books/blean/chapters/18e9ef4fc57b6d13/figures/ticket.png",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/chapters/18e9ef4fc57b6d13/figures/ticket.png",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/blean/blean-chapters/figures/turns.png",
+          "relativePath": "figures/turns.png",
+          "sha256": "b2de82790a18a20b5d35dcb5896136290902718b69d5dd5251d1f0f04b601e73",
+          "size": 73994,
+          "pathname": "books/blean/chapters/18e9ef4fc57b6d13/figures/turns.png",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/chapters/18e9ef4fc57b6d13/figures/turns.png",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/blean/blean-chapters/index.html",
+          "relativePath": "index.html",
+          "sha256": "82114b18560f4636a40176e00693f3fcd7bef49b26f9cc18d1454473935ccb4c",
+          "size": 26861,
+          "pathname": "books/blean/chapters/18e9ef4fc57b6d13/index.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/chapters/18e9ef4fc57b6d13/index.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/blean/blean-chapters/sitemap.json",
+          "relativePath": "sitemap.json",
+          "sha256": "1d6856948212720988ecae1d6f205aadc2c94241f4aa866befb1161c4e6bca09",
+          "size": 25379,
+          "pathname": "books/blean/chapters/18e9ef4fc57b6d13/sitemap.json",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/chapters/18e9ef4fc57b6d13/sitemap.json",
           "skipped": false
         }
       ]

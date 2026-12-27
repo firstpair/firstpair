@@ -2014,6 +2014,40 @@
       "lang": "en",
       "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/pluplu/cover/b2d7376b4f479db3-pluplu-cover.png",
       "headboard": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/pluplu/headboard/f9a4261703daaa43-pluplu-headboard.png"
+    },
+    {
+      "slug": "blean",
+      "title": "BLean",
+      "author": "Alexy Khrabrov",
+      "kicker": "Building a Lean proof checker in Blood",
+      "description": "One changed byte, a checker that accepted too much, and a race across 838,926 Mathlib declarations. Build BLean, test a ferry rule in three languages and see what survives a compiler upgrade.",
+      "accent": "#06314a",
+      "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/pdf/041653e7f9189a01-blean.pdf",
+      "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/epub/6009a738ad7ec15a-blean.epub",
+      "html": "/read/blean/",
+      "htmlChapters": "/read/blean/chapters/",
+      "htmlSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/html/e1fe5010f4484cee-blean.html",
+      "htmlChaptersSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/chapters/18e9ef4fc57b6d13/index.html",
+      "tags": [
+        "Blood",
+        "Lean",
+        "Formal verification",
+        "Proof checking",
+        "rat",
+        "Den",
+        "Continuous Proving"
+      ],
+      "headboardLayout": "banner",
+      "shelf": "formal-verification",
+      "shelves": [
+        "formal-verification",
+        "programming",
+        "querygraph"
+      ],
+      "source": "https://github.com/querygraph/blean/tree/book",
+      "lang": "en",
+      "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/cover/06e2159a57b72b1f-blean-cover.png",
+      "headboard": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/headboard/6de24aef0d028ead-blean-headboard.png"
     }
   ]
 }
