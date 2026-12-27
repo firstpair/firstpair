@@ -29,6 +29,7 @@ import {
 } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { renderVaultGuide } from './render-vault-guide.mjs'
+import { withVerificationShelf } from './verification-shelf.mjs'
 
 const scriptDir = dirname(fileURLToPath(import.meta.url))
 const root = dirname(scriptDir)
@@ -975,9 +976,11 @@ function catalogEntryFromPlan(plan, existing = {}) {
   if (plan.shelf) {
     // An explicit --shelf or FIRSTPAIR.md value wins; otherwise a republish
     // keeps the shelves the catalog already has.
-    const shelves = plan.explicit.shelf
+    const requested = plan.explicit.shelf
       ? shelfList(plan.shelf)
       : (existing.shelves ?? (existing.shelf ? [existing.shelf] : shelfList(plan.shelf)))
+    // Older source contracts predate the cross-listing in this catalog.
+    const shelves = withVerificationShelf(requested, entry.tags, existing.shelves)
     entry.shelf = shelves[0]
     if (shelves.length > 1) entry.shelves = shelves
     else delete entry.shelves

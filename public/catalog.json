@@ -179,7 +179,8 @@
       "versionLabel": "First Edition",
       "shelves": [
         "programming",
-        "querygraph"
+        "querygraph",
+        "formal-verification"
       ]
     },
     {
@@ -189,6 +190,10 @@
       "description": "Can an agent learn a secret from an empty search? Write capabilities and disclosure rules in Rust and OxCaml. Run a Vox vault, test its visible results and compare two proofs of the same policy.",
       "accent": "#394f85",
       "shelf": "querygraph",
+      "shelves": [
+        "querygraph",
+        "formal-verification"
+      ],
       "source": "https://github.com/querygraph/typesec",
       "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/typesec/pdf/9090965e49c9909f-typesec.pdf",
       "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/typesec/epub/f94125f8a16ebe6d-typesec.epub",
@@ -1015,6 +1020,10 @@
         "meanders"
       ],
       "shelf": "math",
+      "shelves": [
+        "math",
+        "formal-verification"
+      ],
       "source": "https://github.com/querygraph/meander",
       "tutorialSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/arnold-meanders/tutorial/fc2d747610c98a5f-arnold-meanders-visualization.html",
       "tutorial": "/learn/arnold-meanders/",
@@ -1420,7 +1429,8 @@
         "history",
         "theology",
         "programming",
-        "literature"
+        "literature",
+        "formal-verification"
       ],
       "website": "https://talmud.name/",
       "source": "https://github.com/firstpair/verifiedtalmud",
@@ -1457,7 +1467,8 @@
       "shelf": "programming",
       "shelves": [
         "programming",
-        "querygraph"
+        "querygraph",
+        "formal-verification"
       ],
       "source": "https://github.com/querygraph/vermod",
       "lang": "en",
@@ -1481,6 +1492,10 @@
         "finished"
       ],
       "shelf": "programming",
+      "shelves": [
+        "programming",
+        "formal-verification"
+      ],
       "source": "https://github.com/firstpair/rattle-guide",
       "versionLabel": "Original Edition",
       "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-guide/cover/7a431e9fb4243613-rattle-guide-cover.png",
@@ -1517,6 +1532,10 @@
         "finished"
       ],
       "shelf": "programming",
+      "shelves": [
+        "programming",
+        "formal-verification"
+      ],
       "source": "https://github.com/firstpair/rattle-eats-rust",
       "versionLabel": "First Edition",
       "tutorialSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/rattle-eats-rust/html/bb87c8248dea6243-rattle-eats-rust.html",
@@ -1566,7 +1585,8 @@
       "shelf": "programming",
       "shelves": [
         "programming",
-        "querygraph"
+        "querygraph",
+        "formal-verification"
       ],
       "source": "https://github.com/querygraph/vox",
       "lang": "en",
@@ -1594,6 +1614,10 @@
         "Proof assistants"
       ],
       "shelf": "programming",
+      "shelves": [
+        "programming",
+        "formal-verification"
+      ],
       "source": "https://github.com/firstpair/antt-eats-lean",
       "versionLabel": "Original Edition",
       "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/antt-eats-lean/cover/a80173778a2ea42d-antt-eats-lean-cover.png",
@@ -1633,6 +1657,10 @@
         "AnTT"
       ],
       "shelf": "querygraph",
+      "shelves": [
+        "querygraph",
+        "formal-verification"
+      ],
       "source": "https://github.com/firstpair/verification-over-ontology",
       "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/verification-over-ontology/cover/bbf431d40e0e9730-verification-over-ontology-cover.png",
       "headboard": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/verification-over-ontology/headboard/d33ab2a664a5ea9c-verification-over-ontology-headboard.png"
@@ -1663,7 +1691,8 @@
         "history",
         "theology",
         "programming",
-        "literature"
+        "literature",
+        "formal-verification"
       ],
       "source": "https://github.com/firstpair/behind-the-scriptures",
       "lang": "en",
@@ -1697,7 +1726,8 @@
       "shelves": [
         "history",
         "theology",
-        "programming"
+        "programming",
+        "formal-verification"
       ],
       "source": "https://github.com/firstpair/verifiedbible",
       "versionLabel": "English",
@@ -1735,7 +1765,8 @@
         "history",
         "theology",
         "programming",
-        "literature"
+        "literature",
+        "formal-verification"
       ],
       "source": "https://github.com/firstpair/verifiedquran",
       "versionLabel": "English",
@@ -1781,7 +1812,8 @@
       "shelf": "programming",
       "shelves": [
         "programming",
-        "querygraph"
+        "querygraph",
+        "formal-verification"
       ],
       "source": "https://github.com/querygraph/rox",
       "lang": "en",
@@ -1813,7 +1845,8 @@
       "shelf": "programming",
       "shelves": [
         "programming",
-        "querygraph"
+        "querygraph",
+        "formal-verification"
       ],
       "source": "https://github.com/querygraph/rat",
       "lang": "en",
@@ -1844,7 +1877,8 @@
       "shelf": "programming",
       "shelves": [
         "programming",
-        "querygraph"
+        "querygraph",
+        "formal-verification"
       ],
       "source": "https://github.com/querygraph/leanox",
       "lang": "en",
@@ -1905,7 +1939,8 @@
       "shelf": "programming",
       "shelves": [
         "programming",
-        "querygraph"
+        "querygraph",
+        "formal-verification"
       ],
       "source": "https://github.com/firstpair/brattle",
       "lang": "en",
@@ -1938,7 +1973,8 @@
       "shelf": "programming",
       "shelves": [
         "programming",
-        "querygraph"
+        "querygraph",
+        "formal-verification"
       ],
       "source": "https://github.com/firstpair/brattle/tree/main/papers/continuous-proving",
       "lang": "en",
@@ -1971,7 +2007,8 @@
       "shelf": "programming",
       "shelves": [
         "programming",
-        "querygraph"
+        "querygraph",
+        "formal-verification"
       ],
       "source": "https://github.com/firstpair/pluplu/tree/guide",
       "lang": "en",

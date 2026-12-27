@@ -29,6 +29,11 @@ const libraryShelfConfig = [
     deck: 'Learn a language by writing programs and proving what they do.',
   },
   {
+    id: 'formal-verification',
+    label: 'Formal Verification',
+    deck: 'Write a proof in Lean, check it with a second kernel, and see what holds when a program changes.',
+  },
+  {
     id: 'querygraph',
     label: 'QueryGraph',
     deck: 'The graph, catalog, security, and data systems bookshelf.',
