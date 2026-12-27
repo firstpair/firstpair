@@ -123,3 +123,17 @@ class DepositTests(TestCase):
             [c.args[1] if len(c.args) > 1 else "GET" for c in api.call_args_list],
             ["PUT", "GET", "DELETE", "POST", "PUT", "POST"],
         )
+
+    @patch("deposit.time.sleep")
+    def test_check_commit_after_gateway_timeout(self, _):
+        completed = {
+            "key": "f",
+            "status": "completed",
+            "size": 2,
+            "checksum": "md5:" + hashlib.md5(b"ab").hexdigest(),
+        }
+        outcomes = [{}, RuntimeError("POST returned 504: timeout"), {"entries": [completed]}]
+        with patch.object(z, "api", side_effect=outcomes) as api:
+            z.transfer("/records/1/draft/files", "f", b"ab")
+        self.assertEqual(api.call_count, 3)
+        self.assertEqual(api.call_args.args, ("/records/1/draft/files",))

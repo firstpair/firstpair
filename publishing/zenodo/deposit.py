@@ -256,7 +256,19 @@ def transfer(path, name, data):
                 api(f"{path}/{name}", "DELETE")
             api(path, "POST", [{"key": name}])
             continue
-        api(f"{path}/{name}/commit", "POST")
+        try:
+            api(f"{path}/{name}/commit", "POST")
+        except (TimeoutError, RuntimeError) as error:
+            if isinstance(error, RuntimeError) and not re.search(
+                "returned (500|502|503|504):", str(error)
+            ):
+                raise
+            # Zenodo can finish a commit even though the gateway stopped waiting.
+            # Inspect the result without issuing another commit or transfer.
+            time.sleep(10)
+            remote = {e["key"]: e for e in api(path)["entries"]}.get(name)
+            require(remote and remote["status"] == "completed", "Check interrupted file commit")
+            verify_bytes({name: remote}, {name: data})
         return
 
 
