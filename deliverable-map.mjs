@@ -523,8 +523,8 @@ export const deliverableBooks = [
   {
     "slug": "leanox",
     "title": "The LeanOx Guide",
-    "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/pdf/b35cf31e4ae10cda-leanox.pdf",
-    "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/epub/5aa93eccc4036e51-leanox.epub",
+    "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/pdf/a146c571f1aa8f15-leanox.pdf",
+    "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/epub/5284dd567718001c-leanox.epub",
     "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/cover/447478f3e5671382-leanox-cover.png"
   },
   {

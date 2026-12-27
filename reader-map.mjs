@@ -467,9 +467,9 @@ export const readerBooks = [
   },
   {
     "slug": "leanox",
-    "htmlSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/html/9f440cbf3f4a4199-leanox.html",
-    "htmlChaptersSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/chapters/9f49c6dcc8cb5439/index.html",
-    "htmlChaptersBase": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/chapters/9f49c6dcc8cb5439"
+    "htmlSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/html/45b5135c36b918ce-leanox.html",
+    "htmlChaptersSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/chapters/80437626b7460667/index.html",
+    "htmlChaptersBase": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/leanox/chapters/80437626b7460667"
   },
   {
     "slug": "blood-guide",
