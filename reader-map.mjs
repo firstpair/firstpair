@@ -497,8 +497,8 @@ export const readerBooks = [
   },
   {
     "slug": "blean",
-    "htmlSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/html/e1fe5010f4484cee-blean.html",
-    "htmlChaptersSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/chapters/18e9ef4fc57b6d13/index.html",
-    "htmlChaptersBase": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/chapters/18e9ef4fc57b6d13"
+    "htmlSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/html/8e6d02461000f9fa-blean.html",
+    "htmlChaptersSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/chapters/13c094bfcfa3a2ca/index.html",
+    "htmlChaptersBase": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/chapters/13c094bfcfa3a2ca"
   }
 ]

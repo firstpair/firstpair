@@ -558,8 +558,8 @@ export const deliverableBooks = [
   {
     "slug": "blean",
     "title": "BLean",
-    "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/pdf/041653e7f9189a01-blean.pdf",
-    "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/epub/6009a738ad7ec15a-blean.epub",
+    "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/pdf/6dc21ea817f05552-blean.pdf",
+    "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/epub/486e144d12472062-blean.epub",
     "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/cover/06e2159a57b72b1f-blean-cover.png"
   }
 ]
