@@ -1911,6 +1911,39 @@
       "lang": "en",
       "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/cover/22cb685eb0433ad8-brattle-cover.png",
       "headboard": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/headboard/e27bd285ac4c5d3b-brattle-headboard.png"
+    },
+    {
+      "slug": "continuous-proving",
+      "title": "Continuous Proving",
+      "author": "Alexy Khrabrov",
+      "kicker": "White Paper",
+      "description": "A proof is about exact code, exact dependencies, an exact prover and an exact build, and all four keep moving. This white paper argues that software has turned toward formal verification for good, and designs the third stage of CI/CD, with a registry that remembers what is proved and since when.",
+      "accent": "#ad3826",
+      "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving/pdf/4c73a0b1bbe4737b-continuous-proving.pdf",
+      "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving/epub/71a5e0042ed0fa6f-continuous-proving.epub",
+      "html": "/read/continuous-proving/",
+      "htmlChapters": "/read/continuous-proving/chapters/",
+      "htmlSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving/html/b4e7bd80c430a2f5-continuous-proving.html",
+      "htmlChaptersSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving/chapters/9db257f205b321d9/index.html",
+      "tags": [
+        "Formal verification",
+        "CI/CD",
+        "Rattle",
+        "Blood",
+        "Rust",
+        "rat",
+        "Den"
+      ],
+      "headboardLayout": "banner",
+      "shelf": "programming",
+      "shelves": [
+        "programming",
+        "querygraph"
+      ],
+      "source": "https://github.com/firstpair/brattle/tree/main/papers/continuous-proving",
+      "lang": "en",
+      "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving/cover/9cd9f29b56a371ab-continuous-proving-cover.png",
+      "headboard": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving/headboard/b36a88fbd1ff22d1-continuous-proving-headboard.png"
     }
   ]
 }

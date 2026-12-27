@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T22:43:49.576Z",
+  "updatedAt": "2026-12-27T00:06:41.637Z",
   "books": {
     "typesec": {
       "updatedAt": "2026-12-19T22:08:54.343Z",
@@ -37188,6 +37188,211 @@
           ]
         }
       }
+    },
+    "continuous-proving": {
+      "updatedAt": "2026-12-27T00:06:41.637Z",
+      "dryRun": false,
+      "units": {
+        "pdf": {
+          "kind": "pdf",
+          "localPath": "book-uploads/staging/continuous-proving/continuous-proving.pdf",
+          "sha256": "4c73a0b1bbe4737b7332a354b0247df1341e5bf9b9d6e9df2c1d6a48bb0c70f3",
+          "size": 8211221,
+          "pathname": "books/continuous-proving/pdf/4c73a0b1bbe4737b-continuous-proving.pdf",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving/pdf/4c73a0b1bbe4737b-continuous-proving.pdf",
+          "skipped": false
+        },
+        "epub": {
+          "kind": "epub",
+          "localPath": "book-uploads/staging/continuous-proving/continuous-proving.epub",
+          "sha256": "71a5e0042ed0fa6f59300df8dd14744a1ea0089e7ae66ec9f6d04b2524eddefa",
+          "size": 5088540,
+          "pathname": "books/continuous-proving/epub/71a5e0042ed0fa6f-continuous-proving.epub",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving/epub/71a5e0042ed0fa6f-continuous-proving.epub",
+          "skipped": false
+        },
+        "html": {
+          "kind": "html",
+          "localPath": "book-uploads/staging/continuous-proving/continuous-proving.html",
+          "sha256": "b4e7bd80c430a2f54849fb540f727e54ea7da4faab53c420a10bd22549b097b2",
+          "size": 49871,
+          "pathname": "books/continuous-proving/html/b4e7bd80c430a2f5-continuous-proving.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving/html/b4e7bd80c430a2f5-continuous-proving.html",
+          "skipped": false
+        },
+        "cover": {
+          "kind": "cover",
+          "localPath": "book-uploads/staging/continuous-proving/continuous-proving-cover.png",
+          "sha256": "9cd9f29b56a371ab6e682e59dfce2eaccbd6ab1a805dc5271437fdd2b0d33811",
+          "size": 2578897,
+          "pathname": "books/continuous-proving/cover/9cd9f29b56a371ab-continuous-proving-cover.png",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving/cover/9cd9f29b56a371ab-continuous-proving-cover.png",
+          "skipped": false
+        },
+        "headboard": {
+          "kind": "headboard",
+          "localPath": "book-uploads/staging/continuous-proving/continuous-proving-headboard.png",
+          "sha256": "b36a88fbd1ff22d137e2719fac870d65ed9b4c920bbb4788179ebc602dbd642a",
+          "size": 3121732,
+          "pathname": "books/continuous-proving/headboard/b36a88fbd1ff22d1-continuous-proving-headboard.png",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving/headboard/b36a88fbd1ff22d1-continuous-proving-headboard.png",
+          "skipped": false
+        },
+        "htmlChapters": {
+          "kind": "htmlChapters",
+          "localPath": "book-uploads/staging/continuous-proving/continuous-proving-chapters",
+          "sha256": "9db257f205b321d9981c3bb16647a1a0c3ba82a5b10fe79802433f2a34dad764",
+          "pathnamePrefix": "books/continuous-proving/chapters/9db257f205b321d9",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving/chapters/9db257f205b321d9/index.html",
+          "skipped": false,
+          "files": [
+            {
+              "localPath": "book-uploads/staging/continuous-proving/continuous-proving-chapters/art/loop.svg",
+              "relativePath": "art/loop.svg",
+              "sha256": "c6cbe55ead56164ef63c5fc1db8d251bd093982ea0d021c74523f9cc7152f71f",
+              "size": 2791,
+              "pathname": "books/continuous-proving/chapters/9db257f205b321d9/art/loop.svg",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving/chapters/9db257f205b321d9/art/loop.svg",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/continuous-proving/continuous-proving-chapters/book.css",
+              "relativePath": "book.css",
+              "sha256": "38a892d247d07b7aaf4ac7ee47b87a8f2dd357a48ba9950d18a0e27843340d9f",
+              "size": 1584,
+              "pathname": "books/continuous-proving/chapters/9db257f205b321d9/book.css",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving/chapters/9db257f205b321d9/book.css",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/continuous-proving/continuous-proving-chapters/chapter-001.html",
+              "relativePath": "chapter-001.html",
+              "sha256": "6579643503bddac8b768da829095a429a4dfd8793a6b105162abbe15fb09aebd",
+              "size": 9357,
+              "pathname": "books/continuous-proving/chapters/9db257f205b321d9/chapter-001.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving/chapters/9db257f205b321d9/chapter-001.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/continuous-proving/continuous-proving-chapters/chapter-002.html",
+              "relativePath": "chapter-002.html",
+              "sha256": "7fd4571cb3ac260e95fe5ef7a78b97eb3afe10c33a756e24796469bdf793c090",
+              "size": 5140,
+              "pathname": "books/continuous-proving/chapters/9db257f205b321d9/chapter-002.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving/chapters/9db257f205b321d9/chapter-002.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/continuous-proving/continuous-proving-chapters/chapter-003.html",
+              "relativePath": "chapter-003.html",
+              "sha256": "5811fe8b0b035eec790660b47dc7fba255fe0f1ffebb8b764370e99bc9a3e500",
+              "size": 5824,
+              "pathname": "books/continuous-proving/chapters/9db257f205b321d9/chapter-003.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving/chapters/9db257f205b321d9/chapter-003.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/continuous-proving/continuous-proving-chapters/chapter-004.html",
+              "relativePath": "chapter-004.html",
+              "sha256": "4b436855445eee29414693c9be5842093b0628956b9dee2a20c7becbfcb40e29",
+              "size": 4640,
+              "pathname": "books/continuous-proving/chapters/9db257f205b321d9/chapter-004.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving/chapters/9db257f205b321d9/chapter-004.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/continuous-proving/continuous-proving-chapters/chapter-005.html",
+              "relativePath": "chapter-005.html",
+              "sha256": "f021bc798f66a32372a84a560fbd114cccdf91df7b82239e0088bd7dab9743e0",
+              "size": 5153,
+              "pathname": "books/continuous-proving/chapters/9db257f205b321d9/chapter-005.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving/chapters/9db257f205b321d9/chapter-005.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/continuous-proving/continuous-proving-chapters/chapter-006.html",
+              "relativePath": "chapter-006.html",
+              "sha256": "a13f70007200dda9ccda0d1ff54dfb9f7943c8b2a830cb31603b513463e59ab5",
+              "size": 3542,
+              "pathname": "books/continuous-proving/chapters/9db257f205b321d9/chapter-006.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving/chapters/9db257f205b321d9/chapter-006.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/continuous-proving/continuous-proving-chapters/chapter-007.html",
+              "relativePath": "chapter-007.html",
+              "sha256": "ecf957b01f604c8f41cfb73034ba22f689f125ebed4ce7e146d917c8b6f47d3f",
+              "size": 9611,
+              "pathname": "books/continuous-proving/chapters/9db257f205b321d9/chapter-007.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving/chapters/9db257f205b321d9/chapter-007.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/continuous-proving/continuous-proving-chapters/chapter-008.html",
+              "relativePath": "chapter-008.html",
+              "sha256": "bcd8163abc8fd5e9bd6e7c4857265724d60296c245ec69502f20eb29d452e40d",
+              "size": 17184,
+              "pathname": "books/continuous-proving/chapters/9db257f205b321d9/chapter-008.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving/chapters/9db257f205b321d9/chapter-008.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/continuous-proving/continuous-proving-chapters/chapter-009.html",
+              "relativePath": "chapter-009.html",
+              "sha256": "4e04c18ef3c5353327bef8599a5ff5268bd318aaf948a2f822d5d01802c41f18",
+              "size": 3593,
+              "pathname": "books/continuous-proving/chapters/9db257f205b321d9/chapter-009.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving/chapters/9db257f205b321d9/chapter-009.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/continuous-proving/continuous-proving-chapters/chapter-010.html",
+              "relativePath": "chapter-010.html",
+              "sha256": "9ab5ba3af8ff7e2bb12a3b10bb7efcae1135530892f9f8e96b5f01aa8b7ed93b",
+              "size": 3495,
+              "pathname": "books/continuous-proving/chapters/9db257f205b321d9/chapter-010.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving/chapters/9db257f205b321d9/chapter-010.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/continuous-proving/continuous-proving-chapters/chapter-011.html",
+              "relativePath": "chapter-011.html",
+              "sha256": "53daed90fe66db2ce7affca4ec2d443cab817123450a287af5516b522d1175f8",
+              "size": 3516,
+              "pathname": "books/continuous-proving/chapters/9db257f205b321d9/chapter-011.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving/chapters/9db257f205b321d9/chapter-011.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/continuous-proving/continuous-proving-chapters/chapter-012.html",
+              "relativePath": "chapter-012.html",
+              "sha256": "9eb621444c65d5c4862926b76c3f0e8a7e1a470fd0130e5b8fc924e9bc467887",
+              "size": 6990,
+              "pathname": "books/continuous-proving/chapters/9db257f205b321d9/chapter-012.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving/chapters/9db257f205b321d9/chapter-012.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/continuous-proving/continuous-proving-chapters/index.html",
+              "relativePath": "index.html",
+              "sha256": "0c64a33a2106497fdffbde279b12a0a73e2dfe34058be1c9a3acafeb03a18945",
+              "size": 5639,
+              "pathname": "books/continuous-proving/chapters/9db257f205b321d9/index.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving/chapters/9db257f205b321d9/index.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/continuous-proving/continuous-proving-chapters/sitemap.json",
+              "relativePath": "sitemap.json",
+              "sha256": "8719cc46820272e605261896ec6f70dbc33979757cf9e872bd2965a819a41304",
+              "size": 4465,
+              "pathname": "books/continuous-proving/chapters/9db257f205b321d9/sitemap.json",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving/chapters/9db257f205b321d9/sitemap.json",
+              "skipped": false
+            }
+          ]
+        }
+      }
     }
   },
   "objects": {
@@ -42090,6 +42295,31 @@
       "pathname": "books/brattle/headboard/e27bd285ac4c5d3b-brattle-headboard.png",
       "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/headboard/e27bd285ac4c5d3b-brattle-headboard.png",
       "size": 3734068
+    },
+    "4c73a0b1bbe4737b7332a354b0247df1341e5bf9b9d6e9df2c1d6a48bb0c70f3:8211221": {
+      "pathname": "books/continuous-proving/pdf/4c73a0b1bbe4737b-continuous-proving.pdf",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving/pdf/4c73a0b1bbe4737b-continuous-proving.pdf",
+      "size": 8211221
+    },
+    "71a5e0042ed0fa6f59300df8dd14744a1ea0089e7ae66ec9f6d04b2524eddefa:5088540": {
+      "pathname": "books/continuous-proving/epub/71a5e0042ed0fa6f-continuous-proving.epub",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving/epub/71a5e0042ed0fa6f-continuous-proving.epub",
+      "size": 5088540
+    },
+    "b4e7bd80c430a2f54849fb540f727e54ea7da4faab53c420a10bd22549b097b2:49871": {
+      "pathname": "books/continuous-proving/html/b4e7bd80c430a2f5-continuous-proving.html",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving/html/b4e7bd80c430a2f5-continuous-proving.html",
+      "size": 49871
+    },
+    "9cd9f29b56a371ab6e682e59dfce2eaccbd6ab1a805dc5271437fdd2b0d33811:2578897": {
+      "pathname": "books/continuous-proving/cover/9cd9f29b56a371ab-continuous-proving-cover.png",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving/cover/9cd9f29b56a371ab-continuous-proving-cover.png",
+      "size": 2578897
+    },
+    "b36a88fbd1ff22d137e2719fac870d65ed9b4c920bbb4788179ebc602dbd642a:3121732": {
+      "pathname": "books/continuous-proving/headboard/b36a88fbd1ff22d1-continuous-proving-headboard.png",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving/headboard/b36a88fbd1ff22d1-continuous-proving-headboard.png",
+      "size": 3121732
     }
   },
   "chapterPackages": {
@@ -128729,6 +128959,156 @@
           "size": 9848,
           "pathname": "books/brattle/chapters/16607dc4fc2a64f4/sitemap.json",
           "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/chapters/16607dc4fc2a64f4/sitemap.json",
+          "skipped": false
+        }
+      ]
+    },
+    "9db257f205b321d9981c3bb16647a1a0c3ba82a5b10fe79802433f2a34dad764": {
+      "pathnamePrefix": "books/continuous-proving/chapters/9db257f205b321d9",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving/chapters/9db257f205b321d9/index.html",
+      "files": [
+        {
+          "localPath": "book-uploads/staging/continuous-proving/continuous-proving-chapters/art/loop.svg",
+          "relativePath": "art/loop.svg",
+          "sha256": "c6cbe55ead56164ef63c5fc1db8d251bd093982ea0d021c74523f9cc7152f71f",
+          "size": 2791,
+          "pathname": "books/continuous-proving/chapters/9db257f205b321d9/art/loop.svg",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving/chapters/9db257f205b321d9/art/loop.svg",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/continuous-proving/continuous-proving-chapters/book.css",
+          "relativePath": "book.css",
+          "sha256": "38a892d247d07b7aaf4ac7ee47b87a8f2dd357a48ba9950d18a0e27843340d9f",
+          "size": 1584,
+          "pathname": "books/continuous-proving/chapters/9db257f205b321d9/book.css",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving/chapters/9db257f205b321d9/book.css",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/continuous-proving/continuous-proving-chapters/chapter-001.html",
+          "relativePath": "chapter-001.html",
+          "sha256": "6579643503bddac8b768da829095a429a4dfd8793a6b105162abbe15fb09aebd",
+          "size": 9357,
+          "pathname": "books/continuous-proving/chapters/9db257f205b321d9/chapter-001.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving/chapters/9db257f205b321d9/chapter-001.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/continuous-proving/continuous-proving-chapters/chapter-002.html",
+          "relativePath": "chapter-002.html",
+          "sha256": "7fd4571cb3ac260e95fe5ef7a78b97eb3afe10c33a756e24796469bdf793c090",
+          "size": 5140,
+          "pathname": "books/continuous-proving/chapters/9db257f205b321d9/chapter-002.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving/chapters/9db257f205b321d9/chapter-002.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/continuous-proving/continuous-proving-chapters/chapter-003.html",
+          "relativePath": "chapter-003.html",
+          "sha256": "5811fe8b0b035eec790660b47dc7fba255fe0f1ffebb8b764370e99bc9a3e500",
+          "size": 5824,
+          "pathname": "books/continuous-proving/chapters/9db257f205b321d9/chapter-003.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving/chapters/9db257f205b321d9/chapter-003.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/continuous-proving/continuous-proving-chapters/chapter-004.html",
+          "relativePath": "chapter-004.html",
+          "sha256": "4b436855445eee29414693c9be5842093b0628956b9dee2a20c7becbfcb40e29",
+          "size": 4640,
+          "pathname": "books/continuous-proving/chapters/9db257f205b321d9/chapter-004.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving/chapters/9db257f205b321d9/chapter-004.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/continuous-proving/continuous-proving-chapters/chapter-005.html",
+          "relativePath": "chapter-005.html",
+          "sha256": "f021bc798f66a32372a84a560fbd114cccdf91df7b82239e0088bd7dab9743e0",
+          "size": 5153,
+          "pathname": "books/continuous-proving/chapters/9db257f205b321d9/chapter-005.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving/chapters/9db257f205b321d9/chapter-005.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/continuous-proving/continuous-proving-chapters/chapter-006.html",
+          "relativePath": "chapter-006.html",
+          "sha256": "a13f70007200dda9ccda0d1ff54dfb9f7943c8b2a830cb31603b513463e59ab5",
+          "size": 3542,
+          "pathname": "books/continuous-proving/chapters/9db257f205b321d9/chapter-006.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving/chapters/9db257f205b321d9/chapter-006.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/continuous-proving/continuous-proving-chapters/chapter-007.html",
+          "relativePath": "chapter-007.html",
+          "sha256": "ecf957b01f604c8f41cfb73034ba22f689f125ebed4ce7e146d917c8b6f47d3f",
+          "size": 9611,
+          "pathname": "books/continuous-proving/chapters/9db257f205b321d9/chapter-007.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving/chapters/9db257f205b321d9/chapter-007.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/continuous-proving/continuous-proving-chapters/chapter-008.html",
+          "relativePath": "chapter-008.html",
+          "sha256": "bcd8163abc8fd5e9bd6e7c4857265724d60296c245ec69502f20eb29d452e40d",
+          "size": 17184,
+          "pathname": "books/continuous-proving/chapters/9db257f205b321d9/chapter-008.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving/chapters/9db257f205b321d9/chapter-008.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/continuous-proving/continuous-proving-chapters/chapter-009.html",
+          "relativePath": "chapter-009.html",
+          "sha256": "4e04c18ef3c5353327bef8599a5ff5268bd318aaf948a2f822d5d01802c41f18",
+          "size": 3593,
+          "pathname": "books/continuous-proving/chapters/9db257f205b321d9/chapter-009.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving/chapters/9db257f205b321d9/chapter-009.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/continuous-proving/continuous-proving-chapters/chapter-010.html",
+          "relativePath": "chapter-010.html",
+          "sha256": "9ab5ba3af8ff7e2bb12a3b10bb7efcae1135530892f9f8e96b5f01aa8b7ed93b",
+          "size": 3495,
+          "pathname": "books/continuous-proving/chapters/9db257f205b321d9/chapter-010.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving/chapters/9db257f205b321d9/chapter-010.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/continuous-proving/continuous-proving-chapters/chapter-011.html",
+          "relativePath": "chapter-011.html",
+          "sha256": "53daed90fe66db2ce7affca4ec2d443cab817123450a287af5516b522d1175f8",
+          "size": 3516,
+          "pathname": "books/continuous-proving/chapters/9db257f205b321d9/chapter-011.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving/chapters/9db257f205b321d9/chapter-011.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/continuous-proving/continuous-proving-chapters/chapter-012.html",
+          "relativePath": "chapter-012.html",
+          "sha256": "9eb621444c65d5c4862926b76c3f0e8a7e1a470fd0130e5b8fc924e9bc467887",
+          "size": 6990,
+          "pathname": "books/continuous-proving/chapters/9db257f205b321d9/chapter-012.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving/chapters/9db257f205b321d9/chapter-012.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/continuous-proving/continuous-proving-chapters/index.html",
+          "relativePath": "index.html",
+          "sha256": "0c64a33a2106497fdffbde279b12a0a73e2dfe34058be1c9a3acafeb03a18945",
+          "size": 5639,
+          "pathname": "books/continuous-proving/chapters/9db257f205b321d9/index.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving/chapters/9db257f205b321d9/index.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/continuous-proving/continuous-proving-chapters/sitemap.json",
+          "relativePath": "sitemap.json",
+          "sha256": "8719cc46820272e605261896ec6f70dbc33979757cf9e872bd2965a819a41304",
+          "size": 4465,
+          "pathname": "books/continuous-proving/chapters/9db257f205b321d9/sitemap.json",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving/chapters/9db257f205b321d9/sitemap.json",
           "skipped": false
         }
       ]

@@ -540,5 +540,12 @@ export const deliverableBooks = [
     "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/pdf/ab845aad320198c7-brattle.pdf",
     "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/epub/5fada4027257c027-brattle.epub",
     "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/brattle/cover/22cb685eb0433ad8-brattle-cover.png"
+  },
+  {
+    "slug": "continuous-proving",
+    "title": "Continuous Proving",
+    "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving/pdf/4c73a0b1bbe4737b-continuous-proving.pdf",
+    "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving/epub/71a5e0042ed0fa6f-continuous-proving.epub",
+    "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving/cover/9cd9f29b56a371ab-continuous-proving-cover.png"
   }
 ]
