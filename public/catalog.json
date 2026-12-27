@@ -2049,6 +2049,41 @@
       "lang": "en",
       "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/cover/06e2159a57b72b1f-blean-cover.png",
       "headboard": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/headboard/6de24aef0d028ead-blean-headboard.png"
+    },
+    {
+      "slug": "orleans",
+      "title": "Orleans",
+      "author": "Alexy Khrabrov",
+      "kicker": "Lean 4 implemented in Rattle",
+      "description": "How a new Lean checker went from 60.7 to 8.35 seconds on Mathlib, and what three identical executables with different proofs taught us about Rat, the Den and continuous proving across languages.",
+      "accent": "#075968",
+      "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/pdf/7c4a49618299750b-orleans.pdf",
+      "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/epub/ca2c21b5c334ccd3-orleans.epub",
+      "html": "/read/orleans/",
+      "htmlChapters": "/read/orleans/chapters/",
+      "htmlSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/html/d4d02048144ffea0-orleans.html",
+      "htmlChaptersSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/chapters/f74efe43e46f507e/index.html",
+      "tags": [
+        "Lean",
+        "Rattle",
+        "Mathlib",
+        "Rat",
+        "Continuous proving",
+        "Formal verification"
+      ],
+      "headboardLayout": "banner",
+      "shelf": "formal-verification",
+      "shelves": [
+        "formal-verification",
+        "programming",
+        "querygraph"
+      ],
+      "source": "https://github.com/querygraph/orleans/tree/astra/orleans-book",
+      "lang": "en",
+      "tutorialSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/tutorial/b479cc0b31462323-orleans-lab.html",
+      "tutorial": "/learn/orleans/",
+      "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/cover/ddee4c4edf7ce5de-orleans-cover.png",
+      "headboard": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/headboard/fb7e2ea7725b39cb-orleans-headboard.png"
     }
   ]
 }

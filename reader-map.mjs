@@ -500,5 +500,12 @@ export const readerBooks = [
     "htmlSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/html/8e6d02461000f9fa-blean.html",
     "htmlChaptersSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/chapters/13c094bfcfa3a2ca/index.html",
     "htmlChaptersBase": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/chapters/13c094bfcfa3a2ca"
+  },
+  {
+    "slug": "orleans",
+    "htmlSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/html/d4d02048144ffea0-orleans.html",
+    "htmlChaptersSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/chapters/f74efe43e46f507e/index.html",
+    "htmlChaptersBase": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/chapters/f74efe43e46f507e",
+    "tutorialSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/tutorial/b479cc0b31462323-orleans-lab.html"
   }
 ]

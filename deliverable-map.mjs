@@ -561,5 +561,12 @@ export const deliverableBooks = [
     "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/pdf/6dc21ea817f05552-blean.pdf",
     "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/epub/486e144d12472062-blean.epub",
     "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/cover/06e2159a57b72b1f-blean-cover.png"
+  },
+  {
+    "slug": "orleans",
+    "title": "Orleans",
+    "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/pdf/7c4a49618299750b-orleans.pdf",
+    "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/epub/ca2c21b5c334ccd3-orleans.epub",
+    "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/cover/ddee4c4edf7ce5de-orleans-cover.png"
   }
 ]

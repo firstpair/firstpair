@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T23:26:29.063Z",
+  "updatedAt": "2026-12-27T23:31:13.836Z",
   "books": {
     "typesec": {
       "updatedAt": "2026-12-19T22:08:54.343Z",
@@ -38244,6 +38244,319 @@
           ]
         }
       }
+    },
+    "orleans": {
+      "updatedAt": "2026-12-27T23:31:13.834Z",
+      "dryRun": false,
+      "units": {
+        "pdf": {
+          "kind": "pdf",
+          "localPath": "book-uploads/staging/orleans/orleans.pdf",
+          "sha256": "7c4a49618299750bb68f2156ac46ef28884cfd80be6aebb9bfaa3b4d848955b4",
+          "size": 4386407,
+          "pathname": "books/orleans/pdf/7c4a49618299750b-orleans.pdf",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/pdf/7c4a49618299750b-orleans.pdf",
+          "skipped": false
+        },
+        "epub": {
+          "kind": "epub",
+          "localPath": "book-uploads/staging/orleans/orleans.epub",
+          "sha256": "ca2c21b5c334ccd3b66c05454c28c23aaf548de42332387ee09236b2cb0e85cf",
+          "size": 3066101,
+          "pathname": "books/orleans/epub/ca2c21b5c334ccd3-orleans.epub",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/epub/ca2c21b5c334ccd3-orleans.epub",
+          "skipped": false
+        },
+        "html": {
+          "kind": "html",
+          "localPath": "book-uploads/staging/orleans/orleans.html",
+          "sha256": "d4d02048144ffea01a1c741463faef0e370e0baf99c350e7547d81a96dab6c2a",
+          "size": 4843811,
+          "pathname": "books/orleans/html/d4d02048144ffea0-orleans.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/html/d4d02048144ffea0-orleans.html",
+          "skipped": false
+        },
+        "tutorial": {
+          "kind": "tutorial",
+          "localPath": "book-uploads/staging/orleans/orleans-lab.html",
+          "sha256": "b479cc0b31462323609d918db05e09874d04bc35be8e6ee88702afe822b68cd8",
+          "size": 3870462,
+          "pathname": "books/orleans/tutorial/b479cc0b31462323-orleans-lab.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/tutorial/b479cc0b31462323-orleans-lab.html",
+          "skipped": false
+        },
+        "cover": {
+          "kind": "cover",
+          "localPath": "book-uploads/staging/orleans/orleans-cover.png",
+          "sha256": "ddee4c4edf7ce5de4cc7cd2193b7004184fa223d2c581443643d04c7cd1b7849",
+          "size": 2434485,
+          "pathname": "books/orleans/cover/ddee4c4edf7ce5de-orleans-cover.png",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/cover/ddee4c4edf7ce5de-orleans-cover.png",
+          "skipped": false
+        },
+        "headboard": {
+          "kind": "headboard",
+          "localPath": "book-uploads/staging/orleans/orleans-headboard.png",
+          "sha256": "fb7e2ea7725b39cb8ead1bf130f7052dce345b0b91ea1415cd811ccd53ff60ea",
+          "size": 2835943,
+          "pathname": "books/orleans/headboard/fb7e2ea7725b39cb-orleans-headboard.png",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/headboard/fb7e2ea7725b39cb-orleans-headboard.png",
+          "skipped": false
+        },
+        "htmlChapters": {
+          "kind": "htmlChapters",
+          "localPath": "book-uploads/staging/orleans/orleans-chapters",
+          "sha256": "f74efe43e46f507ea0c1099b05ce383d706411431eca9511e95720868b64aae7",
+          "pathnamePrefix": "books/orleans/chapters/f74efe43e46f507e",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/chapters/f74efe43e46f507e/index.html",
+          "skipped": false,
+          "files": [
+            {
+              "localPath": "book-uploads/staging/orleans/orleans-chapters/book.css",
+              "relativePath": "book.css",
+              "sha256": "87bc92cd5e6d087f33298350770470a61f6890903a3926022dc717fa07ed077d",
+              "size": 4823,
+              "pathname": "books/orleans/chapters/f74efe43e46f507e/book.css",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/chapters/f74efe43e46f507e/book.css",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/orleans/orleans-chapters/chapter-001.html",
+              "relativePath": "chapter-001.html",
+              "sha256": "d69f52b880a23b0fb8c2f05eacb6b93a6babd47f842b0497f5438b7ee5e6668c",
+              "size": 12329,
+              "pathname": "books/orleans/chapters/f74efe43e46f507e/chapter-001.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/chapters/f74efe43e46f507e/chapter-001.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/orleans/orleans-chapters/chapter-002.html",
+              "relativePath": "chapter-002.html",
+              "sha256": "b853e0ab252bbbe53981cf00c64ea771e110cab2265d9bb8aa2c01912c32899b",
+              "size": 19170,
+              "pathname": "books/orleans/chapters/f74efe43e46f507e/chapter-002.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/chapters/f74efe43e46f507e/chapter-002.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/orleans/orleans-chapters/chapter-003.html",
+              "relativePath": "chapter-003.html",
+              "sha256": "01f9c4587ee7e6442ffa4c789c5f27552f453e5b58e6c483a2aef8f7c083a5e5",
+              "size": 14356,
+              "pathname": "books/orleans/chapters/f74efe43e46f507e/chapter-003.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/chapters/f74efe43e46f507e/chapter-003.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/orleans/orleans-chapters/chapter-004.html",
+              "relativePath": "chapter-004.html",
+              "sha256": "1bd1739cab46eab17c3982bd03dc2da36091b9333a44dfd74c5a505d2e6c5f9b",
+              "size": 12913,
+              "pathname": "books/orleans/chapters/f74efe43e46f507e/chapter-004.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/chapters/f74efe43e46f507e/chapter-004.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/orleans/orleans-chapters/chapter-005.html",
+              "relativePath": "chapter-005.html",
+              "sha256": "068b9031af62ba36ef1ea275cce30d45cd40cfb25da40b0e50bef165c4d7c422",
+              "size": 14093,
+              "pathname": "books/orleans/chapters/f74efe43e46f507e/chapter-005.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/chapters/f74efe43e46f507e/chapter-005.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/orleans/orleans-chapters/chapter-006.html",
+              "relativePath": "chapter-006.html",
+              "sha256": "78d83faab6ec6ce7d5d89e5781f4d041fe685738c3252939675324a024bcd018",
+              "size": 14084,
+              "pathname": "books/orleans/chapters/f74efe43e46f507e/chapter-006.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/chapters/f74efe43e46f507e/chapter-006.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/orleans/orleans-chapters/chapter-007.html",
+              "relativePath": "chapter-007.html",
+              "sha256": "4a3ffeba22defd1b367894a8460ce77917c3170a4c04de1cf9e28a47d749b6f8",
+              "size": 17480,
+              "pathname": "books/orleans/chapters/f74efe43e46f507e/chapter-007.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/chapters/f74efe43e46f507e/chapter-007.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/orleans/orleans-chapters/chapter-008.html",
+              "relativePath": "chapter-008.html",
+              "sha256": "8a969a6f0d193661a439964517ed2bc16ca1c7fe0fdd4e1867212809f1760f1f",
+              "size": 14469,
+              "pathname": "books/orleans/chapters/f74efe43e46f507e/chapter-008.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/chapters/f74efe43e46f507e/chapter-008.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/orleans/orleans-chapters/chapter-009.html",
+              "relativePath": "chapter-009.html",
+              "sha256": "3c190ada245652881846e8cd522b593fb8e42639cc24a434300808857133475d",
+              "size": 19854,
+              "pathname": "books/orleans/chapters/f74efe43e46f507e/chapter-009.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/chapters/f74efe43e46f507e/chapter-009.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/orleans/orleans-chapters/chapter-010.html",
+              "relativePath": "chapter-010.html",
+              "sha256": "907f707c2eb693121c16ad15ca5811722e07d6c5357379a363ea599a08ee1838",
+              "size": 16297,
+              "pathname": "books/orleans/chapters/f74efe43e46f507e/chapter-010.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/chapters/f74efe43e46f507e/chapter-010.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/orleans/orleans-chapters/chapter-011.html",
+              "relativePath": "chapter-011.html",
+              "sha256": "402c1905b464d180db52f147df7ac1ff1e3546bc47b1d5d323af0470dcb4285f",
+              "size": 18687,
+              "pathname": "books/orleans/chapters/f74efe43e46f507e/chapter-011.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/chapters/f74efe43e46f507e/chapter-011.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/orleans/orleans-chapters/chapter-012.html",
+              "relativePath": "chapter-012.html",
+              "sha256": "9f47628c1374a915d2c8631e542dbad0903f8c35e3de32a65770648ae4cde40a",
+              "size": 18571,
+              "pathname": "books/orleans/chapters/f74efe43e46f507e/chapter-012.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/chapters/f74efe43e46f507e/chapter-012.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/orleans/orleans-chapters/chapter-013.html",
+              "relativePath": "chapter-013.html",
+              "sha256": "951a1bceebc79c825627d2794aa68feb400d221781e28f46ffbc9bb933f07290",
+              "size": 16833,
+              "pathname": "books/orleans/chapters/f74efe43e46f507e/chapter-013.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/chapters/f74efe43e46f507e/chapter-013.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/orleans/orleans-chapters/chapter-014.html",
+              "relativePath": "chapter-014.html",
+              "sha256": "136881e5973b1dd6de2c2fb283a57db97953ac474fe70fce41d73f5fdc9e5974",
+              "size": 15593,
+              "pathname": "books/orleans/chapters/f74efe43e46f507e/chapter-014.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/chapters/f74efe43e46f507e/chapter-014.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/orleans/orleans-chapters/chapter-015.html",
+              "relativePath": "chapter-015.html",
+              "sha256": "2c40e602e84f15f496cdfab9e17bc24ff97bb32216465dab297a78498b172465",
+              "size": 18187,
+              "pathname": "books/orleans/chapters/f74efe43e46f507e/chapter-015.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/chapters/f74efe43e46f507e/chapter-015.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/orleans/orleans-chapters/chapter-016.html",
+              "relativePath": "chapter-016.html",
+              "sha256": "9a5229dddfed03420ed1af19ebe930adb3566105e14643eab2a98f6ab97111ae",
+              "size": 15277,
+              "pathname": "books/orleans/chapters/f74efe43e46f507e/chapter-016.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/chapters/f74efe43e46f507e/chapter-016.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/orleans/orleans-chapters/chapter-017.html",
+              "relativePath": "chapter-017.html",
+              "sha256": "794116f157ea20209a62f140ed63bcc95778389d013ef59c8d7eb80c6e88f5bb",
+              "size": 20674,
+              "pathname": "books/orleans/chapters/f74efe43e46f507e/chapter-017.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/chapters/f74efe43e46f507e/chapter-017.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/orleans/orleans-chapters/figures/cycle.png",
+              "relativePath": "figures/cycle.png",
+              "sha256": "35a78403fc622f334c914d0b3f0ec0c3be7ecdc7e02f76214a1902d1a78f74fd",
+              "size": 116340,
+              "pathname": "books/orleans/chapters/f74efe43e46f507e/figures/cycle.png",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/chapters/f74efe43e46f507e/figures/cycle.png",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/orleans/orleans-chapters/figures/kernels.png",
+              "relativePath": "figures/kernels.png",
+              "sha256": "7017f8b9620d383332e05edffa547822804c7733b3dd98510c3408e748ca65eb",
+              "size": 88364,
+              "pathname": "books/orleans/chapters/f74efe43e46f507e/figures/kernels.png",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/chapters/f74efe43e46f507e/figures/kernels.png",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/orleans/orleans-chapters/figures/obligation.png",
+              "relativePath": "figures/obligation.png",
+              "sha256": "b041e36d707d4cc412e0cdc9d5c42b23ed13ccc956c6518476271cc84f6465eb",
+              "size": 94671,
+              "pathname": "books/orleans/chapters/f74efe43e46f507e/figures/obligation.png",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/chapters/f74efe43e46f507e/figures/obligation.png",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/orleans/orleans-chapters/figures/order.png",
+              "relativePath": "figures/order.png",
+              "sha256": "7e3646635f72edc0c35a842ebaff4ddd24d315a821d33aec7bc02313a44b446f",
+              "size": 84238,
+              "pathname": "books/orleans/chapters/f74efe43e46f507e/figures/order.png",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/chapters/f74efe43e46f507e/figures/order.png",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/orleans/orleans-chapters/figures/reading.png",
+              "relativePath": "figures/reading.png",
+              "sha256": "0c4fd32a2b883c3664748b2e0066d066a6c4cced8dd32534cfcc645e11722bc7",
+              "size": 87261,
+              "pathname": "books/orleans/chapters/f74efe43e46f507e/figures/reading.png",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/chapters/f74efe43e46f507e/figures/reading.png",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/orleans/orleans-chapters/figures/receipts.png",
+              "relativePath": "figures/receipts.png",
+              "sha256": "7bb7cb0e7e473369b389a970d2b17a7dfca713e6bd186674a69cc94b25a51bd0",
+              "size": 91892,
+              "pathname": "books/orleans/chapters/f74efe43e46f507e/figures/receipts.png",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/chapters/f74efe43e46f507e/figures/receipts.png",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/orleans/orleans-chapters/figures/word.png",
+              "relativePath": "figures/word.png",
+              "sha256": "dbe67b1ececa824ad7a0ad48300fab31d6d30f648402aaca67c5f7ee0bf5dbb0",
+              "size": 59502,
+              "pathname": "books/orleans/chapters/f74efe43e46f507e/figures/word.png",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/chapters/f74efe43e46f507e/figures/word.png",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/orleans/orleans-chapters/index.html",
+              "relativePath": "index.html",
+              "sha256": "15947ebfc343c2d21f1fa80ae0cff3bd1bae2bfad625e2852db7a900f3063878",
+              "size": 3801552,
+              "pathname": "books/orleans/chapters/f74efe43e46f507e/index.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/chapters/f74efe43e46f507e/index.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/orleans/orleans-chapters/sitemap.json",
+              "relativePath": "sitemap.json",
+              "sha256": "cb2b9af5e8662a1c467862db2896cfc7a1009233a8038087d664d0f1ce7edba1",
+              "size": 18353,
+              "pathname": "books/orleans/chapters/f74efe43e46f507e/sitemap.json",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/chapters/f74efe43e46f507e/sitemap.json",
+              "skipped": false
+            }
+          ]
+        }
+      }
     }
   },
   "objects": {
@@ -43311,6 +43624,36 @@
       "pathname": "books/blean/html/8e6d02461000f9fa-blean.html",
       "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/html/8e6d02461000f9fa-blean.html",
       "size": 1253862
+    },
+    "7c4a49618299750bb68f2156ac46ef28884cfd80be6aebb9bfaa3b4d848955b4:4386407": {
+      "pathname": "books/orleans/pdf/7c4a49618299750b-orleans.pdf",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/pdf/7c4a49618299750b-orleans.pdf",
+      "size": 4386407
+    },
+    "ca2c21b5c334ccd3b66c05454c28c23aaf548de42332387ee09236b2cb0e85cf:3066101": {
+      "pathname": "books/orleans/epub/ca2c21b5c334ccd3-orleans.epub",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/epub/ca2c21b5c334ccd3-orleans.epub",
+      "size": 3066101
+    },
+    "d4d02048144ffea01a1c741463faef0e370e0baf99c350e7547d81a96dab6c2a:4843811": {
+      "pathname": "books/orleans/html/d4d02048144ffea0-orleans.html",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/html/d4d02048144ffea0-orleans.html",
+      "size": 4843811
+    },
+    "b479cc0b31462323609d918db05e09874d04bc35be8e6ee88702afe822b68cd8:3870462": {
+      "pathname": "books/orleans/tutorial/b479cc0b31462323-orleans-lab.html",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/tutorial/b479cc0b31462323-orleans-lab.html",
+      "size": 3870462
+    },
+    "ddee4c4edf7ce5de4cc7cd2193b7004184fa223d2c581443643d04c7cd1b7849:2434485": {
+      "pathname": "books/orleans/cover/ddee4c4edf7ce5de-orleans-cover.png",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/cover/ddee4c4edf7ce5de-orleans-cover.png",
+      "size": 2434485
+    },
+    "fb7e2ea7725b39cb8ead1bf130f7052dce345b0b91ea1415cd811ccd53ff60ea:2835943": {
+      "pathname": "books/orleans/headboard/fb7e2ea7725b39cb-orleans-headboard.png",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/headboard/fb7e2ea7725b39cb-orleans-headboard.png",
+      "size": 2835943
     }
   },
   "chapterPackages": {
@@ -131903,6 +132246,255 @@
           "size": 25197,
           "pathname": "books/blean/chapters/13c094bfcfa3a2ca/sitemap.json",
           "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/blean/chapters/13c094bfcfa3a2ca/sitemap.json",
+          "skipped": false
+        }
+      ]
+    },
+    "f74efe43e46f507ea0c1099b05ce383d706411431eca9511e95720868b64aae7": {
+      "pathnamePrefix": "books/orleans/chapters/f74efe43e46f507e",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/chapters/f74efe43e46f507e/index.html",
+      "files": [
+        {
+          "localPath": "book-uploads/staging/orleans/orleans-chapters/book.css",
+          "relativePath": "book.css",
+          "sha256": "87bc92cd5e6d087f33298350770470a61f6890903a3926022dc717fa07ed077d",
+          "size": 4823,
+          "pathname": "books/orleans/chapters/f74efe43e46f507e/book.css",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/chapters/f74efe43e46f507e/book.css",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/orleans/orleans-chapters/chapter-001.html",
+          "relativePath": "chapter-001.html",
+          "sha256": "d69f52b880a23b0fb8c2f05eacb6b93a6babd47f842b0497f5438b7ee5e6668c",
+          "size": 12329,
+          "pathname": "books/orleans/chapters/f74efe43e46f507e/chapter-001.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/chapters/f74efe43e46f507e/chapter-001.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/orleans/orleans-chapters/chapter-002.html",
+          "relativePath": "chapter-002.html",
+          "sha256": "b853e0ab252bbbe53981cf00c64ea771e110cab2265d9bb8aa2c01912c32899b",
+          "size": 19170,
+          "pathname": "books/orleans/chapters/f74efe43e46f507e/chapter-002.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/chapters/f74efe43e46f507e/chapter-002.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/orleans/orleans-chapters/chapter-003.html",
+          "relativePath": "chapter-003.html",
+          "sha256": "01f9c4587ee7e6442ffa4c789c5f27552f453e5b58e6c483a2aef8f7c083a5e5",
+          "size": 14356,
+          "pathname": "books/orleans/chapters/f74efe43e46f507e/chapter-003.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/chapters/f74efe43e46f507e/chapter-003.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/orleans/orleans-chapters/chapter-004.html",
+          "relativePath": "chapter-004.html",
+          "sha256": "1bd1739cab46eab17c3982bd03dc2da36091b9333a44dfd74c5a505d2e6c5f9b",
+          "size": 12913,
+          "pathname": "books/orleans/chapters/f74efe43e46f507e/chapter-004.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/chapters/f74efe43e46f507e/chapter-004.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/orleans/orleans-chapters/chapter-005.html",
+          "relativePath": "chapter-005.html",
+          "sha256": "068b9031af62ba36ef1ea275cce30d45cd40cfb25da40b0e50bef165c4d7c422",
+          "size": 14093,
+          "pathname": "books/orleans/chapters/f74efe43e46f507e/chapter-005.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/chapters/f74efe43e46f507e/chapter-005.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/orleans/orleans-chapters/chapter-006.html",
+          "relativePath": "chapter-006.html",
+          "sha256": "78d83faab6ec6ce7d5d89e5781f4d041fe685738c3252939675324a024bcd018",
+          "size": 14084,
+          "pathname": "books/orleans/chapters/f74efe43e46f507e/chapter-006.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/chapters/f74efe43e46f507e/chapter-006.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/orleans/orleans-chapters/chapter-007.html",
+          "relativePath": "chapter-007.html",
+          "sha256": "4a3ffeba22defd1b367894a8460ce77917c3170a4c04de1cf9e28a47d749b6f8",
+          "size": 17480,
+          "pathname": "books/orleans/chapters/f74efe43e46f507e/chapter-007.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/chapters/f74efe43e46f507e/chapter-007.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/orleans/orleans-chapters/chapter-008.html",
+          "relativePath": "chapter-008.html",
+          "sha256": "8a969a6f0d193661a439964517ed2bc16ca1c7fe0fdd4e1867212809f1760f1f",
+          "size": 14469,
+          "pathname": "books/orleans/chapters/f74efe43e46f507e/chapter-008.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/chapters/f74efe43e46f507e/chapter-008.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/orleans/orleans-chapters/chapter-009.html",
+          "relativePath": "chapter-009.html",
+          "sha256": "3c190ada245652881846e8cd522b593fb8e42639cc24a434300808857133475d",
+          "size": 19854,
+          "pathname": "books/orleans/chapters/f74efe43e46f507e/chapter-009.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/chapters/f74efe43e46f507e/chapter-009.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/orleans/orleans-chapters/chapter-010.html",
+          "relativePath": "chapter-010.html",
+          "sha256": "907f707c2eb693121c16ad15ca5811722e07d6c5357379a363ea599a08ee1838",
+          "size": 16297,
+          "pathname": "books/orleans/chapters/f74efe43e46f507e/chapter-010.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/chapters/f74efe43e46f507e/chapter-010.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/orleans/orleans-chapters/chapter-011.html",
+          "relativePath": "chapter-011.html",
+          "sha256": "402c1905b464d180db52f147df7ac1ff1e3546bc47b1d5d323af0470dcb4285f",
+          "size": 18687,
+          "pathname": "books/orleans/chapters/f74efe43e46f507e/chapter-011.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/chapters/f74efe43e46f507e/chapter-011.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/orleans/orleans-chapters/chapter-012.html",
+          "relativePath": "chapter-012.html",
+          "sha256": "9f47628c1374a915d2c8631e542dbad0903f8c35e3de32a65770648ae4cde40a",
+          "size": 18571,
+          "pathname": "books/orleans/chapters/f74efe43e46f507e/chapter-012.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/chapters/f74efe43e46f507e/chapter-012.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/orleans/orleans-chapters/chapter-013.html",
+          "relativePath": "chapter-013.html",
+          "sha256": "951a1bceebc79c825627d2794aa68feb400d221781e28f46ffbc9bb933f07290",
+          "size": 16833,
+          "pathname": "books/orleans/chapters/f74efe43e46f507e/chapter-013.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/chapters/f74efe43e46f507e/chapter-013.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/orleans/orleans-chapters/chapter-014.html",
+          "relativePath": "chapter-014.html",
+          "sha256": "136881e5973b1dd6de2c2fb283a57db97953ac474fe70fce41d73f5fdc9e5974",
+          "size": 15593,
+          "pathname": "books/orleans/chapters/f74efe43e46f507e/chapter-014.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/chapters/f74efe43e46f507e/chapter-014.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/orleans/orleans-chapters/chapter-015.html",
+          "relativePath": "chapter-015.html",
+          "sha256": "2c40e602e84f15f496cdfab9e17bc24ff97bb32216465dab297a78498b172465",
+          "size": 18187,
+          "pathname": "books/orleans/chapters/f74efe43e46f507e/chapter-015.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/chapters/f74efe43e46f507e/chapter-015.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/orleans/orleans-chapters/chapter-016.html",
+          "relativePath": "chapter-016.html",
+          "sha256": "9a5229dddfed03420ed1af19ebe930adb3566105e14643eab2a98f6ab97111ae",
+          "size": 15277,
+          "pathname": "books/orleans/chapters/f74efe43e46f507e/chapter-016.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/chapters/f74efe43e46f507e/chapter-016.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/orleans/orleans-chapters/chapter-017.html",
+          "relativePath": "chapter-017.html",
+          "sha256": "794116f157ea20209a62f140ed63bcc95778389d013ef59c8d7eb80c6e88f5bb",
+          "size": 20674,
+          "pathname": "books/orleans/chapters/f74efe43e46f507e/chapter-017.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/chapters/f74efe43e46f507e/chapter-017.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/orleans/orleans-chapters/figures/cycle.png",
+          "relativePath": "figures/cycle.png",
+          "sha256": "35a78403fc622f334c914d0b3f0ec0c3be7ecdc7e02f76214a1902d1a78f74fd",
+          "size": 116340,
+          "pathname": "books/orleans/chapters/f74efe43e46f507e/figures/cycle.png",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/chapters/f74efe43e46f507e/figures/cycle.png",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/orleans/orleans-chapters/figures/kernels.png",
+          "relativePath": "figures/kernels.png",
+          "sha256": "7017f8b9620d383332e05edffa547822804c7733b3dd98510c3408e748ca65eb",
+          "size": 88364,
+          "pathname": "books/orleans/chapters/f74efe43e46f507e/figures/kernels.png",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/chapters/f74efe43e46f507e/figures/kernels.png",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/orleans/orleans-chapters/figures/obligation.png",
+          "relativePath": "figures/obligation.png",
+          "sha256": "b041e36d707d4cc412e0cdc9d5c42b23ed13ccc956c6518476271cc84f6465eb",
+          "size": 94671,
+          "pathname": "books/orleans/chapters/f74efe43e46f507e/figures/obligation.png",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/chapters/f74efe43e46f507e/figures/obligation.png",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/orleans/orleans-chapters/figures/order.png",
+          "relativePath": "figures/order.png",
+          "sha256": "7e3646635f72edc0c35a842ebaff4ddd24d315a821d33aec7bc02313a44b446f",
+          "size": 84238,
+          "pathname": "books/orleans/chapters/f74efe43e46f507e/figures/order.png",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/chapters/f74efe43e46f507e/figures/order.png",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/orleans/orleans-chapters/figures/reading.png",
+          "relativePath": "figures/reading.png",
+          "sha256": "0c4fd32a2b883c3664748b2e0066d066a6c4cced8dd32534cfcc645e11722bc7",
+          "size": 87261,
+          "pathname": "books/orleans/chapters/f74efe43e46f507e/figures/reading.png",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/chapters/f74efe43e46f507e/figures/reading.png",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/orleans/orleans-chapters/figures/receipts.png",
+          "relativePath": "figures/receipts.png",
+          "sha256": "7bb7cb0e7e473369b389a970d2b17a7dfca713e6bd186674a69cc94b25a51bd0",
+          "size": 91892,
+          "pathname": "books/orleans/chapters/f74efe43e46f507e/figures/receipts.png",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/chapters/f74efe43e46f507e/figures/receipts.png",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/orleans/orleans-chapters/figures/word.png",
+          "relativePath": "figures/word.png",
+          "sha256": "dbe67b1ececa824ad7a0ad48300fab31d6d30f648402aaca67c5f7ee0bf5dbb0",
+          "size": 59502,
+          "pathname": "books/orleans/chapters/f74efe43e46f507e/figures/word.png",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/chapters/f74efe43e46f507e/figures/word.png",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/orleans/orleans-chapters/index.html",
+          "relativePath": "index.html",
+          "sha256": "15947ebfc343c2d21f1fa80ae0cff3bd1bae2bfad625e2852db7a900f3063878",
+          "size": 3801552,
+          "pathname": "books/orleans/chapters/f74efe43e46f507e/index.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/chapters/f74efe43e46f507e/index.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/orleans/orleans-chapters/sitemap.json",
+          "relativePath": "sitemap.json",
+          "sha256": "cb2b9af5e8662a1c467862db2896cfc7a1009233a8038087d664d0f1ce7edba1",
+          "size": 18353,
+          "pathname": "books/orleans/chapters/f74efe43e46f507e/sitemap.json",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/chapters/f74efe43e46f507e/sitemap.json",
           "skipped": false
         }
       ]
