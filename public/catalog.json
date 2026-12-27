@@ -1944,6 +1944,39 @@
       "lang": "en",
       "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving/cover/9cd9f29b56a371ab-continuous-proving-cover.png",
       "headboard": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving/headboard/b36a88fbd1ff22d1-continuous-proving-headboard.png"
+    },
+    {
+      "slug": "pluplu",
+      "title": "PluPlu",
+      "author": "Alexy Khrabrov",
+      "kicker": "A fast C++ port of Lean",
+      "description": "The last of four Lean kernels we built checked Mathlib fastest by elapsed time. Why did the oldest language win? Change one byte of a proof, catch a mistake that vanishes when you shorten the test, and rebuild all nineteen C++ files with FTLC in a fifth of a second.",
+      "accent": "#99351e",
+      "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/pluplu/pdf/400f73ebe6d8c754-pluplu.pdf",
+      "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/pluplu/epub/9c3245081f24d117-pluplu.epub",
+      "html": "/read/pluplu/",
+      "htmlChapters": "/read/pluplu/chapters/",
+      "htmlSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/pluplu/html/33fecac531f175f6-pluplu.html",
+      "htmlChaptersSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/pluplu/chapters/19fed27ce4cb1210/index.html",
+      "tags": [
+        "PluPlu",
+        "Lean",
+        "C++",
+        "FTLC",
+        "Proof checker",
+        "Mathlib",
+        "Continuous proving"
+      ],
+      "headboardLayout": "banner",
+      "shelf": "programming",
+      "shelves": [
+        "programming",
+        "querygraph"
+      ],
+      "source": "https://github.com/firstpair/pluplu/tree/guide",
+      "lang": "en",
+      "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/pluplu/cover/b2d7376b4f479db3-pluplu-cover.png",
+      "headboard": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/pluplu/headboard/f9a4261703daaa43-pluplu-headboard.png"
     }
   ]
 }

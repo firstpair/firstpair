@@ -488,5 +488,11 @@ export const readerBooks = [
     "htmlSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving/html/79273ffd8c482eb1-continuous-proving.html",
     "htmlChaptersSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving/chapters/2b9419c4627bd8a8/index.html",
     "htmlChaptersBase": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving/chapters/2b9419c4627bd8a8"
+  },
+  {
+    "slug": "pluplu",
+    "htmlSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/pluplu/html/33fecac531f175f6-pluplu.html",
+    "htmlChaptersSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/pluplu/chapters/19fed27ce4cb1210/index.html",
+    "htmlChaptersBase": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/pluplu/chapters/19fed27ce4cb1210"
   }
 ]

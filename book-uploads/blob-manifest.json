@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T21:38:07.719Z",
+  "updatedAt": "2026-12-27T21:43:20.023Z",
   "books": {
     "typesec": {
       "updatedAt": "2026-12-19T22:08:54.343Z",
@@ -37654,6 +37654,229 @@
           ]
         }
       }
+    },
+    "pluplu": {
+      "updatedAt": "2026-12-27T21:43:20.023Z",
+      "dryRun": false,
+      "units": {
+        "pdf": {
+          "kind": "pdf",
+          "localPath": "book-uploads/staging/pluplu/pluplu.pdf",
+          "sha256": "400f73ebe6d8c75476e5a906044c7af1aaec8f6d9e0ee27ba4302e633556b9e2",
+          "size": 7344167,
+          "pathname": "books/pluplu/pdf/400f73ebe6d8c754-pluplu.pdf",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/pluplu/pdf/400f73ebe6d8c754-pluplu.pdf",
+          "skipped": true
+        },
+        "epub": {
+          "kind": "epub",
+          "localPath": "book-uploads/staging/pluplu/pluplu.epub",
+          "sha256": "9c3245081f24d117aefb0bf36732ba63a7894638bd6af82e4387e12c379126cd",
+          "size": 7313675,
+          "pathname": "books/pluplu/epub/9c3245081f24d117-pluplu.epub",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/pluplu/epub/9c3245081f24d117-pluplu.epub",
+          "skipped": true
+        },
+        "html": {
+          "kind": "html",
+          "localPath": "book-uploads/staging/pluplu/pluplu.html",
+          "sha256": "33fecac531f175f66e2e259d8d4392c1c84a8493c876786eb41f7477102492d3",
+          "size": 3561796,
+          "pathname": "books/pluplu/html/33fecac531f175f6-pluplu.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/pluplu/html/33fecac531f175f6-pluplu.html",
+          "skipped": true
+        },
+        "cover": {
+          "kind": "cover",
+          "localPath": "book-uploads/staging/pluplu/pluplu-cover.png",
+          "sha256": "b2d7376b4f479db3069c017033d4663b1c04f592518dae73ac5f69f01a067951",
+          "size": 2420413,
+          "pathname": "books/pluplu/cover/b2d7376b4f479db3-pluplu-cover.png",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/pluplu/cover/b2d7376b4f479db3-pluplu-cover.png",
+          "skipped": true
+        },
+        "headboard": {
+          "kind": "headboard",
+          "localPath": "book-uploads/staging/pluplu/pluplu-headboard.png",
+          "sha256": "f9a4261703daaa436e2be3b667c4fe41199953bcd950ca106b1b302ce6bd82e1",
+          "size": 2450908,
+          "pathname": "books/pluplu/headboard/f9a4261703daaa43-pluplu-headboard.png",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/pluplu/headboard/f9a4261703daaa43-pluplu-headboard.png",
+          "skipped": false
+        },
+        "htmlChapters": {
+          "kind": "htmlChapters",
+          "localPath": "book-uploads/staging/pluplu/pluplu-chapters",
+          "sha256": "19fed27ce4cb12108e19d8719ace1a642ecdf6a28035f5d85abce01a18096918",
+          "pathnamePrefix": "books/pluplu/chapters/19fed27ce4cb1210",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/pluplu/chapters/19fed27ce4cb1210/index.html",
+          "skipped": false,
+          "files": [
+            {
+              "localPath": "book-uploads/staging/pluplu/pluplu-chapters/book.css",
+              "relativePath": "book.css",
+              "sha256": "ce9573f2af2bef569c440a3deba90646ce3945ba27a5bbed05cc491dff0c725a",
+              "size": 2544,
+              "pathname": "books/pluplu/chapters/19fed27ce4cb1210/book.css",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/pluplu/chapters/19fed27ce4cb1210/book.css",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/pluplu/pluplu-chapters/chapter-001.html",
+              "relativePath": "chapter-001.html",
+              "sha256": "5a5f98f865abdad79b6640304fe89c6b98cc2f27688288d9bd2c81179ef4b95d",
+              "size": 6520,
+              "pathname": "books/pluplu/chapters/19fed27ce4cb1210/chapter-001.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/pluplu/chapters/19fed27ce4cb1210/chapter-001.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/pluplu/pluplu-chapters/chapter-002.html",
+              "relativePath": "chapter-002.html",
+              "sha256": "7ff7126c49234f8f6e0a2a10233a45719cbafef5de14e9c279b04fbdaacd2a80",
+              "size": 11464,
+              "pathname": "books/pluplu/chapters/19fed27ce4cb1210/chapter-002.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/pluplu/chapters/19fed27ce4cb1210/chapter-002.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/pluplu/pluplu-chapters/chapter-003.html",
+              "relativePath": "chapter-003.html",
+              "sha256": "37f705ff685f60c4e54a614abb834a11a18fae8ef33de245bc63f9d7cf5f9297",
+              "size": 10189,
+              "pathname": "books/pluplu/chapters/19fed27ce4cb1210/chapter-003.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/pluplu/chapters/19fed27ce4cb1210/chapter-003.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/pluplu/pluplu-chapters/chapter-004.html",
+              "relativePath": "chapter-004.html",
+              "sha256": "c63191237531079319fb80eea04c23fb5c7b78674e501e91c4b1c91177566880",
+              "size": 10094,
+              "pathname": "books/pluplu/chapters/19fed27ce4cb1210/chapter-004.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/pluplu/chapters/19fed27ce4cb1210/chapter-004.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/pluplu/pluplu-chapters/chapter-005.html",
+              "relativePath": "chapter-005.html",
+              "sha256": "9ee8b00793186fc8596fea70dc4b0bcab08659b402a78213ccbc8f40660c6100",
+              "size": 11238,
+              "pathname": "books/pluplu/chapters/19fed27ce4cb1210/chapter-005.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/pluplu/chapters/19fed27ce4cb1210/chapter-005.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/pluplu/pluplu-chapters/chapter-006.html",
+              "relativePath": "chapter-006.html",
+              "sha256": "dba4ca3e014329ff80ac2d3f83d3b3e92b059ac4cc4a7b0b26b7156b8772da52",
+              "size": 10373,
+              "pathname": "books/pluplu/chapters/19fed27ce4cb1210/chapter-006.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/pluplu/chapters/19fed27ce4cb1210/chapter-006.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/pluplu/pluplu-chapters/chapter-007.html",
+              "relativePath": "chapter-007.html",
+              "sha256": "c9d58512ffe4c26d98caeff6e91a1941e1fdc6e4cc66b005ea134f98faea49f8",
+              "size": 11883,
+              "pathname": "books/pluplu/chapters/19fed27ce4cb1210/chapter-007.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/pluplu/chapters/19fed27ce4cb1210/chapter-007.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/pluplu/pluplu-chapters/chapter-008.html",
+              "relativePath": "chapter-008.html",
+              "sha256": "9ba2efe828bf8b4b5b1821934be01832f93b6d90534ac69684e034b80c2d1a71",
+              "size": 7873,
+              "pathname": "books/pluplu/chapters/19fed27ce4cb1210/chapter-008.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/pluplu/chapters/19fed27ce4cb1210/chapter-008.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/pluplu/pluplu-chapters/chapter-009.html",
+              "relativePath": "chapter-009.html",
+              "sha256": "95ea44499be72346e462073c4384268896e5c8bde73c5a4d10d3bcb365c75ad9",
+              "size": 7120,
+              "pathname": "books/pluplu/chapters/19fed27ce4cb1210/chapter-009.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/pluplu/chapters/19fed27ce4cb1210/chapter-009.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/pluplu/pluplu-chapters/chapter-010.html",
+              "relativePath": "chapter-010.html",
+              "sha256": "e7bdc1a3c40baee6827b308014e8003cd8849596d754a50de7717fec1523a505",
+              "size": 10349,
+              "pathname": "books/pluplu/chapters/19fed27ce4cb1210/chapter-010.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/pluplu/chapters/19fed27ce4cb1210/chapter-010.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/pluplu/pluplu-chapters/chapter-011.html",
+              "relativePath": "chapter-011.html",
+              "sha256": "46c4f06204059ded4f58eaf62e64ec236ba841da38352498195ef357621f9c28",
+              "size": 11872,
+              "pathname": "books/pluplu/chapters/19fed27ce4cb1210/chapter-011.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/pluplu/chapters/19fed27ce4cb1210/chapter-011.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/pluplu/pluplu-chapters/guide/art/clocks.png",
+              "relativePath": "guide/art/clocks.png",
+              "sha256": "94b159278f621c27e7ff32d03f144341e387f66d784d6700db0b146a380e5581",
+              "size": 84279,
+              "pathname": "books/pluplu/chapters/19fed27ce4cb1210/guide/art/clocks.png",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/pluplu/chapters/19fed27ce4cb1210/guide/art/clocks.png",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/pluplu/pluplu-chapters/guide/art/pluplu-headboard.png",
+              "relativePath": "guide/art/pluplu-headboard.png",
+              "sha256": "f9a4261703daaa436e2be3b667c4fe41199953bcd950ca106b1b302ce6bd82e1",
+              "size": 2450908,
+              "pathname": "books/pluplu/chapters/19fed27ce4cb1210/guide/art/pluplu-headboard.png",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/pluplu/chapters/19fed27ce4cb1210/guide/art/pluplu-headboard.png",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/pluplu/pluplu-chapters/guide/art/row.png",
+              "relativePath": "guide/art/row.png",
+              "sha256": "993550c009bd48b17cd66b1da09a4a089674356e218bab8b3db2844365c5d048",
+              "size": 48960,
+              "pathname": "books/pluplu/chapters/19fed27ce4cb1210/guide/art/row.png",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/pluplu/chapters/19fed27ce4cb1210/guide/art/row.png",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/pluplu/pluplu-chapters/guide/art/tickets.png",
+              "relativePath": "guide/art/tickets.png",
+              "sha256": "1127277f9d27e207b4e31eae84d338d86fdaa4243555c8d4da5011a999583272",
+              "size": 37267,
+              "pathname": "books/pluplu/chapters/19fed27ce4cb1210/guide/art/tickets.png",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/pluplu/chapters/19fed27ce4cb1210/guide/art/tickets.png",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/pluplu/pluplu-chapters/index.html",
+              "relativePath": "index.html",
+              "sha256": "d2c95970d1fc0bf82a8083aa92a42829e67ab2b7befcafdae62ce72e30683b51",
+              "size": 8107,
+              "pathname": "books/pluplu/chapters/19fed27ce4cb1210/index.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/pluplu/chapters/19fed27ce4cb1210/index.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/pluplu/pluplu-chapters/sitemap.json",
+              "relativePath": "sitemap.json",
+              "sha256": "fddeb75606041bbd9cc49b88047ca1e49632a4d208fafd439efd50f9b6640eac",
+              "size": 5977,
+              "pathname": "books/pluplu/chapters/19fed27ce4cb1210/sitemap.json",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/pluplu/chapters/19fed27ce4cb1210/sitemap.json",
+              "skipped": false
+            }
+          ]
+        }
+      }
     }
   },
   "objects": {
@@ -42641,6 +42864,31 @@
       "pathname": "books/omnighost/html/57556e27bddc29d9-omnighost.html",
       "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/html/57556e27bddc29d9-omnighost.html",
       "size": 2834388
+    },
+    "400f73ebe6d8c75476e5a906044c7af1aaec8f6d9e0ee27ba4302e633556b9e2:7344167": {
+      "pathname": "books/pluplu/pdf/400f73ebe6d8c754-pluplu.pdf",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/pluplu/pdf/400f73ebe6d8c754-pluplu.pdf",
+      "size": 7344167
+    },
+    "9c3245081f24d117aefb0bf36732ba63a7894638bd6af82e4387e12c379126cd:7313675": {
+      "pathname": "books/pluplu/epub/9c3245081f24d117-pluplu.epub",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/pluplu/epub/9c3245081f24d117-pluplu.epub",
+      "size": 7313675
+    },
+    "33fecac531f175f66e2e259d8d4392c1c84a8493c876786eb41f7477102492d3:3561796": {
+      "pathname": "books/pluplu/html/33fecac531f175f6-pluplu.html",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/pluplu/html/33fecac531f175f6-pluplu.html",
+      "size": 3561796
+    },
+    "b2d7376b4f479db3069c017033d4663b1c04f592518dae73ac5f69f01a067951:2420413": {
+      "pathname": "books/pluplu/cover/b2d7376b4f479db3-pluplu-cover.png",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/pluplu/cover/b2d7376b4f479db3-pluplu-cover.png",
+      "size": 2420413
+    },
+    "f9a4261703daaa436e2be3b667c4fe41199953bcd950ca106b1b302ce6bd82e1:2450908": {
+      "pathname": "books/pluplu/headboard/f9a4261703daaa43-pluplu-headboard.png",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/pluplu/headboard/f9a4261703daaa43-pluplu-headboard.png",
+      "size": 2450908
     }
   },
   "chapterPackages": {
@@ -130309,6 +130557,174 @@
           "size": 7697,
           "pathname": "books/omnighost/chapters/c601d9f4a8e75903/sitemap.json",
           "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/c601d9f4a8e75903/sitemap.json",
+          "skipped": false
+        }
+      ]
+    },
+    "19fed27ce4cb12108e19d8719ace1a642ecdf6a28035f5d85abce01a18096918": {
+      "pathnamePrefix": "books/pluplu/chapters/19fed27ce4cb1210",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/pluplu/chapters/19fed27ce4cb1210/index.html",
+      "files": [
+        {
+          "localPath": "book-uploads/staging/pluplu/pluplu-chapters/book.css",
+          "relativePath": "book.css",
+          "sha256": "ce9573f2af2bef569c440a3deba90646ce3945ba27a5bbed05cc491dff0c725a",
+          "size": 2544,
+          "pathname": "books/pluplu/chapters/19fed27ce4cb1210/book.css",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/pluplu/chapters/19fed27ce4cb1210/book.css",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/pluplu/pluplu-chapters/chapter-001.html",
+          "relativePath": "chapter-001.html",
+          "sha256": "5a5f98f865abdad79b6640304fe89c6b98cc2f27688288d9bd2c81179ef4b95d",
+          "size": 6520,
+          "pathname": "books/pluplu/chapters/19fed27ce4cb1210/chapter-001.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/pluplu/chapters/19fed27ce4cb1210/chapter-001.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/pluplu/pluplu-chapters/chapter-002.html",
+          "relativePath": "chapter-002.html",
+          "sha256": "7ff7126c49234f8f6e0a2a10233a45719cbafef5de14e9c279b04fbdaacd2a80",
+          "size": 11464,
+          "pathname": "books/pluplu/chapters/19fed27ce4cb1210/chapter-002.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/pluplu/chapters/19fed27ce4cb1210/chapter-002.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/pluplu/pluplu-chapters/chapter-003.html",
+          "relativePath": "chapter-003.html",
+          "sha256": "37f705ff685f60c4e54a614abb834a11a18fae8ef33de245bc63f9d7cf5f9297",
+          "size": 10189,
+          "pathname": "books/pluplu/chapters/19fed27ce4cb1210/chapter-003.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/pluplu/chapters/19fed27ce4cb1210/chapter-003.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/pluplu/pluplu-chapters/chapter-004.html",
+          "relativePath": "chapter-004.html",
+          "sha256": "c63191237531079319fb80eea04c23fb5c7b78674e501e91c4b1c91177566880",
+          "size": 10094,
+          "pathname": "books/pluplu/chapters/19fed27ce4cb1210/chapter-004.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/pluplu/chapters/19fed27ce4cb1210/chapter-004.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/pluplu/pluplu-chapters/chapter-005.html",
+          "relativePath": "chapter-005.html",
+          "sha256": "9ee8b00793186fc8596fea70dc4b0bcab08659b402a78213ccbc8f40660c6100",
+          "size": 11238,
+          "pathname": "books/pluplu/chapters/19fed27ce4cb1210/chapter-005.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/pluplu/chapters/19fed27ce4cb1210/chapter-005.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/pluplu/pluplu-chapters/chapter-006.html",
+          "relativePath": "chapter-006.html",
+          "sha256": "dba4ca3e014329ff80ac2d3f83d3b3e92b059ac4cc4a7b0b26b7156b8772da52",
+          "size": 10373,
+          "pathname": "books/pluplu/chapters/19fed27ce4cb1210/chapter-006.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/pluplu/chapters/19fed27ce4cb1210/chapter-006.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/pluplu/pluplu-chapters/chapter-007.html",
+          "relativePath": "chapter-007.html",
+          "sha256": "c9d58512ffe4c26d98caeff6e91a1941e1fdc6e4cc66b005ea134f98faea49f8",
+          "size": 11883,
+          "pathname": "books/pluplu/chapters/19fed27ce4cb1210/chapter-007.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/pluplu/chapters/19fed27ce4cb1210/chapter-007.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/pluplu/pluplu-chapters/chapter-008.html",
+          "relativePath": "chapter-008.html",
+          "sha256": "9ba2efe828bf8b4b5b1821934be01832f93b6d90534ac69684e034b80c2d1a71",
+          "size": 7873,
+          "pathname": "books/pluplu/chapters/19fed27ce4cb1210/chapter-008.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/pluplu/chapters/19fed27ce4cb1210/chapter-008.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/pluplu/pluplu-chapters/chapter-009.html",
+          "relativePath": "chapter-009.html",
+          "sha256": "95ea44499be72346e462073c4384268896e5c8bde73c5a4d10d3bcb365c75ad9",
+          "size": 7120,
+          "pathname": "books/pluplu/chapters/19fed27ce4cb1210/chapter-009.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/pluplu/chapters/19fed27ce4cb1210/chapter-009.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/pluplu/pluplu-chapters/chapter-010.html",
+          "relativePath": "chapter-010.html",
+          "sha256": "e7bdc1a3c40baee6827b308014e8003cd8849596d754a50de7717fec1523a505",
+          "size": 10349,
+          "pathname": "books/pluplu/chapters/19fed27ce4cb1210/chapter-010.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/pluplu/chapters/19fed27ce4cb1210/chapter-010.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/pluplu/pluplu-chapters/chapter-011.html",
+          "relativePath": "chapter-011.html",
+          "sha256": "46c4f06204059ded4f58eaf62e64ec236ba841da38352498195ef357621f9c28",
+          "size": 11872,
+          "pathname": "books/pluplu/chapters/19fed27ce4cb1210/chapter-011.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/pluplu/chapters/19fed27ce4cb1210/chapter-011.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/pluplu/pluplu-chapters/guide/art/clocks.png",
+          "relativePath": "guide/art/clocks.png",
+          "sha256": "94b159278f621c27e7ff32d03f144341e387f66d784d6700db0b146a380e5581",
+          "size": 84279,
+          "pathname": "books/pluplu/chapters/19fed27ce4cb1210/guide/art/clocks.png",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/pluplu/chapters/19fed27ce4cb1210/guide/art/clocks.png",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/pluplu/pluplu-chapters/guide/art/pluplu-headboard.png",
+          "relativePath": "guide/art/pluplu-headboard.png",
+          "sha256": "f9a4261703daaa436e2be3b667c4fe41199953bcd950ca106b1b302ce6bd82e1",
+          "size": 2450908,
+          "pathname": "books/pluplu/chapters/19fed27ce4cb1210/guide/art/pluplu-headboard.png",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/pluplu/chapters/19fed27ce4cb1210/guide/art/pluplu-headboard.png",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/pluplu/pluplu-chapters/guide/art/row.png",
+          "relativePath": "guide/art/row.png",
+          "sha256": "993550c009bd48b17cd66b1da09a4a089674356e218bab8b3db2844365c5d048",
+          "size": 48960,
+          "pathname": "books/pluplu/chapters/19fed27ce4cb1210/guide/art/row.png",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/pluplu/chapters/19fed27ce4cb1210/guide/art/row.png",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/pluplu/pluplu-chapters/guide/art/tickets.png",
+          "relativePath": "guide/art/tickets.png",
+          "sha256": "1127277f9d27e207b4e31eae84d338d86fdaa4243555c8d4da5011a999583272",
+          "size": 37267,
+          "pathname": "books/pluplu/chapters/19fed27ce4cb1210/guide/art/tickets.png",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/pluplu/chapters/19fed27ce4cb1210/guide/art/tickets.png",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/pluplu/pluplu-chapters/index.html",
+          "relativePath": "index.html",
+          "sha256": "d2c95970d1fc0bf82a8083aa92a42829e67ab2b7befcafdae62ce72e30683b51",
+          "size": 8107,
+          "pathname": "books/pluplu/chapters/19fed27ce4cb1210/index.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/pluplu/chapters/19fed27ce4cb1210/index.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/pluplu/pluplu-chapters/sitemap.json",
+          "relativePath": "sitemap.json",
+          "sha256": "fddeb75606041bbd9cc49b88047ca1e49632a4d208fafd439efd50f9b6640eac",
+          "size": 5977,
+          "pathname": "books/pluplu/chapters/19fed27ce4cb1210/sitemap.json",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/pluplu/chapters/19fed27ce4cb1210/sitemap.json",
           "skipped": false
         }
       ]

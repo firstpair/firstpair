@@ -547,5 +547,12 @@ export const deliverableBooks = [
     "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving/pdf/01e0b86325ce98dd-continuous-proving.pdf",
     "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving/epub/7ceb6d58028016c2-continuous-proving.epub",
     "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving/cover/9cd9f29b56a371ab-continuous-proving-cover.png"
+  },
+  {
+    "slug": "pluplu",
+    "title": "PluPlu",
+    "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/pluplu/pdf/400f73ebe6d8c754-pluplu.pdf",
+    "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/pluplu/epub/9c3245081f24d117-pluplu.epub",
+    "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/pluplu/cover/b2d7376b4f479db3-pluplu-cover.png"
   }
 ]
