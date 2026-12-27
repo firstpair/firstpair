@@ -485,8 +485,8 @@ export const readerBooks = [
   },
   {
     "slug": "continuous-proving",
-    "htmlSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving/html/28aaa052ef25458c-continuous-proving.html",
-    "htmlChaptersSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving/chapters/23224dc14ab16c57/index.html",
-    "htmlChaptersBase": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving/chapters/23224dc14ab16c57"
+    "htmlSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving/html/79273ffd8c482eb1-continuous-proving.html",
+    "htmlChaptersSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving/chapters/2b9419c4627bd8a8/index.html",
+    "htmlChaptersBase": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving/chapters/2b9419c4627bd8a8"
   }
 ]
