@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T11:18:48.661Z",
+  "updatedAt": "2026-12-27T21:38:07.719Z",
   "books": {
     "typesec": {
       "updatedAt": "2026-12-19T22:08:54.343Z",
@@ -3398,34 +3398,34 @@
       }
     },
     "omnighost": {
-      "updatedAt": "2026-07-23T06:42:05.071Z",
+      "updatedAt": "2026-12-27T21:38:07.719Z",
       "dryRun": false,
       "units": {
         "pdf": {
           "kind": "pdf",
           "localPath": "book-uploads/staging/omnighost/omnighost.pdf",
-          "sha256": "cb0906d33ee72ffe9f62fff20121d453c1eb8aff0873674261181c397ea41da9",
-          "size": 786446,
-          "pathname": "books/omnighost/pdf/cb0906d33ee72ffe-omnighost.pdf",
-          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/pdf/cb0906d33ee72ffe-omnighost.pdf",
+          "sha256": "502010c363074f5f1870e06c50a39f0c1d873153e4dfb94c392c5e9a755d3d55",
+          "size": 12517678,
+          "pathname": "books/omnighost/pdf/502010c363074f5f-omnighost.pdf",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/pdf/502010c363074f5f-omnighost.pdf",
           "skipped": false
         },
         "epub": {
           "kind": "epub",
           "localPath": "book-uploads/staging/omnighost/omnighost.epub",
-          "sha256": "dcc2e5597c9e67a57da83588ad421d83fa9b10d0d55108483d14025a839a0c7a",
-          "size": 786444,
-          "pathname": "books/omnighost/epub/dcc2e5597c9e67a5-omnighost.epub",
-          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/epub/dcc2e5597c9e67a5-omnighost.epub",
+          "sha256": "6df70e24ece60713357ad1642950e599ae4877f7e8e57be5a4ad364507feb4f6",
+          "size": 8216024,
+          "pathname": "books/omnighost/epub/6df70e24ece60713-omnighost.epub",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/epub/6df70e24ece60713-omnighost.epub",
           "skipped": false
         },
         "html": {
           "kind": "html",
           "localPath": "book-uploads/staging/omnighost/omnighost.html",
-          "sha256": "63c3053a3f8af6ea9b0c00a413db82e0812ea21cae05920304931bd891acf5ad",
-          "size": 1048607,
-          "pathname": "books/omnighost/html/63c3053a3f8af6ea-omnighost.html",
-          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/html/63c3053a3f8af6ea-omnighost.html",
+          "sha256": "57556e27bddc29d903a665c15045d8b12c0ab7313536309c984ba068a8c83979",
+          "size": 2834388,
+          "pathname": "books/omnighost/html/57556e27bddc29d9-omnighost.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/html/57556e27bddc29d9-omnighost.html",
           "skipped": false
         },
         "cover": {
@@ -3449,9 +3449,9 @@
         "htmlChapters": {
           "kind": "htmlChapters",
           "localPath": "book-uploads/staging/omnighost/omnighost-chapters",
-          "sha256": "6efcf2f231ff33de42b60df342a76c02c8c0d68175d9d7cce74f4da06f9d91ec",
-          "pathnamePrefix": "books/omnighost/chapters/6efcf2f231ff33de",
-          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/6efcf2f231ff33de/index.html",
+          "sha256": "c601d9f4a8e75903fe60af71023d82a187f958097069e657fe3ea983f703a8f7",
+          "pathnamePrefix": "books/omnighost/chapters/c601d9f4a8e75903",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/c601d9f4a8e75903/index.html",
           "skipped": false,
           "files": [
             {
@@ -3459,17 +3459,242 @@
               "relativePath": "book.css",
               "sha256": "ee96d5ecf76e33fa2224134904f0dc2de5ad2125e2ad81e8de50379f4a404c71",
               "size": 412,
-              "pathname": "books/omnighost/chapters/6efcf2f231ff33de/book.css",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/6efcf2f231ff33de/book.css",
+              "pathname": "books/omnighost/chapters/c601d9f4a8e75903/book.css",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/c601d9f4a8e75903/book.css",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/omnighost/omnighost-chapters/chapter-001.html",
               "relativePath": "chapter-001.html",
-              "sha256": "bccbac365c39f1d67103cecb98c796af05d7710c152cbd3df35d4a96e17cb921",
-              "size": 65517,
-              "pathname": "books/omnighost/chapters/6efcf2f231ff33de/chapter-001.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/6efcf2f231ff33de/chapter-001.html",
+              "sha256": "36132480d3bb59ef6ce3877af9113133ec1fa13ffd032efb20e6b357c1b7d8fc",
+              "size": 2804,
+              "pathname": "books/omnighost/chapters/c601d9f4a8e75903/chapter-001.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/c601d9f4a8e75903/chapter-001.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/omnighost/omnighost-chapters/chapter-002.html",
+              "relativePath": "chapter-002.html",
+              "sha256": "97f3d15f22bf3211ddf39ffcd8c36502b5158ac37b87994eaab266ca3e48c930",
+              "size": 3811,
+              "pathname": "books/omnighost/chapters/c601d9f4a8e75903/chapter-002.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/c601d9f4a8e75903/chapter-002.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/omnighost/omnighost-chapters/chapter-003.html",
+              "relativePath": "chapter-003.html",
+              "sha256": "32b51331330fbcd34ca3951546347a9e0ecddbd76907f8123b1e2204d0ad8cf4",
+              "size": 2248,
+              "pathname": "books/omnighost/chapters/c601d9f4a8e75903/chapter-003.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/c601d9f4a8e75903/chapter-003.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/omnighost/omnighost-chapters/chapter-004.html",
+              "relativePath": "chapter-004.html",
+              "sha256": "e8f2bb0fb4a84c6901c789c1e90ab09fb3b27837d4c275a25a4879d1f8f6a1bf",
+              "size": 6299,
+              "pathname": "books/omnighost/chapters/c601d9f4a8e75903/chapter-004.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/c601d9f4a8e75903/chapter-004.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/omnighost/omnighost-chapters/chapter-005.html",
+              "relativePath": "chapter-005.html",
+              "sha256": "a8a6f7c754d35c78eb6b338f70c367d54cbd8d586fc2c8f57616e779dc150b9f",
+              "size": 2270,
+              "pathname": "books/omnighost/chapters/c601d9f4a8e75903/chapter-005.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/c601d9f4a8e75903/chapter-005.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/omnighost/omnighost-chapters/chapter-006.html",
+              "relativePath": "chapter-006.html",
+              "sha256": "8733341ba11ec4cf9963c8500fc9db7e229800509d84e80dcde22d1f82d8f41a",
+              "size": 5096,
+              "pathname": "books/omnighost/chapters/c601d9f4a8e75903/chapter-006.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/c601d9f4a8e75903/chapter-006.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/omnighost/omnighost-chapters/chapter-007.html",
+              "relativePath": "chapter-007.html",
+              "sha256": "125daa9d24cbb9d7bfe21a17fce1bdaea31ab79ffa5e056e8deb269beabc3285",
+              "size": 2272,
+              "pathname": "books/omnighost/chapters/c601d9f4a8e75903/chapter-007.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/c601d9f4a8e75903/chapter-007.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/omnighost/omnighost-chapters/chapter-008.html",
+              "relativePath": "chapter-008.html",
+              "sha256": "fdbf79fc2c0fff8e601ab8e04da64435942337e27853b6139d373b9a3a9f7178",
+              "size": 3774,
+              "pathname": "books/omnighost/chapters/c601d9f4a8e75903/chapter-008.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/c601d9f4a8e75903/chapter-008.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/omnighost/omnighost-chapters/chapter-009.html",
+              "relativePath": "chapter-009.html",
+              "sha256": "a47690dab409cb09890e887808915eaca4bf7caf28bebebc04f647df665d213f",
+              "size": 2264,
+              "pathname": "books/omnighost/chapters/c601d9f4a8e75903/chapter-009.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/c601d9f4a8e75903/chapter-009.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/omnighost/omnighost-chapters/chapter-010.html",
+              "relativePath": "chapter-010.html",
+              "sha256": "5c35ab56f6af10cb75b76eb292d9ed1b20d35968ca60b3fcc988bea480c50c93",
+              "size": 5032,
+              "pathname": "books/omnighost/chapters/c601d9f4a8e75903/chapter-010.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/c601d9f4a8e75903/chapter-010.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/omnighost/omnighost-chapters/chapter-011.html",
+              "relativePath": "chapter-011.html",
+              "sha256": "5bf69893c5f5bde4d0c94308339fe944b3995be7e637222dede769d411678a2e",
+              "size": 2263,
+              "pathname": "books/omnighost/chapters/c601d9f4a8e75903/chapter-011.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/c601d9f4a8e75903/chapter-011.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/omnighost/omnighost-chapters/chapter-012.html",
+              "relativePath": "chapter-012.html",
+              "sha256": "ded9e8a905f0ee6e1ec5ae61e92ec6b7c253893dcd2f366eef98fc13387c19b3",
+              "size": 4961,
+              "pathname": "books/omnighost/chapters/c601d9f4a8e75903/chapter-012.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/c601d9f4a8e75903/chapter-012.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/omnighost/omnighost-chapters/chapter-013.html",
+              "relativePath": "chapter-013.html",
+              "sha256": "69d8f01f9effccd6785c899b6e78c843a7e178f49febb1774b7b2e12ae4565bb",
+              "size": 2256,
+              "pathname": "books/omnighost/chapters/c601d9f4a8e75903/chapter-013.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/c601d9f4a8e75903/chapter-013.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/omnighost/omnighost-chapters/chapter-014.html",
+              "relativePath": "chapter-014.html",
+              "sha256": "1610ea35a3ada9627cd1d4a8ecf6b8eb18419f23ff7622b778838d6c858e655d",
+              "size": 3667,
+              "pathname": "books/omnighost/chapters/c601d9f4a8e75903/chapter-014.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/c601d9f4a8e75903/chapter-014.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/omnighost/omnighost-chapters/chapter-015.html",
+              "relativePath": "chapter-015.html",
+              "sha256": "e6c6739554f9f1e4737ff4a65bab1ed85f02df089d744bd05a8dcaa935580e92",
+              "size": 2268,
+              "pathname": "books/omnighost/chapters/c601d9f4a8e75903/chapter-015.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/c601d9f4a8e75903/chapter-015.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/omnighost/omnighost-chapters/chapter-016.html",
+              "relativePath": "chapter-016.html",
+              "sha256": "332709b9c9e3b411f208698e9585491d097e7beb853ec003615538260b687ca9",
+              "size": 4606,
+              "pathname": "books/omnighost/chapters/c601d9f4a8e75903/chapter-016.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/c601d9f4a8e75903/chapter-016.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/omnighost/omnighost-chapters/chapter-017.html",
+              "relativePath": "chapter-017.html",
+              "sha256": "5dd0a658ea4a5802eef4c7478c456af8f25ace7da1a03f745cac70f2847d03fc",
+              "size": 2276,
+              "pathname": "books/omnighost/chapters/c601d9f4a8e75903/chapter-017.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/c601d9f4a8e75903/chapter-017.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/omnighost/omnighost-chapters/chapter-018.html",
+              "relativePath": "chapter-018.html",
+              "sha256": "0e2d72cdda1b68632cc71c4b0ef2c5783005127f24d80def17b3cbb00b2922e2",
+              "size": 3801,
+              "pathname": "books/omnighost/chapters/c601d9f4a8e75903/chapter-018.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/c601d9f4a8e75903/chapter-018.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/omnighost/omnighost-chapters/chapter-019.html",
+              "relativePath": "chapter-019.html",
+              "sha256": "89d8761cfb6d7bd5619d4f65f7e007c25eefef1ea0559260eb56b145f5c065dc",
+              "size": 2284,
+              "pathname": "books/omnighost/chapters/c601d9f4a8e75903/chapter-019.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/c601d9f4a8e75903/chapter-019.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/omnighost/omnighost-chapters/chapter-020.html",
+              "relativePath": "chapter-020.html",
+              "sha256": "05976f6d04e2b955bcb5b5140e406a080edc8ee975d6737ad92b4a50bfba019b",
+              "size": 41071,
+              "pathname": "books/omnighost/chapters/c601d9f4a8e75903/chapter-020.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/c601d9f4a8e75903/chapter-020.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/omnighost/omnighost-chapters/chapter-021.html",
+              "relativePath": "chapter-021.html",
+              "sha256": "f6fd93cc4d841e56841430258d560a9688ed45174798f65e2702d91173264b4d",
+              "size": 2278,
+              "pathname": "books/omnighost/chapters/c601d9f4a8e75903/chapter-021.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/c601d9f4a8e75903/chapter-021.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/omnighost/omnighost-chapters/chapter-022.html",
+              "relativePath": "chapter-022.html",
+              "sha256": "a00d8dd0f426f7f9b7e837a125015e8293728cdbb69093edf9dc12dd5beb7f30",
+              "size": 3926,
+              "pathname": "books/omnighost/chapters/c601d9f4a8e75903/chapter-022.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/c601d9f4a8e75903/chapter-022.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/omnighost/omnighost-chapters/chapter-023.html",
+              "relativePath": "chapter-023.html",
+              "sha256": "ae7ecbfb1b5cc0b3278efe0205964ed2d32bc048977aa745ceb6d61cc4216216",
+              "size": 2272,
+              "pathname": "books/omnighost/chapters/c601d9f4a8e75903/chapter-023.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/c601d9f4a8e75903/chapter-023.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/omnighost/omnighost-chapters/chapter-024.html",
+              "relativePath": "chapter-024.html",
+              "sha256": "ce5e1b476a51e07de4cbbd5979acd6c1701799c0ee52fa5a6a6ad1a176cfd022",
+              "size": 2898,
+              "pathname": "books/omnighost/chapters/c601d9f4a8e75903/chapter-024.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/c601d9f4a8e75903/chapter-024.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/omnighost/omnighost-chapters/chapter-025.html",
+              "relativePath": "chapter-025.html",
+              "sha256": "da86c00d226efe5d1cb1cb8daef122eb5c513c433fdcd02843ca28e978870019",
+              "size": 2296,
+              "pathname": "books/omnighost/chapters/c601d9f4a8e75903/chapter-025.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/c601d9f4a8e75903/chapter-025.html",
+              "skipped": false
+            },
+            {
+              "localPath": "book-uploads/staging/omnighost/omnighost-chapters/chapter-026.html",
+              "relativePath": "chapter-026.html",
+              "sha256": "0c3c89d2151f862951d86c898ff250f4534010caa1bc5dcbe08088a82be6ae07",
+              "size": 5069,
+              "pathname": "books/omnighost/chapters/c601d9f4a8e75903/chapter-026.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/c601d9f4a8e75903/chapter-026.html",
               "skipped": false
             },
             {
@@ -3477,8 +3702,8 @@
               "relativePath": "docs/book/diagrams/backlinks.png",
               "sha256": "58149c2c338856b681a5a98ee8cc8d94fa119e629eb0b1a70f3bab4c7732d0b8",
               "size": 35843,
-              "pathname": "books/omnighost/chapters/6efcf2f231ff33de/docs/book/diagrams/backlinks.png",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/6efcf2f231ff33de/docs/book/diagrams/backlinks.png",
+              "pathname": "books/omnighost/chapters/c601d9f4a8e75903/docs/book/diagrams/backlinks.png",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/c601d9f4a8e75903/docs/book/diagrams/backlinks.png",
               "skipped": false
             },
             {
@@ -3486,8 +3711,8 @@
               "relativePath": "docs/book/diagrams/bulk-delete.png",
               "sha256": "1f9c87aed1a93e87cfee7394e3d8767ab0462c5e396380cb7c8e52ec3438f054",
               "size": 89709,
-              "pathname": "books/omnighost/chapters/6efcf2f231ff33de/docs/book/diagrams/bulk-delete.png",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/6efcf2f231ff33de/docs/book/diagrams/bulk-delete.png",
+              "pathname": "books/omnighost/chapters/c601d9f4a8e75903/docs/book/diagrams/bulk-delete.png",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/c601d9f4a8e75903/docs/book/diagrams/bulk-delete.png",
               "skipped": false
             },
             {
@@ -3495,8 +3720,8 @@
               "relativePath": "docs/book/diagrams/multi-blog-routing.png",
               "sha256": "a187fdb438e3f559f1ff8b85ee3dea7a5f089bcf39f8c5cbec407d6358e917be",
               "size": 52750,
-              "pathname": "books/omnighost/chapters/6efcf2f231ff33de/docs/book/diagrams/multi-blog-routing.png",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/6efcf2f231ff33de/docs/book/diagrams/multi-blog-routing.png",
+              "pathname": "books/omnighost/chapters/c601d9f4a8e75903/docs/book/diagrams/multi-blog-routing.png",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/c601d9f4a8e75903/docs/book/diagrams/multi-blog-routing.png",
               "skipped": false
             },
             {
@@ -3504,8 +3729,8 @@
               "relativePath": "docs/book/diagrams/omnighost-flow.png",
               "sha256": "006262f7486373b9b3e2a61852490321c4e548ef38710c8d79c76a32bdeb6555",
               "size": 32349,
-              "pathname": "books/omnighost/chapters/6efcf2f231ff33de/docs/book/diagrams/omnighost-flow.png",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/6efcf2f231ff33de/docs/book/diagrams/omnighost-flow.png",
+              "pathname": "books/omnighost/chapters/c601d9f4a8e75903/docs/book/diagrams/omnighost-flow.png",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/c601d9f4a8e75903/docs/book/diagrams/omnighost-flow.png",
               "skipped": false
             },
             {
@@ -3513,8 +3738,8 @@
               "relativePath": "docs/book/diagrams/vault-structure.png",
               "sha256": "5dde75475f49ffa7da9d1544c166726f2957cdf38d4869b7ff24185466cae87d",
               "size": 31277,
-              "pathname": "books/omnighost/chapters/6efcf2f231ff33de/docs/book/diagrams/vault-structure.png",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/6efcf2f231ff33de/docs/book/diagrams/vault-structure.png",
+              "pathname": "books/omnighost/chapters/c601d9f4a8e75903/docs/book/diagrams/vault-structure.png",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/c601d9f4a8e75903/docs/book/diagrams/vault-structure.png",
               "skipped": false
             },
             {
@@ -3522,8 +3747,8 @@
               "relativePath": "docs/book/media/file2.png",
               "sha256": "26f5f384101da5ad5e232cfd9322288285dfcfc372e1b8dd0aaad06119efda46",
               "size": 490069,
-              "pathname": "books/omnighost/chapters/6efcf2f231ff33de/docs/book/media/file2.png",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/6efcf2f231ff33de/docs/book/media/file2.png",
+              "pathname": "books/omnighost/chapters/c601d9f4a8e75903/docs/book/media/file2.png",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/c601d9f4a8e75903/docs/book/media/file2.png",
               "skipped": false
             },
             {
@@ -3531,8 +3756,8 @@
               "relativePath": "docs/book/media/file3.png",
               "sha256": "b4a6c4f4aa363292eb60b050397de8adc4e501d1e6d2f4a9ffadccf734c23f7b",
               "size": 66541,
-              "pathname": "books/omnighost/chapters/6efcf2f231ff33de/docs/book/media/file3.png",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/6efcf2f231ff33de/docs/book/media/file3.png",
+              "pathname": "books/omnighost/chapters/c601d9f4a8e75903/docs/book/media/file3.png",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/c601d9f4a8e75903/docs/book/media/file3.png",
               "skipped": false
             },
             {
@@ -3540,8 +3765,8 @@
               "relativePath": "docs/book/media/file4.png",
               "sha256": "bf03bb5f61704cd8774c5f02a25ef2b7ac859fb5a89521072f79821c21a9f5ab",
               "size": 45098,
-              "pathname": "books/omnighost/chapters/6efcf2f231ff33de/docs/book/media/file4.png",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/6efcf2f231ff33de/docs/book/media/file4.png",
+              "pathname": "books/omnighost/chapters/c601d9f4a8e75903/docs/book/media/file4.png",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/c601d9f4a8e75903/docs/book/media/file4.png",
               "skipped": false
             },
             {
@@ -3549,8 +3774,8 @@
               "relativePath": "docs/book/media/file6.png",
               "sha256": "e121836679277c1c5a5153fa2e9035e3e886cd27a1608b5f5d0eed00789dec4e",
               "size": 511499,
-              "pathname": "books/omnighost/chapters/6efcf2f231ff33de/docs/book/media/file6.png",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/6efcf2f231ff33de/docs/book/media/file6.png",
+              "pathname": "books/omnighost/chapters/c601d9f4a8e75903/docs/book/media/file6.png",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/c601d9f4a8e75903/docs/book/media/file6.png",
               "skipped": false
             },
             {
@@ -3558,26 +3783,26 @@
               "relativePath": "docs/book/media/file7.png",
               "sha256": "55b8a544bdb36c7ba38be2e2b1728b7cf22fdfaac884f6e926a3c01d70229812",
               "size": 715452,
-              "pathname": "books/omnighost/chapters/6efcf2f231ff33de/docs/book/media/file7.png",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/6efcf2f231ff33de/docs/book/media/file7.png",
+              "pathname": "books/omnighost/chapters/c601d9f4a8e75903/docs/book/media/file7.png",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/c601d9f4a8e75903/docs/book/media/file7.png",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/omnighost/omnighost-chapters/index.html",
               "relativePath": "index.html",
-              "sha256": "11eac208b85473c90170cc94db53b28994ac465c3ddba466ab645580798cf6fb",
-              "size": 8598,
-              "pathname": "books/omnighost/chapters/6efcf2f231ff33de/index.html",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/6efcf2f231ff33de/index.html",
+              "sha256": "4da5ca12ba1bd29ebf30b405631368cc9601ab6f3836e3bc3bb648c7b94c076b",
+              "size": 9511,
+              "pathname": "books/omnighost/chapters/c601d9f4a8e75903/index.html",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/c601d9f4a8e75903/index.html",
               "skipped": false
             },
             {
               "localPath": "book-uploads/staging/omnighost/omnighost-chapters/sitemap.json",
               "relativePath": "sitemap.json",
-              "sha256": "39bf7aed51a3cf3797ee1d608e80d5e48533d27f8111fbab66a5aaf18e39d684",
-              "size": 6903,
-              "pathname": "books/omnighost/chapters/6efcf2f231ff33de/sitemap.json",
-              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/6efcf2f231ff33de/sitemap.json",
+              "sha256": "d75bf9b3e1e2507c3201e15671d655a97eb1fe69c240d49e9fb6367bca8b60a2",
+              "size": 7697,
+              "pathname": "books/omnighost/chapters/c601d9f4a8e75903/sitemap.json",
+              "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/c601d9f4a8e75903/sitemap.json",
               "skipped": false
             }
           ]
@@ -42401,6 +42626,21 @@
       "pathname": "books/continuous-proving/html/79273ffd8c482eb1-continuous-proving.html",
       "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving/html/79273ffd8c482eb1-continuous-proving.html",
       "size": 458287
+    },
+    "502010c363074f5f1870e06c50a39f0c1d873153e4dfb94c392c5e9a755d3d55:12517678": {
+      "pathname": "books/omnighost/pdf/502010c363074f5f-omnighost.pdf",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/pdf/502010c363074f5f-omnighost.pdf",
+      "size": 12517678
+    },
+    "6df70e24ece60713357ad1642950e599ae4877f7e8e57be5a4ad364507feb4f6:8216024": {
+      "pathname": "books/omnighost/epub/6df70e24ece60713-omnighost.epub",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/epub/6df70e24ece60713-omnighost.epub",
+      "size": 8216024
+    },
+    "57556e27bddc29d903a665c15045d8b12c0ab7313536309c984ba068a8c83979:2834388": {
+      "pathname": "books/omnighost/html/57556e27bddc29d9-omnighost.html",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/html/57556e27bddc29d9-omnighost.html",
+      "size": 2834388
     }
   },
   "chapterPackages": {
@@ -129712,6 +129952,363 @@
           "size": 4626,
           "pathname": "books/continuous-proving/chapters/2b9419c4627bd8a8/sitemap.json",
           "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving/chapters/2b9419c4627bd8a8/sitemap.json",
+          "skipped": false
+        }
+      ]
+    },
+    "c601d9f4a8e75903fe60af71023d82a187f958097069e657fe3ea983f703a8f7": {
+      "pathnamePrefix": "books/omnighost/chapters/c601d9f4a8e75903",
+      "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/c601d9f4a8e75903/index.html",
+      "files": [
+        {
+          "localPath": "book-uploads/staging/omnighost/omnighost-chapters/book.css",
+          "relativePath": "book.css",
+          "sha256": "ee96d5ecf76e33fa2224134904f0dc2de5ad2125e2ad81e8de50379f4a404c71",
+          "size": 412,
+          "pathname": "books/omnighost/chapters/c601d9f4a8e75903/book.css",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/c601d9f4a8e75903/book.css",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/omnighost/omnighost-chapters/chapter-001.html",
+          "relativePath": "chapter-001.html",
+          "sha256": "36132480d3bb59ef6ce3877af9113133ec1fa13ffd032efb20e6b357c1b7d8fc",
+          "size": 2804,
+          "pathname": "books/omnighost/chapters/c601d9f4a8e75903/chapter-001.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/c601d9f4a8e75903/chapter-001.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/omnighost/omnighost-chapters/chapter-002.html",
+          "relativePath": "chapter-002.html",
+          "sha256": "97f3d15f22bf3211ddf39ffcd8c36502b5158ac37b87994eaab266ca3e48c930",
+          "size": 3811,
+          "pathname": "books/omnighost/chapters/c601d9f4a8e75903/chapter-002.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/c601d9f4a8e75903/chapter-002.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/omnighost/omnighost-chapters/chapter-003.html",
+          "relativePath": "chapter-003.html",
+          "sha256": "32b51331330fbcd34ca3951546347a9e0ecddbd76907f8123b1e2204d0ad8cf4",
+          "size": 2248,
+          "pathname": "books/omnighost/chapters/c601d9f4a8e75903/chapter-003.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/c601d9f4a8e75903/chapter-003.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/omnighost/omnighost-chapters/chapter-004.html",
+          "relativePath": "chapter-004.html",
+          "sha256": "e8f2bb0fb4a84c6901c789c1e90ab09fb3b27837d4c275a25a4879d1f8f6a1bf",
+          "size": 6299,
+          "pathname": "books/omnighost/chapters/c601d9f4a8e75903/chapter-004.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/c601d9f4a8e75903/chapter-004.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/omnighost/omnighost-chapters/chapter-005.html",
+          "relativePath": "chapter-005.html",
+          "sha256": "a8a6f7c754d35c78eb6b338f70c367d54cbd8d586fc2c8f57616e779dc150b9f",
+          "size": 2270,
+          "pathname": "books/omnighost/chapters/c601d9f4a8e75903/chapter-005.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/c601d9f4a8e75903/chapter-005.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/omnighost/omnighost-chapters/chapter-006.html",
+          "relativePath": "chapter-006.html",
+          "sha256": "8733341ba11ec4cf9963c8500fc9db7e229800509d84e80dcde22d1f82d8f41a",
+          "size": 5096,
+          "pathname": "books/omnighost/chapters/c601d9f4a8e75903/chapter-006.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/c601d9f4a8e75903/chapter-006.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/omnighost/omnighost-chapters/chapter-007.html",
+          "relativePath": "chapter-007.html",
+          "sha256": "125daa9d24cbb9d7bfe21a17fce1bdaea31ab79ffa5e056e8deb269beabc3285",
+          "size": 2272,
+          "pathname": "books/omnighost/chapters/c601d9f4a8e75903/chapter-007.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/c601d9f4a8e75903/chapter-007.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/omnighost/omnighost-chapters/chapter-008.html",
+          "relativePath": "chapter-008.html",
+          "sha256": "fdbf79fc2c0fff8e601ab8e04da64435942337e27853b6139d373b9a3a9f7178",
+          "size": 3774,
+          "pathname": "books/omnighost/chapters/c601d9f4a8e75903/chapter-008.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/c601d9f4a8e75903/chapter-008.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/omnighost/omnighost-chapters/chapter-009.html",
+          "relativePath": "chapter-009.html",
+          "sha256": "a47690dab409cb09890e887808915eaca4bf7caf28bebebc04f647df665d213f",
+          "size": 2264,
+          "pathname": "books/omnighost/chapters/c601d9f4a8e75903/chapter-009.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/c601d9f4a8e75903/chapter-009.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/omnighost/omnighost-chapters/chapter-010.html",
+          "relativePath": "chapter-010.html",
+          "sha256": "5c35ab56f6af10cb75b76eb292d9ed1b20d35968ca60b3fcc988bea480c50c93",
+          "size": 5032,
+          "pathname": "books/omnighost/chapters/c601d9f4a8e75903/chapter-010.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/c601d9f4a8e75903/chapter-010.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/omnighost/omnighost-chapters/chapter-011.html",
+          "relativePath": "chapter-011.html",
+          "sha256": "5bf69893c5f5bde4d0c94308339fe944b3995be7e637222dede769d411678a2e",
+          "size": 2263,
+          "pathname": "books/omnighost/chapters/c601d9f4a8e75903/chapter-011.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/c601d9f4a8e75903/chapter-011.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/omnighost/omnighost-chapters/chapter-012.html",
+          "relativePath": "chapter-012.html",
+          "sha256": "ded9e8a905f0ee6e1ec5ae61e92ec6b7c253893dcd2f366eef98fc13387c19b3",
+          "size": 4961,
+          "pathname": "books/omnighost/chapters/c601d9f4a8e75903/chapter-012.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/c601d9f4a8e75903/chapter-012.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/omnighost/omnighost-chapters/chapter-013.html",
+          "relativePath": "chapter-013.html",
+          "sha256": "69d8f01f9effccd6785c899b6e78c843a7e178f49febb1774b7b2e12ae4565bb",
+          "size": 2256,
+          "pathname": "books/omnighost/chapters/c601d9f4a8e75903/chapter-013.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/c601d9f4a8e75903/chapter-013.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/omnighost/omnighost-chapters/chapter-014.html",
+          "relativePath": "chapter-014.html",
+          "sha256": "1610ea35a3ada9627cd1d4a8ecf6b8eb18419f23ff7622b778838d6c858e655d",
+          "size": 3667,
+          "pathname": "books/omnighost/chapters/c601d9f4a8e75903/chapter-014.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/c601d9f4a8e75903/chapter-014.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/omnighost/omnighost-chapters/chapter-015.html",
+          "relativePath": "chapter-015.html",
+          "sha256": "e6c6739554f9f1e4737ff4a65bab1ed85f02df089d744bd05a8dcaa935580e92",
+          "size": 2268,
+          "pathname": "books/omnighost/chapters/c601d9f4a8e75903/chapter-015.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/c601d9f4a8e75903/chapter-015.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/omnighost/omnighost-chapters/chapter-016.html",
+          "relativePath": "chapter-016.html",
+          "sha256": "332709b9c9e3b411f208698e9585491d097e7beb853ec003615538260b687ca9",
+          "size": 4606,
+          "pathname": "books/omnighost/chapters/c601d9f4a8e75903/chapter-016.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/c601d9f4a8e75903/chapter-016.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/omnighost/omnighost-chapters/chapter-017.html",
+          "relativePath": "chapter-017.html",
+          "sha256": "5dd0a658ea4a5802eef4c7478c456af8f25ace7da1a03f745cac70f2847d03fc",
+          "size": 2276,
+          "pathname": "books/omnighost/chapters/c601d9f4a8e75903/chapter-017.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/c601d9f4a8e75903/chapter-017.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/omnighost/omnighost-chapters/chapter-018.html",
+          "relativePath": "chapter-018.html",
+          "sha256": "0e2d72cdda1b68632cc71c4b0ef2c5783005127f24d80def17b3cbb00b2922e2",
+          "size": 3801,
+          "pathname": "books/omnighost/chapters/c601d9f4a8e75903/chapter-018.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/c601d9f4a8e75903/chapter-018.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/omnighost/omnighost-chapters/chapter-019.html",
+          "relativePath": "chapter-019.html",
+          "sha256": "89d8761cfb6d7bd5619d4f65f7e007c25eefef1ea0559260eb56b145f5c065dc",
+          "size": 2284,
+          "pathname": "books/omnighost/chapters/c601d9f4a8e75903/chapter-019.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/c601d9f4a8e75903/chapter-019.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/omnighost/omnighost-chapters/chapter-020.html",
+          "relativePath": "chapter-020.html",
+          "sha256": "05976f6d04e2b955bcb5b5140e406a080edc8ee975d6737ad92b4a50bfba019b",
+          "size": 41071,
+          "pathname": "books/omnighost/chapters/c601d9f4a8e75903/chapter-020.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/c601d9f4a8e75903/chapter-020.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/omnighost/omnighost-chapters/chapter-021.html",
+          "relativePath": "chapter-021.html",
+          "sha256": "f6fd93cc4d841e56841430258d560a9688ed45174798f65e2702d91173264b4d",
+          "size": 2278,
+          "pathname": "books/omnighost/chapters/c601d9f4a8e75903/chapter-021.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/c601d9f4a8e75903/chapter-021.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/omnighost/omnighost-chapters/chapter-022.html",
+          "relativePath": "chapter-022.html",
+          "sha256": "a00d8dd0f426f7f9b7e837a125015e8293728cdbb69093edf9dc12dd5beb7f30",
+          "size": 3926,
+          "pathname": "books/omnighost/chapters/c601d9f4a8e75903/chapter-022.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/c601d9f4a8e75903/chapter-022.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/omnighost/omnighost-chapters/chapter-023.html",
+          "relativePath": "chapter-023.html",
+          "sha256": "ae7ecbfb1b5cc0b3278efe0205964ed2d32bc048977aa745ceb6d61cc4216216",
+          "size": 2272,
+          "pathname": "books/omnighost/chapters/c601d9f4a8e75903/chapter-023.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/c601d9f4a8e75903/chapter-023.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/omnighost/omnighost-chapters/chapter-024.html",
+          "relativePath": "chapter-024.html",
+          "sha256": "ce5e1b476a51e07de4cbbd5979acd6c1701799c0ee52fa5a6a6ad1a176cfd022",
+          "size": 2898,
+          "pathname": "books/omnighost/chapters/c601d9f4a8e75903/chapter-024.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/c601d9f4a8e75903/chapter-024.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/omnighost/omnighost-chapters/chapter-025.html",
+          "relativePath": "chapter-025.html",
+          "sha256": "da86c00d226efe5d1cb1cb8daef122eb5c513c433fdcd02843ca28e978870019",
+          "size": 2296,
+          "pathname": "books/omnighost/chapters/c601d9f4a8e75903/chapter-025.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/c601d9f4a8e75903/chapter-025.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/omnighost/omnighost-chapters/chapter-026.html",
+          "relativePath": "chapter-026.html",
+          "sha256": "0c3c89d2151f862951d86c898ff250f4534010caa1bc5dcbe08088a82be6ae07",
+          "size": 5069,
+          "pathname": "books/omnighost/chapters/c601d9f4a8e75903/chapter-026.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/c601d9f4a8e75903/chapter-026.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/omnighost/omnighost-chapters/docs/book/diagrams/backlinks.png",
+          "relativePath": "docs/book/diagrams/backlinks.png",
+          "sha256": "58149c2c338856b681a5a98ee8cc8d94fa119e629eb0b1a70f3bab4c7732d0b8",
+          "size": 35843,
+          "pathname": "books/omnighost/chapters/c601d9f4a8e75903/docs/book/diagrams/backlinks.png",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/c601d9f4a8e75903/docs/book/diagrams/backlinks.png",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/omnighost/omnighost-chapters/docs/book/diagrams/bulk-delete.png",
+          "relativePath": "docs/book/diagrams/bulk-delete.png",
+          "sha256": "1f9c87aed1a93e87cfee7394e3d8767ab0462c5e396380cb7c8e52ec3438f054",
+          "size": 89709,
+          "pathname": "books/omnighost/chapters/c601d9f4a8e75903/docs/book/diagrams/bulk-delete.png",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/c601d9f4a8e75903/docs/book/diagrams/bulk-delete.png",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/omnighost/omnighost-chapters/docs/book/diagrams/multi-blog-routing.png",
+          "relativePath": "docs/book/diagrams/multi-blog-routing.png",
+          "sha256": "a187fdb438e3f559f1ff8b85ee3dea7a5f089bcf39f8c5cbec407d6358e917be",
+          "size": 52750,
+          "pathname": "books/omnighost/chapters/c601d9f4a8e75903/docs/book/diagrams/multi-blog-routing.png",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/c601d9f4a8e75903/docs/book/diagrams/multi-blog-routing.png",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/omnighost/omnighost-chapters/docs/book/diagrams/omnighost-flow.png",
+          "relativePath": "docs/book/diagrams/omnighost-flow.png",
+          "sha256": "006262f7486373b9b3e2a61852490321c4e548ef38710c8d79c76a32bdeb6555",
+          "size": 32349,
+          "pathname": "books/omnighost/chapters/c601d9f4a8e75903/docs/book/diagrams/omnighost-flow.png",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/c601d9f4a8e75903/docs/book/diagrams/omnighost-flow.png",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/omnighost/omnighost-chapters/docs/book/diagrams/vault-structure.png",
+          "relativePath": "docs/book/diagrams/vault-structure.png",
+          "sha256": "5dde75475f49ffa7da9d1544c166726f2957cdf38d4869b7ff24185466cae87d",
+          "size": 31277,
+          "pathname": "books/omnighost/chapters/c601d9f4a8e75903/docs/book/diagrams/vault-structure.png",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/c601d9f4a8e75903/docs/book/diagrams/vault-structure.png",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/omnighost/omnighost-chapters/docs/book/media/file2.png",
+          "relativePath": "docs/book/media/file2.png",
+          "sha256": "26f5f384101da5ad5e232cfd9322288285dfcfc372e1b8dd0aaad06119efda46",
+          "size": 490069,
+          "pathname": "books/omnighost/chapters/c601d9f4a8e75903/docs/book/media/file2.png",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/c601d9f4a8e75903/docs/book/media/file2.png",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/omnighost/omnighost-chapters/docs/book/media/file3.png",
+          "relativePath": "docs/book/media/file3.png",
+          "sha256": "b4a6c4f4aa363292eb60b050397de8adc4e501d1e6d2f4a9ffadccf734c23f7b",
+          "size": 66541,
+          "pathname": "books/omnighost/chapters/c601d9f4a8e75903/docs/book/media/file3.png",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/c601d9f4a8e75903/docs/book/media/file3.png",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/omnighost/omnighost-chapters/docs/book/media/file4.png",
+          "relativePath": "docs/book/media/file4.png",
+          "sha256": "bf03bb5f61704cd8774c5f02a25ef2b7ac859fb5a89521072f79821c21a9f5ab",
+          "size": 45098,
+          "pathname": "books/omnighost/chapters/c601d9f4a8e75903/docs/book/media/file4.png",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/c601d9f4a8e75903/docs/book/media/file4.png",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/omnighost/omnighost-chapters/docs/book/media/file6.png",
+          "relativePath": "docs/book/media/file6.png",
+          "sha256": "e121836679277c1c5a5153fa2e9035e3e886cd27a1608b5f5d0eed00789dec4e",
+          "size": 511499,
+          "pathname": "books/omnighost/chapters/c601d9f4a8e75903/docs/book/media/file6.png",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/c601d9f4a8e75903/docs/book/media/file6.png",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/omnighost/omnighost-chapters/docs/book/media/file7.png",
+          "relativePath": "docs/book/media/file7.png",
+          "sha256": "55b8a544bdb36c7ba38be2e2b1728b7cf22fdfaac884f6e926a3c01d70229812",
+          "size": 715452,
+          "pathname": "books/omnighost/chapters/c601d9f4a8e75903/docs/book/media/file7.png",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/c601d9f4a8e75903/docs/book/media/file7.png",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/omnighost/omnighost-chapters/index.html",
+          "relativePath": "index.html",
+          "sha256": "4da5ca12ba1bd29ebf30b405631368cc9601ab6f3836e3bc3bb648c7b94c076b",
+          "size": 9511,
+          "pathname": "books/omnighost/chapters/c601d9f4a8e75903/index.html",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/c601d9f4a8e75903/index.html",
+          "skipped": false
+        },
+        {
+          "localPath": "book-uploads/staging/omnighost/omnighost-chapters/sitemap.json",
+          "relativePath": "sitemap.json",
+          "sha256": "d75bf9b3e1e2507c3201e15671d655a97eb1fe69c240d49e9fb6367bca8b60a2",
+          "size": 7697,
+          "pathname": "books/omnighost/chapters/c601d9f4a8e75903/sitemap.json",
+          "url": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/chapters/c601d9f4a8e75903/sitemap.json",
           "skipped": false
         }
       ]

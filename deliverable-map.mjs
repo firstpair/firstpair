@@ -99,8 +99,8 @@ export const deliverableBooks = [
   {
     "slug": "omnighost",
     "title": "Omnighost for First Pair Press",
-    "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/pdf/cb0906d33ee72ffe-omnighost.pdf",
-    "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/epub/dcc2e5597c9e67a5-omnighost.epub",
+    "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/pdf/502010c363074f5f-omnighost.pdf",
+    "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/epub/6df70e24ece60713-omnighost.epub",
     "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/omnighost/cover/a67a3d7b4d1f5612-omnighost-cover.png"
   },
   {
