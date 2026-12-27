@@ -1,9 +1,9 @@
 # First Pair archive
 
-59 editions have a verified public Zenodo record. The current library has 66 titles.
-The archive includes 50 books, 3 preprints, 3 working papers, 2 technical reports, 1 lesson.
+62 editions have a verified public Zenodo record. The current library has 66 titles.
+The archive includes 53 books, 3 preprints, 3 working papers, 2 technical reports, and 1 lesson.
 
-Each DOI identifies one PDF and EPUB pair. If the versions differ, the PDF comes first. 8 records also include an authorship correction. Other language variants and alternate editions are outside this count.
+Each DOI identifies one PDF and EPUB pair. If the versions differ, the PDF comes first. Authorship corrections accompany 8 records. Other language variants and alternate editions are outside this count.
 
 [Read the decisions on 31 titles and the four preview release checklists](REVIEW-31.md).
 
@@ -39,6 +39,7 @@ Title | DOI | Edition | Terms
 [Omnighost for First Pair Press](https://firstpair.org/books/omnighost/) | [10.5281/zenodo.25699076](https://doi.org/10.5281/zenodo.25699076) | 0.17.6-b352beb7 | All rights reserved
 [Personalized Learning from Working Systems](https://firstpair.org/books/personalized-computational-pedagogy/) | [10.5281/zenodo.25698010](https://doi.org/10.5281/zenodo.25698010) | 1.0.0-4c178b67 / 1.0.1-fe10f615 | CC-BY-4.0
 [Pinax](https://firstpair.org/books/pinax/) | [10.5281/zenodo.25698218](https://doi.org/10.5281/zenodo.25698218) | 0.2.0-3023ffcf | All rights reserved
+[PluPlu](https://firstpair.org/books/pluplu/) | [10.5281/zenodo.25699292](https://doi.org/10.5281/zenodo.25699292) | 1.0.0-fb0f06a4 | All rights reserved
 [Rattle Eats Rust](https://firstpair.org/books/rattle-eats-rust/) | [10.5281/zenodo.25698148](https://doi.org/10.5281/zenodo.25698148) | 1.0.1-bdf289b7 | All rights reserved
 [Rosetta: Comparative Voice Engineering as Editorial Method](https://firstpair.org/books/rosetta/) | [10.5281/zenodo.25698858](https://doi.org/10.5281/zenodo.25698858) | 1.0.0-1b19ff01 | All rights reserved
 [Sail Declarative Pipelines](https://firstpair.org/books/sail-declarative-pipelines/) | [10.5281/zenodo.25698986](https://doi.org/10.5281/zenodo.25698986) | 1.0.0-bc96ca90 | APACHE-2.0
@@ -59,6 +60,7 @@ Title | DOI | Edition | Terms
 [The Rat Guide](https://firstpair.org/books/rat/) | [10.5281/zenodo.25697931](https://doi.org/10.5281/zenodo.25697931) | 0.2.0-c18bf631 | APACHE-2.0
 [The Rattle Guide](https://firstpair.org/books/rattle-guide/) | [10.5281/zenodo.25699004](https://doi.org/10.5281/zenodo.25699004) | 1.0.1-96fb3cad | APACHE-2.0
 [The Rox Guide](https://firstpair.org/books/rox/) | [10.5281/zenodo.25697874](https://doi.org/10.5281/zenodo.25697874) | 0.2.1-44452d2c | All rights reserved
+[The Talmud](https://firstpair.org/books/talmud-name/) | [10.5281/zenodo.25699266](https://doi.org/10.5281/zenodo.25699266) | 0.1.0-8d8ed894 | Noncommercial edition with separate source licenses
 [The Vox Guide](https://firstpair.org/books/vox/) | [10.5281/zenodo.25697886](https://doi.org/10.5281/zenodo.25697886) | 0.7.2-7647e467 | All rights reserved
 [The diskproxy Manual](https://firstpair.org/books/diskproxy/) | [10.5281/zenodo.25698981](https://doi.org/10.5281/zenodo.25698981) | 1.1.0-3151268f | MIT
 [Tursolite](https://firstpair.org/books/tursolite/) | [10.5281/zenodo.25698963](https://doi.org/10.5281/zenodo.25698963) | 0.2.0-df1cad42 | All rights reserved
@@ -66,19 +68,17 @@ Title | DOI | Edition | Terms
 [Verdun](https://firstpair.org/books/verdun/) | [10.5281/zenodo.25698249](https://doi.org/10.5281/zenodo.25698249) | 0.1.0-verdun-0ba88210 | All rights reserved
 [Verification over Ontology](https://firstpair.org/books/verification-over-ontology/) | [10.5281/zenodo.25698871](https://doi.org/10.5281/zenodo.25698871) | 1.0.0-12accc49 | All rights reserved
 [Verified Modules in Lean, OCaml, and Rust](https://firstpair.org/books/vermod/) | [10.5281/zenodo.25697862](https://doi.org/10.5281/zenodo.25697862) | 1.3.0-4a6c90ce | All rights reserved
+[Verified Quran and Muwatta](https://firstpair.org/books/quran-town/) | [10.5281/zenodo.25699286](https://doi.org/10.5281/zenodo.25699286) | 1.1.1-e8096bad | Rights by component
 [packdir](https://firstpair.org/books/packdir/) | [10.5281/zenodo.25698926](https://doi.org/10.5281/zenodo.25698926) | 1.0.0-cb13e67d | All rights reserved
 [phidentify](https://firstpair.org/books/phidentify/) | [10.5281/zenodo.25698263](https://doi.org/10.5281/zenodo.25698263) | 0.3.0-2fd2e1b0 | All rights reserved
 [phindex](https://firstpair.org/books/phindex/) | [10.5281/zenodo.25698297](https://doi.org/10.5281/zenodo.25698297) | 0.7.0-1b6e940a | All rights reserved
 [tiffgraph](https://firstpair.org/books/tiffgraph/) | [10.5281/zenodo.25698940](https://doi.org/10.5281/zenodo.25698940) | 0.1.0-27e63f9d | All rights reserved
 
-## Awaiting publication or review (7)
+## Public previews (4)
 
 Title | Next check
 --- | ---
 [Cicero on Himself](https://firstpair.org/books/cicero-on-himself/) | Public preview. Complete reader review, verify image permissions and authorize full release.
 [Lighthouse Republics](https://firstpair.org/books/lighthouse-republics/) | Public preview. Confirm the English text and illustration rights before authorizing full release.
-[PluPlu](https://firstpair.org/books/pluplu/) | Awaiting a verified public record
 [Rio Grande](https://firstpair.org/books/rio-grande/) | Public preview. Confirm the translation, original credits and facsimile rights before authorizing full release.
 [The Invented Enemy](https://firstpair.org/books/invented-enemy/) | Public preview. Confirm human authorship, tool credits and source checks before authorizing full release.
-[The Talmud](https://firstpair.org/books/talmud-name/) | Awaiting a verified public record
-[Verified Quran and Muwatta](https://firstpair.org/books/quran-town/) | Awaiting a verified public record

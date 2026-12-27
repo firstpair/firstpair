@@ -61,6 +61,15 @@ def report():
     ]
     require(kinds.keys() <= categories.keys(), "Unlisted resource type")
     corrected = sum(bool(rows[s].get("correction")) for s in ledger)
+    if len(totals) > 1:
+        totals[-1] = "and " + totals[-1]
+    waiting_label = (
+        "Public previews"
+        if waiting
+        and set(books) - ledger.keys() == held.keys()
+        and all("preview" in books[slug]["pdf"] for slug in held)
+        else "Awaiting publication or review"
+    )
     lines = [
         "# First Pair archive",
         "",
@@ -69,7 +78,7 @@ def report():
         "",
         (
             "Each DOI identifies one PDF and EPUB pair. If the versions differ, the PDF comes first. "
-            f"{corrected} records also include an authorship correction. Other language variants and "
+            f"Authorship corrections accompany {corrected} records. Other language variants and "
             "alternate editions are outside this count."
         ),
         "",
@@ -86,7 +95,7 @@ def report():
         lines += ["## Earlier editions", "", "These records differ from the current shelf.", ""]
         lines += ["- " + n for n in sorted(changed)] + [""]
     lines += [
-        f"## Awaiting publication or review ({len(waiting)})",
+        f"## {waiting_label} ({len(waiting)})",
         "",
         "Title | Next check",
         "--- | ---",

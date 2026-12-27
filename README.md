@@ -124,6 +124,14 @@ semantic structure. Typst and troff/neatroff provide distinct PDF paths. EPUB
 and HTML make the text portable to readers and browsers. The outputs are not
 the source of truth; they are proofs and public editions derived from source.
 
+## Cite an edition
+
+The [Zenodo register](publishing/zenodo/STATUS.md) lists DOIs, file versions
+and rights for the archived editions. The [review of 31 titles](publishing/zenodo/REVIEW-31.md)
+records the decisions and the four preview release checklists. See the
+[archive procedure](publishing/zenodo/README.md) for deposit and verification,
+or the [arXiv preparation guide](publishing/arxiv/README.md) for scholarly papers.
+
 ## Publishing Deliverables
 
 A full public delivery usually includes:
