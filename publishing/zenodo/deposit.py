@@ -291,7 +291,7 @@ def upload(slug, recid, local):
 
 
 def normalized(s):
-    return re.sub(r"[^a-z0-9]", "", s.casefold())
+    return "".join(c for c in s.casefold() if c.isalnum())
 
 
 def check_duplicate(row):

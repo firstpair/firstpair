@@ -357,17 +357,47 @@
       "epubVersion": "1.0.0-11dd7414",
       "pdf": "bfc35337d0cdce08d9e8027e467574e5b7dac1bbe2890c33779d3c057749222e",
       "epub": "c4fe03983c2494703b3619a1b138b8b7b404ccfa242e904b327446da61001dd7"
+    },
+    "sail-iggy": {
+      "title": "Sail-Iggy Connector",
+      "date": "2026-07-15",
+      "type": "book",
+      "license": "copyright",
+      "version": "0.6.4-507886e9",
+      "epubVersion": "0.6.4-507886e9",
+      "pdf": "767926d9bf53fe18bd9e57c7134f80157b84b12cef71b59a9957fb5697742679",
+      "epub": "d85cc0737025c0197a6b9994f95804417bfe9e64eaf259c6e7d18c0f97c28448",
+      "description": "A development snapshot of the connector between Apache Iggy and Sail. It documents the design choices for ingesting streams, persisting Delta mirrors and validating schemas, with a protocol for reviewers and a record of the checks completed at this revision. This edition describes work in progress."
+    },
+    "moshpit-guide": {
+      "title": "Moshpit: A Guide to Agent Development with Mosh, Tmux and Ghostty",
+      "date": "2026-08-01",
+      "type": "book",
+      "license": "copyright",
+      "version": "1.0.1-cde24119",
+      "epubVersion": "1.0.1-cde24119",
+      "pdf": "ea9eb45e7a95d7d85e1422674d6dd777dacbd39d2539e5b357c101e996666b2d",
+      "epub": "b0490b86668a8b4ab9ab0ff42f42ef7c701fea5604dbfb2ea73d7d882c648f8b",
+      "description": "A field protocol for reproducing failures in remote agent development. It separates the terminal, session, transport and clipboard layers and provides a sequence of tests to distinguish a failed selection from a failed transfer. The companion configuration files are identified in the repository map."
+    },
+    "from-1-to-0": {
+      "title": "From 1 to 0",
+      "date": "2026-07-15",
+      "type": "book",
+      "license": "copyright",
+      "version": "1.0.1-6e4c51f9",
+      "epubVersion": "1.0.1-6e4c51f9",
+      "pdf": "6dc215e6fa1cdd1eed6816fa9178b309fa743d00c4579337b97439ec22341223",
+      "epub": "60e4d06ea521ef8afc160b9eaf9a38e722b20559c018ac23040ff14d8f5b4e3e",
+      "description": "A comparative history of failed startups and the role of survivorship bias in accounts of Silicon Valley. The study follows companies through successive stages of funding, expansion and collapse. Each section identifies its sources, including financial filings and contemporaneous reporting. Subtitle: Notes on Startups, or How to Lose the Future."
     }
   },
   "held": {
-    "moshpit-guide": "Operational handbook. Verify the research contribution and the version stamp.",
     "apc40-mk2-ableton-start": "Personal learning manual. Establish research context and third-party permissions.",
     "fpilfp": "Adaptation with several editions. Check original attribution and prior identifiers.",
     "sail-rust-book": "Confirm LakeSail team credits and rights.",
     "zucchero": "Clarify the musician credit, study materials and rights.",
     "omnighost": "Public EPUB fails ZIP integrity. Public PDF and EPUB differ from local release sizes. Repair before deposit.",
-    "sail-iggy": "Work in progress. Choose a stable release.",
-    "from-1-to-0": "Confirm scope as research history and permissions for reproduced material.",
     "rosetta": "Confirm the responsible authors behind the editorial group and the scope of the included sources.",
     "dante-commedia": "Aligned translated texts. Resolve witness credits, editions and rights.",
     "lightroom-repair": "Confirm contributor group and research context of the manual.",
