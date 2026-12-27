@@ -15,6 +15,7 @@ import {
   Sparkles,
   UserRound,
 } from '@lucide/vue'
+import EditionDoi from './EditionDoi.vue'
 import { isPreviewBook } from './library-status.js'
 import { obsidianHandbookHtml } from './generated/obsidian-handbook.js'
 import { emacsHandbookHtml } from './generated/emacs-handbook.js'
@@ -417,6 +418,7 @@ const fragments = [
             <p class="eyebrow">{{ activeVersion(selectedBook)?.label ?? selectedBook.versionLabel ?? selectedBook.kicker }}</p>
             <h1 :id="`book-detail-${selectedBook.slug}`">{{ selectedBook.title }}</h1>
             <p v-if="selectedBook.author" class="book-detail__author">By {{ selectedBook.author }}</p>
+            <EditionDoi :slug="selectedBook.slug" :edition="selectedFormats" />
           </div>
           <p>{{ selectedBook.description }}</p>
           <div class="book-detail__primary">
@@ -750,6 +752,7 @@ const fragments = [
                       <template v-else>{{ book.title }}</template>
                     </h3>
                     <p v-if="book.author" class="book-author">By {{ book.author }}</p>
+                    <EditionDoi :slug="book.slug" :edition="activeVersion(book) ?? book" />
                     <p>{{ book.description }}</p>
                   </div>
                   <div class="tag-row">

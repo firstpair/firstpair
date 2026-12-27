@@ -1,0 +1,90 @@
+"""Render a shelf audit from reviewed releases, holds and the publication ledger."""
+
+from collections import Counter
+
+from deposit import HERE, INDEX, ROOT, read, require
+
+
+def link(slug, title):
+    return f"[{title.replace('|', '&#124;')}](https://firstpair.org/books/{slug}/)"
+
+
+def report():
+    books = {b["slug"]: b for b in read(ROOT / "public/catalog.json")["books"]}
+    manifest = read(ROOT / "book-uploads/blob-manifest.json")["books"]
+    review = read(HERE / "review.json")
+    rows, held = review["editions"], review["held"]
+    ledger = read(INDEX)
+    require(not (rows.keys() & held.keys()), "A reviewed work is also on hold")
+    require(ledger.keys() <= rows.keys(), "Review missing for an archived edition")
+    require(len({e["doi"] for e in ledger.values()}) == len(ledger), "Duplicate identifier")
+    numbered, waiting, changed = [], [], []
+    for slug, row in rows.items():
+        name = link(slug, row["title"])
+        if slug not in ledger:
+            waiting.append(name + " | Awaiting a verified public record")
+            continue
+        entry = ledger[slug]
+        require(all(entry[k] == row[k] for k in ("version", "pdf", "epub")), "Edition mismatch")
+        doi = entry["doi"]
+        require(doi == "10.5281/zenodo." + entry["record"], "Record ID mismatch")
+        if (
+            slug not in books
+            or slug not in manifest
+            or any(
+                entry[f] != manifest[slug]["units"][f]["sha256"]
+                or books[slug][f] != manifest[slug]["units"][f]["url"]
+                for f in ("pdf", "epub")
+            )
+        ):
+            changed.append(name)
+        terms = {"copyright": "All rights reserved", "dual": "MIT or Apache 2.0"}.get(
+            row["license"], row["license"].upper()
+        )
+        versions = row["version"]
+        if versions != row["epubVersion"]:
+            versions += " / " + row["epubVersion"]
+        numbered.append(f"{name} | [{doi}](https://doi.org/{doi}) | {versions} | {terms}")
+    for slug, b in books.items():
+        if slug not in rows:
+            waiting.append(link(slug, b["title"]) + " | " + held.get(slug, "Awaiting review"))
+    kinds = Counter(rows[s]["type"] for s in ledger)
+    report_word = "report" if kinds["report"] == 1 else "reports"
+    lines = [
+        "# First Pair archive",
+        "",
+        f"{len(ledger)} editions have a verified public Zenodo record. The current library has {len(books)} titles.",
+        (
+            f"The archive includes {kinds['book']} books, {kinds['preprint']} preprints, "
+            f"{kinds['workingpaper']} working papers and {kinds['report']} technical {report_word}."
+        ),
+        "",
+        (
+            "Each DOI identifies one pair of public files. A single version applies to both formats. "
+            "When two versions appear, the PDF comes first and the EPUB second. "
+            "Language variants and alternate editions are outside this count."
+        ),
+        "",
+        "## Published editions",
+        "",
+        "Title | DOI | Edition | Terms",
+        "--- | --- | --- | ---",
+        *sorted(numbered),
+        "",
+    ]
+    if changed:
+        lines += ["## Earlier editions", "", "These records differ from the current shelf.", ""]
+        lines += ["- " + n for n in sorted(changed)] + [""]
+    lines += [
+        f"## Awaiting publication or review ({len(waiting)})",
+        "",
+        "Title | Next check",
+        "--- | ---",
+        *sorted(waiting),
+        "",
+    ]
+    return "\n".join(lines)
+
+
+if __name__ == "__main__":
+    (HERE / "STATUS.md").write_text(report())

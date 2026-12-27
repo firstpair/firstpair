@@ -1,0 +1,395 @@
+{
+  "editions": {
+    "continuous-proving": {
+      "title": "Continuous Proving",
+      "date": "2026-12-27",
+      "type": "report",
+      "license": "copyright",
+      "version": "1.1.1-a09b15d9",
+      "epubVersion": "1.1.1-a09b15d9",
+      "pdf": "01e0b86325ce98dd152dd2a928469936ba42842d9d5a46d230ff1e0261afe502",
+      "epub": "7ceb6d58028016c2b4086ba57048000dea4ca4e97bbf3db6bf00d8ad47826e1b",
+      "description": "What happens to a software proof after release? A Rust example shows how a proof can depend on a compiler’s treatment of overflow. This white paper proposes continuous rechecking across changing dependencies and builds, and a package registry that records exactly what each proof establishes."
+    },
+    "anthropology": {
+      "title": "The Dual Geometry of People and News",
+      "date": "2026-10-02",
+      "type": "workingpaper",
+      "license": "copyright",
+      "version": "1.0.1-282e9b2b",
+      "epubVersion": "1.0.1-282e9b2b",
+      "pdf": "f1d093095aa59dd68b36c4aeb51477237e6c2de8ab0319a420e64e3546fd3cbe",
+      "epub": "cc656942375120b1e6f7342492c433dcb36a02c6493fb8b735447543f177267f",
+      "description": "This working paper links a sourced catalog of people and organizations to recurring patterns in news archives. It describes how to navigate from articles to people and back, reports unresolved identities and separates measures of similarity from evidence of actual relationships."
+    },
+    "querygraph": {
+      "title": "The QueryGraph Stack",
+      "date": "2026-08-19",
+      "type": "book",
+      "license": "mit",
+      "version": "0.4.2-9ef26f3-cover-48daf8b",
+      "epubVersion": "0.4.2-9ef26f3-cover-48daf8b",
+      "pdf": "0d6117418b8a9ac4dff4e8de89edbaff76f3db71054d2299676132fd484d3d53",
+      "epub": "ffe5b0dd9e880652a72c07b093183c3cd85629d53a10276739b3e6955299158c",
+      "coauthor": [
+        "Slava",
+        "Tykhonov"
+      ],
+      "description": "The design of a semantic layer for a data lakehouse, with worked examples of how agents discover data, check access rights and trace a result back to a versioned source. The book follows the Rust and Python interfaces through the components of QueryGraph."
+    },
+    "arnold-meanders": {
+      "title": "Counting Arnold's Meanders with Verified Algorithms",
+      "date": "2026-10-11",
+      "type": "preprint",
+      "license": "copyright",
+      "version": "1.3.0-f86aaa8e",
+      "epubVersion": "1.3.0-f86aaa8e",
+      "pdf": "f2c637301b194fab005b8d484246b604266d393848ae80aed79b85b012899254",
+      "epub": "b8c997536c89fa3aac0f26df8f80e7c8a02734d270741fd9297aece8d295afb7"
+    },
+    "eigentimes": {
+      "title": "Eigen Times: A Newspaper in the Eigenbasis of the News",
+      "date": "2026-10-03",
+      "type": "preprint",
+      "license": "cc-by-4.0",
+      "version": "0.2.1-0343d6cc",
+      "epubVersion": "0.2.1-0343d6cc",
+      "pdf": "a353fe81fd01ff217ae043f4ff0925b620aa89bd04eba512fc8b92dc33bab1e1",
+      "epub": "799740fd6bc9decc8420923c7329a94992cd1afa514a4535933d97c3f13b4322"
+    },
+    "lakecat-engine-truth": {
+      "title": "Getting Out of the Way",
+      "date": "2026-08-30",
+      "type": "preprint",
+      "license": "copyright",
+      "version": "1.0.0-ed2c1846",
+      "epubVersion": "1.0.0-ed2c1846",
+      "pdf": "964b64c53882ce5caa6a97a2d7205de87cb7169809b8ad10af2ab9647cf59be9",
+      "epub": "f1eb1410b488ef30548aeb95e88fa8a5d3b0735c1b23313a5656d67e347ee57f"
+    },
+    "brattle": {
+      "title": "The Brattle Ferry",
+      "date": "2026-12-26",
+      "type": "book",
+      "license": "copyright",
+      "version": "1.0.1-d5b01312",
+      "epubVersion": "1.0.1-d5b01312",
+      "pdf": "ab845aad320198c7e0d84a8cb5a6969ed62294f90834aec090f01d2e8375318a",
+      "epub": "5fada4027257c027e614f0eefa2e7f6f39f090ad48c75bf4d5e990e1c6d8729a"
+    },
+    "vermod": {
+      "title": "Verified Modules in Lean, OCaml, and Rust",
+      "date": "2026-12-19",
+      "type": "book",
+      "license": "copyright",
+      "version": "1.3.0-4a6c90ce",
+      "epubVersion": "1.3.0-4a6c90ce",
+      "pdf": "7576989ff4987874173e8875934e8a9c2e5c59cab500e4b138db3bc8ead53414",
+      "epub": "a8d54b6ee98f256f4f864e4a1de4d041f369fac77c538690677b7069eea87adb"
+    },
+    "rox": {
+      "title": "The Rox Guide",
+      "date": "2026-12-24",
+      "type": "book",
+      "license": "copyright",
+      "version": "0.2.1-44452d2c",
+      "epubVersion": "0.2.1-44452d2c",
+      "pdf": "06baae5023761d35cecc9bbfcda9c6dd833800a8f95796aed23cee3b9d80fd0d",
+      "epub": "81f132e62a2dc74795fd36bb365585bf2c09fb08e121d59938935019b07b8e0a"
+    },
+    "vox": {
+      "title": "The Vox Guide",
+      "date": "2026-12-22",
+      "type": "book",
+      "license": "copyright",
+      "version": "0.7.2-7647e467",
+      "epubVersion": "0.7.2-7647e467",
+      "pdf": "e936d39f7c5386017ace4e47bc64e1d34b3ec2473ec15a6ee0115e8070da651f",
+      "epub": "51370c3df00c6a1df59608bd0d2a0b9bc66269a33b7b8383f83cdb4e34d8b770"
+    },
+    "leanox": {
+      "title": "The LeanOx Guide",
+      "date": "2026-12-25",
+      "type": "book",
+      "license": "apache-2.0",
+      "version": "0.3.3-c1dcc9a6",
+      "epubVersion": "0.3.3-c1dcc9a6",
+      "pdf": "b35cf31e4ae10cda79123fcb840173b46f609c131e9d3d4928e695c0c3abb0a4",
+      "epub": "5aa93eccc4036e5199bdb7793ff05549e910b5e16270a61edd9297408d6d2ed3"
+    },
+    "rat": {
+      "title": "The Rat Guide",
+      "date": "2026-12-24",
+      "type": "book",
+      "license": "apache-2.0",
+      "version": "0.2.0-c18bf631",
+      "epubVersion": "0.2.0-c18bf631",
+      "pdf": "bb687bfd07416525b2e724cc2424bbf5c34e4deca7e59616ecd931bdbe31b6dc",
+      "epub": "4e8c1164d65eaa8102cb3cb75ad0ed434199ddfdebb0ac48dcb2ed485b55b608"
+    },
+    "typesec": {
+      "title": "TypeSec",
+      "date": "2026-12-19",
+      "type": "book",
+      "license": "copyright",
+      "version": "1.1.0-49c2258b",
+      "epubVersion": "1.1.0-49c2258b",
+      "pdf": "9090965e49c9909f06d83f5307bbd742d4cbcbb89cc464f9d420df08b876d72e",
+      "epub": "f94125f8a16ebe6da0b24f81d0941dbe586c2bb1a3d003fc4e7469d1db067053"
+    },
+    "grust": {
+      "title": "Grust",
+      "date": "2026-10-02",
+      "type": "book",
+      "license": "dual",
+      "version": "0.24.0-1cfd03be",
+      "epubVersion": "0.24.0-1cfd03be",
+      "pdf": "3e6a32bdb987c3e071f504d9bb89fc77bc3c63b8588339c25fef81305b347dd0",
+      "epub": "2b2cd6a5f20d5e97dfabdcbe7215abeb69b5f72c3410e014f0589bdf08c69e85",
+      "description": "An account of the Grust property graph implementation in Rust and its role in the QueryGraph semantic layer."
+    },
+    "lakecat": {
+      "title": "LakeCat",
+      "date": "2026-07-15",
+      "type": "book",
+      "license": "copyright",
+      "version": "0.3.0-d289d891",
+      "epubVersion": "0.3.0-d289d891",
+      "pdf": "471a962cadd4c07cc0da200e14ad09e34789c6d0716e453e942de38917d85d8f",
+      "epub": "f72e568f937c7c164460827c674072bc7cbb844cd995755a3c35a3ab5489b17b",
+      "description": "The design and use of an Iceberg-compatible table catalog for the QueryGraph semantic layer."
+    },
+    "verdun": {
+      "title": "Verdun",
+      "date": "2026-07-18",
+      "type": "book",
+      "license": "copyright",
+      "version": "0.1.0-verdun-0ba88210",
+      "epubVersion": "0.1.0-verdun-0ba88210",
+      "pdf": "2cd632b95c0f86e6493eee4497e52400c94f21a71e4c5d8ff70a410cb73f1deb",
+      "epub": "e172d279320ca63a430ce524e4ed963af1e7dbad3dfe1079f7dd59beb9760ee6",
+      "description": "A study of shared workspaces, account boundaries and data collection in a distributed application built with Rust, Neon and Vercel."
+    },
+    "suffix": {
+      "title": "Suffix",
+      "date": "2026-07-18",
+      "type": "book",
+      "license": "copyright",
+      "version": "0.1.0-19e01a5d",
+      "epubVersion": "0.1.0-19e01a5d",
+      "pdf": "293dc9fa15113d5d5a804be56bb5f047ac281db8bd75019182b4903c09b55f88",
+      "epub": "e8fbcbbe7ab83000d6aeb8c5fdbb0be81047c222547092a07d1242a78bd7b426",
+      "description": "How to keep published links stable when their destinations change. The book examines a working implementation of domain routing, redirects and the administration of durable identifiers."
+    },
+    "rgbdns": {
+      "title": "DNS from First Principles",
+      "date": "2026-08-22",
+      "type": "book",
+      "license": "unlicense",
+      "version": "0.4.0-779631fa",
+      "epubVersion": "0.4.0-779631fa",
+      "pdf": "0a8f55b9c2307c3bf53d4a3ce6d09fede5b479a1dc8809d837fec131fc9f14ff",
+      "epub": "e1f46ae28bb694e0d38b080c9dad16ab356feb1d158cf2f243ae060c7017430c"
+    },
+    "marciana": {
+      "title": "Marciana",
+      "date": "2026-08-07",
+      "type": "book",
+      "license": "copyright",
+      "version": "0.1.0-321771db",
+      "epubVersion": "0.1.0-321771db",
+      "pdf": "2f9a8908d4f668c465663f08814705498aa6bc303f8232f716304e825b5ec5e1",
+      "epub": "f84bd71672a3735ea67ddd347ef35823e33291179f7e57fe3fb5059fec31b55e",
+      "description": "How Marciana manages governed memory in the QueryGraph stack, including how stored information can be retrieved and used by agents."
+    },
+    "adversarial-cognition": {
+      "title": "Adversarial Cognition",
+      "date": "2026-09-18",
+      "type": "book",
+      "license": "copyright",
+      "version": "0.2.0-c177755b",
+      "epubVersion": "0.2.0-c177755b",
+      "pdf": "2c742971441861a5822aa14128b2d81512760b7e5584ece96cbb2dd71364842c",
+      "epub": "1fd4ba4661647ba06e43bea4e72f44c2b3023cbde2b512e285f4a3babba6565a"
+    },
+    "lakecat-catalog-foundation": {
+      "title": "LakeCat: A Thin, Governed, Replayable Catalog Foundation",
+      "date": "2026-08-28",
+      "type": "book",
+      "license": "copyright",
+      "version": "1.0.0-76db0583",
+      "epubVersion": "1.0.0-76db0583",
+      "pdf": "499e31d675381a8534a1d3b7d92d990cba84d99f1a81a63a137d6084ba78c1b8",
+      "epub": "7ee8fa16ceccb5690640697f62cd4fc3005f4699d74df654b85c1ed28a4524dc",
+      "description": "A study of how a table catalog can preserve compatibility with Iceberg while recording enough evidence to replay decisions about access and interpretation."
+    },
+    "eigentimes-math": {
+      "title": "The Mathematics of Eigen Times",
+      "date": "2026-10-04",
+      "type": "book",
+      "license": "cc-by-4.0",
+      "version": "1.1.2-c0d75f51",
+      "epubVersion": "1.1.2-c0d75f51",
+      "pdf": "ad1ba1aebfb4a1c38baa6981f2ed34056eac3e2ae42c3ff0bd48d1d4894ba38f",
+      "epub": "8140bb939820b7e955abd80430e38bc0d6da9d79447c515fdb81b799617f2d46"
+    },
+    "graph-book": {
+      "title": "The Graph Book",
+      "date": "2026-09-03",
+      "type": "book",
+      "license": "cc-by-4.0",
+      "version": "1.3.0-37284583",
+      "epubVersion": "1.3.0-37284583",
+      "pdf": "d835e97dceb3bd88d4daa425263f79311ac38ad35ee5a5cb9b45766a4244ac91",
+      "epub": "fc604037a449ba2cad04a15b1506dd9e5b04792c4c4e22dddc49f8d3298b3fba"
+    },
+    "emacs-reader": {
+      "title": "The First Pair Emacs Reader Book",
+      "date": "2026-09-03",
+      "type": "book",
+      "license": "cc-by-4.0",
+      "version": "1.0.0-e6edd7ff",
+      "epubVersion": "1.0.0-e6edd7ff",
+      "pdf": "be43e94816a0612bb7a03ee7dc10e52edf85e0400e036b528134065b10cab338",
+      "epub": "38a3660e94bfe73f9b6091df08907bead44feb7ed4d808facb0002d64273191d"
+    },
+    "pinax": {
+      "title": "Pinax",
+      "date": "2026-09-13",
+      "type": "book",
+      "license": "copyright",
+      "version": "0.2.0-3023ffcf",
+      "epubVersion": "0.2.0-3023ffcf",
+      "pdf": "4a306414891c69d03413d98253537aba0672fcfc41e34fb69e94dbe7dccf03da",
+      "epub": "7a7d36730e043991a88bbb5ec926c80dfe420c167381737f30075974ecffce85",
+      "description": "The design of a versioned table registry for the QueryGraph stack. A worked example shows how a business question becomes a data contract and an executable query.",
+      "unrelatedRecords": {
+        "20198322": "Scan-the-World",
+        "21692393": "Scan-the-World"
+      }
+    },
+    "anthropology-math": {
+      "title": "The Mathematics of Anthropology",
+      "date": "2026-10-04",
+      "type": "book",
+      "license": "copyright",
+      "version": "1.1.0-9ce09c2a",
+      "epubVersion": "1.1.0-9ce09c2a",
+      "pdf": "ab5559fa15dee185d26031cc54889a0fa7b6cb361c0e720318415c3a5a6f73a0",
+      "epub": "166d3ac333b5b9e59e9a97e943f613830771706f24d7bd214666c3f8e5506ec9"
+    },
+    "eigentimes-history-math": {
+      "title": "Eigen Times History Math",
+      "date": "2026-10-05",
+      "type": "book",
+      "license": "cc-by-4.0",
+      "version": "1.1.0-99aa176a",
+      "epubVersion": "1.1.1-d80e6728",
+      "pdf": "722ff9efa4770dc10f6c2b7e6af7f529cde35c26a48d6fc7e3afb6949d99fd3a",
+      "epub": "029245b6d4430daa26b4ce943a35f99887e8701c469be550a6f8e9368a7b7054"
+    },
+    "eigentimes-math-history": {
+      "title": "Eigen Times Math History",
+      "date": "2026-10-05",
+      "type": "book",
+      "license": "cc-by-4.0",
+      "version": "1.0.1-567e246b",
+      "epubVersion": "1.0.2-d80e6728",
+      "pdf": "7f90f3a30639b5ddd7e8ff07b2d19bb0a2293484757b97415e12497728f2ed18",
+      "epub": "ad2e523745eeeabce3fa0a17d4ea387ba853bb0f2c5dcdc05a0c7d7f9e8acd82"
+    },
+    "personalized-computational-pedagogy": {
+      "title": "Personalized Learning from Working Systems",
+      "date": "2026-10-05",
+      "type": "workingpaper",
+      "license": "cc-by-4.0",
+      "version": "1.0.0-4c178b67",
+      "epubVersion": "1.0.1-fe10f615",
+      "pdf": "fa4c0cb8d8187e1b83104b687ff0d81e2a4ae1f7802d3e74f767339695f4c731",
+      "epub": "940c1a2f934504bf04932a7609782a78e85674831dab13f9e8748c195cc12398"
+    },
+    "phidentify": {
+      "title": "phidentify",
+      "date": "2026-11-10",
+      "type": "book",
+      "license": "copyright",
+      "version": "0.3.0-2fd2e1b0",
+      "epubVersion": "0.3.0-2fd2e1b0",
+      "pdf": "94b76e95305455c17e3f5f06d706909d56ca6ba4b3af8c2087982cd7e4261f4a",
+      "epub": "bd6191abcbb45946341d5fbdf9e84db6bb8c312023c16890de23277823cf98bf"
+    },
+    "phindex": {
+      "title": "phindex",
+      "date": "2026-11-11",
+      "type": "book",
+      "license": "copyright",
+      "version": "0.7.0-1b6e940a",
+      "epubVersion": "0.7.0-1b6e940a",
+      "pdf": "977cc670daf68090d6fdf7edfc3c082c6a8a8a6ab51e2ea5724aec340e9726f3",
+      "epub": "d4ae6816282b8cfaed59c95fdc6824d39a386674df24a90ae9a6410fd2c526c8"
+    },
+    "fotovox-code": {
+      "title": "Fotovox: Programming in Swift, Kotlin and Rust",
+      "date": "2026-12-09",
+      "type": "book",
+      "license": "copyright",
+      "version": "0.1.0-8ebe2b71",
+      "epubVersion": "0.1.0-8ebe2b71",
+      "pdf": "fa33cdc1de1ffdd0c59edfc2888b068bafc987d2091a2cb7693e6a37622f0872",
+      "epub": "be4281974f5e88d6088e671a337df7507ea7e6e535aada5c9af9d54c917bb5be"
+    },
+    "rattle-eats-rust": {
+      "title": "Rattle Eats Rust",
+      "date": "2026-12-19",
+      "type": "book",
+      "license": "copyright",
+      "version": "1.0.1-bdf289b7",
+      "epubVersion": "1.0.1-bdf289b7",
+      "pdf": "fd2a16860fb831914295cdbb2dc186965368c7595cf2ba195072242c12696da3",
+      "epub": "f779d249cd557048104a8caeb3fbf5adfa773a4c31195b25750d53526a7d1650"
+    },
+    "antt-eats-lean": {
+      "title": "AnTT Eats Lean",
+      "date": "2026-12-20",
+      "type": "book",
+      "license": "copyright",
+      "version": "1.0.0-11dd7414",
+      "epubVersion": "1.0.0-11dd7414",
+      "pdf": "bfc35337d0cdce08d9e8027e467574e5b7dac1bbe2890c33779d3c057749222e",
+      "epub": "c4fe03983c2494703b3619a1b138b8b7b404ccfa242e904b327446da61001dd7"
+    }
+  },
+  "held": {
+    "moshpit-guide": "Operational handbook. Verify the research contribution and the version stamp.",
+    "apc40-mk2-ableton-start": "Personal learning manual. Establish research context and third-party permissions.",
+    "fpilfp": "Adaptation with several editions. Check original attribution and prior identifiers.",
+    "sail-rust-book": "Confirm LakeSail team credits and rights.",
+    "zucchero": "Clarify the musician credit, study materials and rights.",
+    "omnighost": "Public EPUB fails ZIP integrity. Public PDF and EPUB differ from local release sizes. Repair before deposit.",
+    "sail-iggy": "Work in progress. Choose a stable release.",
+    "from-1-to-0": "Confirm scope as research history and permissions for reproduced material.",
+    "rosetta": "Confirm the responsible authors behind the editorial group and the scope of the included sources.",
+    "dante-commedia": "Aligned translated texts. Resolve witness credits, editions and rights.",
+    "lightroom-repair": "Confirm contributor group and research context of the manual.",
+    "diskproxy": "Confirm contributor group and scope of the software manual.",
+    "sail-declarative-pipelines": "LakeSail and contributors. Confirm authority to archive and preferred author order.",
+    "fotovox": "Product manual. Evaluate the companion research on implementation separately.",
+    "talmud-name": "Noncommercial edition with translation permissions. Check each witness.",
+    "rattle-guide": "Upstream Anthropic publication. Review redistribution and prior identifiers.",
+    "bible-yachts": "Mixed public domain and licensed data. Check source credits and editorial rights.",
+    "quran-town": "Multiple translations and licenses. Check distribution permissions and required attribution.",
+    "lighthouse-republics": "Preview only. Await complete public edition.",
+    "rio-grande": "Preview only. Await complete public edition.",
+    "invented-enemy": "AI listed in byline. Resolve human authorship and preserve tool disclosure in an authoritative edition.",
+    "cicero-on-himself": "Preview only. Await complete public edition.",
+    "dng-compare": "AI listed in byline. Resolve human authorship and preserve tool disclosure in an authoritative edition.",
+    "semantic-unison": "AI listed in byline. Resolve human authorship and preserve tool disclosure in an authoritative edition.",
+    "packdir": "AI listed in byline. Resolve human authorship and preserve tool disclosure in an authoritative edition.",
+    "tiffgraph": "AI listed in byline. Resolve human authorship and preserve tool disclosure in an authoritative edition.",
+    "tursolite": "AI listed in byline. Resolve human authorship and preserve tool disclosure in an authoritative edition.",
+    "photostack": "AI listed in byline. Resolve human authorship and preserve tool disclosure in an authoritative edition.",
+    "verification-over-ontology": "AI listed in byline. Resolve human authorship and preserve tool disclosure in an authoritative edition.",
+    "behind-the-scriptures": "AI listed in byline. Resolve human authorship and preserve tool disclosure in an authoritative edition.",
+    "blood-guide": "Upstream Anomaly publication. Check authority to register and prior identifiers."
+  }
+}

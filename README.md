@@ -11,6 +11,15 @@ metadata, version manifests, editorial history, and source builds. This
 repository receives finished public packages and makes them readable,
 downloadable, and reviewable.
 
+## Citing a First Pair edition
+
+An archived title links to the DOI of its PDF and EPUB on both the shelf and
+the book page. The [archive list](publishing/zenodo/STATUS.md) records the
+file editions and terms, including any difference between formats. See the
+[Zenodo workflow](publishing/zenodo/README.md) to review another title or
+verify a deposit. The [arXiv preparation notes](publishing/arxiv/README.md)
+cover scholarly manuscripts and their separate author review.
+
 ## Press Stories
 
 The library is the place to read and download books. The story of First Pair
