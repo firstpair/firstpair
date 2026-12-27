@@ -544,8 +544,8 @@ export const deliverableBooks = [
   {
     "slug": "continuous-proving",
     "title": "Continuous Proving",
-    "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving/pdf/4c73a0b1bbe4737b-continuous-proving.pdf",
-    "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving/epub/71a5e0042ed0fa6f-continuous-proving.epub",
+    "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving/pdf/1502a23ae1fe5336-continuous-proving.pdf",
+    "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving/epub/e0b02e55cd7c1b76-continuous-proving.epub",
     "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving/cover/9cd9f29b56a371ab-continuous-proving-cover.png"
   }
 ]
