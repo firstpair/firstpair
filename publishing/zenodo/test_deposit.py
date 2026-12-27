@@ -19,6 +19,7 @@ class DepositTests(TestCase):
         self.assertFalse(self.rows.keys() & self.review["held"].keys())
         for slug, entry in z.read(z.INDEX).items():
             row = self.rows[slug]
+            self.assertEqual(entry.get("assistance"), row.get("assistance"))
             self.assertEqual(entry["doi"], "10.5281/zenodo." + entry["record"])
             for key in ("pdf", "epub", "version"):
                 self.assertEqual(entry[key], row[key])
@@ -137,3 +138,95 @@ class DepositTests(TestCase):
             z.transfer("/records/1/draft/files", "f", b"ab")
         self.assertEqual(api.call_count, 3)
         self.assertEqual(api.call_args.args, ("/records/1/draft/files",))
+
+    def test_preview_files_stop_before_upload(self):
+        manifest = z.read(z.ROOT / "book-uploads/blob-manifest.json")["books"]
+        for slug in self.review["held"]:
+            book = self.books[slug]
+            if "preview" in book["pdf"]:
+                with self.assertRaisesRegex(ValueError, "preview"):
+                    list(z.files(book, {}, manifest))
+
+    def test_group_credits_and_sources(self):
+        slug = "sail-declarative-pipelines"
+        plan = z.metadata(self.books[slug], self.rows[slug])
+        credits = plan["metadata"]["creators"]
+        self.assertEqual(credits[0]["person_or_org"]["family_name"], "Khrabrov")
+        self.assertEqual(
+            credits[1]["person_or_org"], {"type": "organizational", "name": "Sail Contributors"}
+        )
+        with self.assertRaisesRegex(ValueError, "byline"):
+            z.metadata({**self.books[slug], "author": "Another group"}, self.rows[slug])
+        slug = "sail-rust-book"
+        plan = z.metadata(self.books[slug], self.rows[slug])
+        changed = deepcopy(plan)
+        self.assertEqual(
+            changed["metadata"]["creators"][0].pop("affiliations"), [{"name": "LakeSail Team"}]
+        )
+        with self.assertRaisesRegex(ValueError, "Affiliation"):
+            z.verify_meta(changed, plan)
+
+    def test_correction_belongs_to_the_exact_pair(self):
+        for slug, row in self.rows.items():
+            if not row.get("correction"):
+                continue
+            plan = z.metadata(self.books[slug], row)
+            self.assertEqual(len(plan["metadata"]["creators"]), 1)
+            self.assertEqual(
+                plan["metadata"]["creators"][0]["person_or_org"]["given_name"], "Alexy"
+            )
+            self.assertIn(row["disclosure"], plan["metadata"]["description"])
+            note = z.correction(slug, row).decode()
+            for key in ("pdf", "epub", "title", "disclosure", "correction"):
+                self.assertIn(row[key], note)
+            with self.assertRaisesRegex(ValueError, "disclosure"):
+                z.metadata(self.books[slug], {**row, "disclosure": ""})
+            changed = deepcopy(plan)
+            changed["metadata"]["description"] = row["description"]
+            with self.assertRaisesRegex(ValueError, "disclosures"):
+                z.verify_meta(changed, plan)
+
+    def test_rights_languages_and_supplement(self):
+        slug = "quran-town"
+        plan = z.metadata(self.books[slug], self.rows[slug])
+        self.assertIn("CC BY-NC-SA", plan["metadata"]["rights"][0]["description"]["en"])
+        self.assertEqual(plan["metadata"]["languages"], [{"id": "ara"}, {"id": "eng"}])
+        changed = deepcopy(plan)
+        changed["metadata"]["languages"].pop()
+        with self.assertRaisesRegex(ValueError, "Languages"):
+            z.verify_meta(changed, plan)
+        slug = "fotovox"
+        plan = z.metadata(self.books[slug], self.rows[slug])
+        changed = deepcopy(plan)
+        relation = changed["metadata"]["related_identifiers"].pop()
+        self.assertEqual(relation["relation_type"]["id"], "issupplementto")
+        self.assertEqual(relation["identifier"], z.read(z.INDEX)["fotovox-code"]["doi"])
+        with self.assertRaisesRegex(ValueError, "Related publications"):
+            z.verify_meta(changed, plan)
+        slug = "apc40-mk2-ableton-start"
+        self.assertEqual(
+            z.metadata(self.books[slug], self.rows[slug])["metadata"]["resource_type"]["id"],
+            "lesson",
+        )
+
+    def test_non_latin_titles(self):
+        self.assertNotEqual(z.normalized("History 歷史"), z.normalized("History Historia"))
+        self.assertNotEqual(z.normalized("History 歷史"), z.normalized("History"))
+        self.assertEqual(z.normalized("The Talmud"), z.normalized("THE TALMUD."))
+
+    def test_translation_revision_and_silent_change(self):
+        import check_rowwad
+
+        source = b"test fixture"
+        row = {
+            "rowwad": {"version": "1.2", "sha256": hashlib.sha256(source).hexdigest()},
+            "description": "English version 1.2",
+        }
+        page = b'<bdi data-ref="hero-ver">V1.2</bdi>'
+        self.assertEqual(check_rowwad.check(row, page, source), "1.2")
+        with self.assertRaisesRegex(ValueError, "issued version"):
+            check_rowwad.check(row, page.replace(b"1.2", b"1.3"), source)
+        with self.assertRaisesRegex(ValueError, "export changed"):
+            check_rowwad.check(row, page, b"altered")
+        with self.assertRaisesRegex(ValueError, "unavailable"):
+            check_rowwad.check(row, b"unavailable", source)

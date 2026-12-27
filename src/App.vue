@@ -417,8 +417,7 @@ const fragments = [
           <div class="book-detail__title">
             <p class="eyebrow">{{ activeVersion(selectedBook)?.label ?? selectedBook.versionLabel ?? selectedBook.kicker }}</p>
             <h1 :id="`book-detail-${selectedBook.slug}`">{{ selectedBook.title }}</h1>
-            <p v-if="selectedBook.author" class="book-detail__author">By {{ selectedBook.author }}</p>
-            <EditionDoi :slug="selectedBook.slug" :edition="selectedFormats" />
+            <EditionDoi :slug="selectedBook.slug" :author="selectedBook.author" detail :edition="selectedFormats" />
           </div>
           <p>{{ selectedBook.description }}</p>
           <div class="book-detail__primary">
@@ -751,8 +750,7 @@ const fragments = [
                       </a>
                       <template v-else>{{ book.title }}</template>
                     </h3>
-                    <p v-if="book.author" class="book-author">By {{ book.author }}</p>
-                    <EditionDoi :slug="book.slug" :edition="activeVersion(book) ?? book" />
+                    <EditionDoi :slug="book.slug" :author="book.author" :edition="activeVersion(book) ?? book" />
                     <p>{{ book.description }}</p>
                   </div>
                   <div class="tag-row">

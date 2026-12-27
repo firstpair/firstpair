@@ -3,7 +3,7 @@
 import csv
 import re
 
-from deposit import CACHE, HERE, INDEX, read, require
+from deposit import CACHE, HERE, INDEX, creators_for, read, require, terms_for
 
 
 def escape_tex(value):
@@ -35,11 +35,22 @@ def citations():
         )
         for slug in sorted(ledger):
             entry, row = ledger[slug], rows[slug]
-            require(all(entry[k] == row[k] for k in ("version", "pdf", "epub")), "Mismatched edition")
-            names = [("Alexy", "Khrabrov")]
-            if row.get("coauthor"):
-                names.append(row["coauthor"])
-            authors = " and ".join(f"{family}, {given}" for given, family in names)
+            require(
+                all(entry[k] == row[k] for k in ("version", "pdf", "epub")), "Mismatched edition"
+            )
+            names = [c["person_or_org"] for c in creators_for(row)]
+            authors = " and ".join(
+                "{" + n["name"] + "}"
+                if n["type"] == "organizational"
+                else n["family_name"] + ", " + n["given_name"]
+                for n in names
+            )
+            display = " and ".join(
+                n["name"]
+                if n["type"] == "organizational"
+                else n["given_name"] + " " + n["family_name"]
+                for n in names
+            )
             doi = entry["doi"]
             url = "https://doi.org/" + doi
             title = row["title"]
@@ -47,6 +58,8 @@ def citations():
             edition = f"Edition {version}"
             if row["epubVersion"] != version:
                 edition = f"PDF {version}, EPUB {row['epubVersion']}"
+            if row.get("correction"):
+                edition += " with authorship correction"
             kind = "book" if row["type"] == "book" else "misc"
             imprint = "publisher" if kind == "book" else "howpublished"
             fields = {
@@ -59,15 +72,15 @@ def citations():
                 "url": url,
             }
             bib.write("@" + kind + "{firstpair-" + slug + ",\n")
-            bib.write(",\n".join(f"  {key} = {{{escape_tex(value)}}}" for key, value in fields.items()))
-            bib.write("\n}\n\n")
-            terms = {"copyright": "All rights reserved", "dual": "MIT or Apache 2.0"}.get(
-                row["license"], row["license"].upper()
+            bib.write(
+                ",\n".join(f"  {key} = {{{escape_tex(value)}}}" for key, value in fields.items())
             )
+            bib.write("\n}\n\n")
+            terms = terms_for(row)
             writer.writerow(
                 [
                     title,
-                    " and ".join(" ".join(n) for n in names),
+                    display,
                     row["date"],
                     row["type"],
                     version,

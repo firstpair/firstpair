@@ -24,9 +24,17 @@ try {
     await page.locator(path === '/' ? '.book-card' : '.book-detail__title').first().waitFor({ state: 'attached' })
   }
   const link = page.locator('.edition-doi')
+  const correction = page.locator('.edition-correction')
   const detail = async slug => {
     await visit('/books/' + slug + '/')
     assert.equal(await link.count(), expected.has(slug) ? 1 : 0, slug)
+    const tools = expected.has(slug) && records[slug]?.assistance
+    assert.equal(await correction.count(), tools ? 1 : 0, slug + ' correction')
+    if (tools) {
+      assert.equal(await correction.getAttribute('href'),
+        `https://zenodo.org/records/${records[slug].record}/files/${slug}-authorship-correction.txt`)
+      assert.equal(await page.locator('.book-detail__author').textContent(), 'By Alexy Khrabrov · Assisted by ' + tools)
+    }
     if (expected.has(slug)) {
       assert.equal(await link.getAttribute('href'), expected.get(slug))
       assert.ok(await link.isVisible())
@@ -54,7 +62,7 @@ try {
   }
   for (const slug of expected.keys()) await detail(slug)
   console.log('All', expected.size, 'archived book pages have their edition links')
-  await detail('verification-over-ontology')
+  for (const slug of Object.keys(read('publishing/zenodo/review.json').held)) await detail(slug)
   for (const slug of ['rattle-eats-rust', 'antt-eats-lean']) {
     await detail(slug)
     const tabs = page.locator('.language-versions__tab')
@@ -66,12 +74,16 @@ try {
   // Simulate a release through the normal catalog request without changing a single hosted file.
   await page.route('**/catalog.json*', async route => {
     const json = read('public/catalog.json')
-    const book = json.books.find(b => b.slug === 'continuous-proving')
-    book.epub = book.epub.replace(/\/[a-f0-9]{16}-/, '/0000000000000000-')
+    for (const book of json.books.filter(b => ['continuous-proving', 'dng-compare'].includes(b.slug))) {
+      book.epub = book.epub.replace(/\/[a-f0-9]{16}-/, '/0000000000000000-')
+    }
     await route.fulfill({ json })
   })
   await visit('/books/continuous-proving/')
   assert.equal(await link.count(), 0, 'A replacement EPUB inherited a stale DOI')
+  await visit('/books/dng-compare/')
+  assert.equal(await correction.count(), 0, 'A new edition inherited an old correction')
+  assert.match(await page.locator('.book-detail__author').textContent(), /Claude as co-author/)
   console.log('Edition switching and stale DOI checks passed')
 } finally {
   await browser.close()

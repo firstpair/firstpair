@@ -2,7 +2,7 @@
 
 from collections import Counter
 
-from deposit import HERE, INDEX, ROOT, read, require
+from deposit import HERE, INDEX, ROOT, read, require, terms_for
 
 
 def link(slug, title):
@@ -38,9 +38,7 @@ def report():
             )
         ):
             changed.append(name)
-        terms = {"copyright": "All rights reserved", "dual": "MIT or Apache 2.0"}.get(
-            row["license"], row["license"].upper()
-        )
+        terms = terms_for(row)
         versions = row["version"]
         if versions != row["epubVersion"]:
             versions += " / " + row["epubVersion"]
@@ -49,21 +47,33 @@ def report():
         if slug not in rows:
             waiting.append(link(slug, b["title"]) + " | " + held.get(slug, "Awaiting review"))
     kinds = Counter(rows[s]["type"] for s in ledger)
-    report_word = "report" if kinds["report"] == 1 else "reports"
+    categories = {
+        "book": "book",
+        "preprint": "preprint",
+        "workingpaper": "working paper",
+        "report": "technical report",
+        "lesson": "lesson",
+    }
+    totals = [
+        f"{kinds[k]} {label}{'s' if kinds[k] != 1 else ''}"
+        for k, label in categories.items()
+        if kinds[k]
+    ]
+    require(kinds.keys() <= categories.keys(), "Unlisted resource type")
+    corrected = sum(bool(rows[s].get("correction")) for s in ledger)
     lines = [
         "# First Pair archive",
         "",
         f"{len(ledger)} editions have a verified public Zenodo record. The current library has {len(books)} titles.",
-        (
-            f"The archive includes {kinds['book']} books, {kinds['preprint']} preprints, "
-            f"{kinds['workingpaper']} working papers and {kinds['report']} technical {report_word}."
-        ),
+        "The archive includes " + ", ".join(totals) + ".",
         "",
         (
-            "Each DOI identifies one pair of public files. A single version applies to both formats. "
-            "When two versions appear, the PDF comes first and the EPUB second. "
-            "Language variants and alternate editions are outside this count."
+            "Each DOI identifies one PDF and EPUB pair. If the versions differ, the PDF comes first. "
+            f"{corrected} records also include an authorship correction. Other language variants and "
+            "alternate editions are outside this count."
         ),
+        "",
+        "[Read the decisions on 31 titles and the four preview release checklists](REVIEW-31.md).",
         "",
         "## Published editions",
         "",

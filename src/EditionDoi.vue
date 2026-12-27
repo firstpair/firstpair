@@ -5,6 +5,8 @@ import { ExternalLink } from '@lucide/vue'
 
 const props = defineProps<{
   slug: string
+  author?: string
+  detail?: boolean
   edition: { pdf: string; epub: string }
 }>()
 
@@ -19,11 +21,19 @@ const archive = computed(() => {
   const label = 'epubVersion' in entry
     ? 'PDF ' + entry.version + ' · EPUB ' + entry.epubVersion
     : entry.version
-  return { doi: entry.doi, label }
+  const assistance = 'assistance' in entry ? entry.assistance : undefined
+  const correction = assistance
+    ? `https://zenodo.org/records/${entry.record}/files/${props.slug}-authorship-correction.txt`
+    : undefined
+  return { doi: entry.doi, label, assistance, correction }
 })
 </script>
 
 <template>
+  <p v-if="author || archive?.assistance" :class="detail ? 'book-detail__author' : 'book-author'">
+    <template v-if="archive?.assistance">By Alexy Khrabrov · Assisted by {{ archive.assistance }}</template>
+    <template v-else>By {{ author }}</template>
+  </p>
   <a
     v-if="archive"
     class="edition-doi"
@@ -36,9 +46,25 @@ const archive = computed(() => {
     <b>{{ archive.doi }}</b>
     <ExternalLink aria-hidden="true" :size="13" />
   </a>
+  <a
+    v-if="archive?.correction"
+    class="edition-correction"
+    :href="archive.correction"
+    target="_blank"
+    rel="noopener noreferrer"
+  >Authorship correction</a>
 </template>
 
 <style scoped>
+.edition-correction {
+  display: block;
+  width: fit-content;
+  color: inherit;
+  font-size: 0.8rem;
+  line-height: 1.5;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
 .edition-doi {
   display: inline-flex;
   align-items: center;

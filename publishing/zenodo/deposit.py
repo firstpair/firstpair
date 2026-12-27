@@ -69,7 +69,9 @@ def http(url, method="GET", payload=None, auth=False, binary=False):
     for attempt in range(4):
         req = Request(url, data=payload, headers=headers, method=method)
         try:
-            with build_opener(Direct()).open(req, timeout=100) as response:
+            with build_opener(Direct()).open(
+                req, timeout=600 if method == "PUT" else 100
+            ) as response:
                 data = response.read()
             return data if binary else json.loads(data) if data else {}
         except HTTPError as e:
@@ -86,18 +88,62 @@ def api(route, method="GET", data=None):
     return http(BASE + route, method, data, auth=True)
 
 
-def metadata(book, row):
-    creators = [("Alexy", "Khrabrov")]
-    if row.get("coauthor"):
-        creators.append(row["coauthor"])
-    require(
-        not book.get("author") or book["author"] == " and ".join(" ".join(n) for n in creators),
-        "Review the changed catalog byline",
+def creators_for(row):
+    creators = row.get("creators")
+    if creators is None:
+        creators = [["Alexy", "Khrabrov"]]
+        if row.get("coauthor"):
+            creators.append(row["coauthor"])
+    require(creators, "Missing responsible creator")
+    result = []
+    for creator in creators:
+        if isinstance(creator, str):
+            identity = {"type": "organizational", "name": creator}
+        else:
+            given, family = creator
+            identity = {"type": "personal", "given_name": given, "family_name": family}
+        result.append({"person_or_org": identity})
+    if row.get("affiliation"):
+        result[0]["affiliations"] = [{"name": row["affiliation"]}]
+    return result
+
+
+def terms_for(row):
+    if row.get("rightsStatement"):
+        return row["license"]
+    return {"copyright": "All rights reserved", "dual": "MIT or Apache 2.0"}.get(
+        row["license"], row["license"].upper()
     )
+
+
+def metadata(book, row):
+    creators = creators_for(row)
+    if "creators" in row:
+        require(
+            "catalogAuthor" in row and row["catalogAuthor"] == book.get("author"),
+            "Review the changed catalog byline",
+        )
+    else:
+        label = " and ".join(
+            c["person_or_org"]["given_name"] + " " + c["person_or_org"]["family_name"]
+            for c in creators
+        )
+        require(
+            not book.get("author") or book["author"] == label, "Review the changed catalog byline"
+        )
+    if row.get("correction"):
+        require(
+            row["creators"] == [["Alexy", "Khrabrov"]]
+            and row.get("disclosure")
+            and row.get("assistance"),
+            "Check approved authorship correction and tool disclosure",
+        )
     require(re.fullmatch(r"[a-z0-9][a-z0-9-]*", book["slug"]), "Check catalog slug")
     for stamp in ("version", "epubVersion"):
         require(re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_.-]+", row[stamp]), "Check edition stamp")
-    if row["license"] == "copyright":
+    if row.get("rightsStatement"):
+        rights = [{"title": {"en": row["license"]}, "description": {"en": row["rightsStatement"]}}]
+    elif row["license"] == "copyright":
         rights = [
             {
                 "title": {"en": "In copyright — all rights reserved"},
@@ -119,6 +165,10 @@ def metadata(book, row):
         rights = [{"id": row["license"]}]
     slug = book["slug"]
     desc = row.get("description") or book["description"]
+    if row.get("correction"):
+        desc += " " + row["correction"]
+    if row.get("disclosure"):
+        desc += " " + row["disclosure"]
     if row["version"] != row["epubVersion"]:
         desc += f" PDF edition {row['version']}. EPUB edition {row['epubVersion']}."
     return {
@@ -127,15 +177,14 @@ def metadata(book, row):
         "metadata": {
             "title": row["title"],
             "publication_date": row["date"],
-            "creators": [
-                {"person_or_org": {"type": "personal", "given_name": g, "family_name": f}}
-                for g, f in creators
-            ],
+            "creators": creators,
             "publisher": "First Pair Press",
-            "resource_type": {"id": "publication-" + row["type"]},
+            "resource_type": {
+                "id": "lesson" if row["type"] == "lesson" else "publication-" + row["type"]
+            },
             "version": row["version"],
             "description": "<p>" + escape(desc, quote=False) + "</p>",
-            "languages": [{"id": "eng"}],
+            "languages": [{"id": code} for code in row.get("languages", ["eng"])],
             "rights": rights,
             "subjects": [
                 {"subject": t}
@@ -147,7 +196,18 @@ def metadata(book, row):
                     "identifier": f"https://firstpair.org/books/{slug}/",
                     "scheme": "url",
                     "relation_type": {"id": "isdocumentedby"},
-                }
+                },
+                *(
+                    [
+                        {
+                            "identifier": row["supplements"],
+                            "scheme": "doi",
+                            "relation_type": {"id": "issupplementto"},
+                        }
+                    ]
+                    if row.get("supplements")
+                    else []
+                ),
             ],
         },
     }
@@ -155,7 +215,13 @@ def metadata(book, row):
 
 def files(book, row, manifest):
     slug = book["slug"]
-    require(slug in manifest and not manifest[slug]["dryRun"], "Only public releases can be archived")
+    require(
+        slug in manifest and not manifest[slug]["dryRun"], "Only public releases can be archived"
+    )
+    require(
+        not any("preview" in book[fmt].rsplit("/", 1)[-1].lower() for fmt in FORMATS),
+        "A preview cannot be archived as a full edition",
+    )
     require(
         book["title"] == row["title"] and date.fromisoformat(row["date"]) <= date.today(),
         "Check title/date",
@@ -186,7 +252,10 @@ def files(book, row, manifest):
         if fmt == "pdf":
             require(data.startswith(b"%PDF-") and b"%%EOF" in data[-2048:], "Invalid PDF")
             check = subprocess.run(
-                ["pdftotext", "-", "/dev/null"], input=data, capture_output=True, check=False
+                ["pdftotext", "-raw", "-", "/dev/null"],
+                input=data,
+                capture_output=True,
+                check=False,
             )
             require(check.returncode == 0 and b"Syntax Error" not in check.stderr, "Unreadable PDF")
         else:
@@ -197,12 +266,52 @@ def files(book, row, manifest):
                 )
         yield f"{slug}-{row['version' if fmt == 'pdf' else 'epubVersion']}.{fmt}", data
 
+    if row.get("correction"):
+        yield f"{slug}-authorship-correction.txt", correction(slug, row)
+
+
+def correction(slug, row):
+    lines = [
+        "First Pair Press",
+        row["title"],
+        "Edition " + row["version"],
+        "",
+        "Authorship correction",
+        "",
+        "Author  Alexy Khrabrov",
+        "",
+        row["correction"],
+        "",
+        "Acknowledgments",
+        "",
+        row["disclosure"],
+        "",
+        "Source edition  https://firstpair.org/books/" + slug + "/",
+        "PDF SHA-256  " + row["pdf"],
+        "EPUB SHA-256  " + row["epub"],
+        "",
+    ]
+    return "\n".join(lines).encode("utf-8")
+
 
 def verify_meta(record, plan):
     require(not record.get("errors"), str(record.get("errors")))
     m, target = record["metadata"], plan["metadata"]
     for k in ("title", "publisher", "version", "publication_date"):
         require(m.get(k) == target[k], f"Mismatch for {k}")
+    # Zenodo converts curly apostrophes to ASCII in descriptions.
+    require(
+        m.get("description", "").replace("’", "'") == target["description"].replace("’", "'"),
+        "Check description, attribution and disclosures",
+    )
+
+    def related(md):
+        return {
+            (r["scheme"], r["identifier"], r["relation_type"]["id"])
+            for r in md.get("related_identifiers", [])
+        }
+
+    require(related(m) == related(target), "Related publications changed")
     for k in ("files", "record"):
         require(record["access"][k] == "public", "Unexpected access")
     require(m["resource_type"]["id"] == target["resource_type"]["id"], "Wrong resource type")
@@ -212,19 +321,31 @@ def verify_meta(record, plan):
             all(c["person_or_org"].get(k) == v for k, v in t["person_or_org"].items()),
             "Creator changed",
         )
+        if t.get("affiliations"):
+            require(
+                [a["name"] for a in c.get("affiliations", [])]
+                == [a["name"] for a in t["affiliations"]],
+                "Affiliation changed",
+            )
+    require(
+        {a["id"] for a in m.get("languages", [])} == {a["id"] for a in target["languages"]},
+        "Languages changed",
+    )
     require(len(m["rights"]) == 1, "Unexpected rights")
     for k, v in target["rights"][0].items():
         require(m["rights"][0].get(k) == v, f"License changed: {k}")
 
 
 def verify_bytes(remote, local, public=False):
-    require(set(remote) == set(local), "Files differ from the reviewed pair")
+    require(set(remote) == set(local), "Files differ from the reviewed edition")
     for name, data in local.items():
         f = remote[name]
         require(
             f["size"] == len(data)
             and f["checksum"] == "md5:" + hashlib.md5(data).hexdigest()
-            and (f.get("access", {}).get("hidden") is False if public else f["status"] == "completed"),
+            and (
+                f.get("access", {}).get("hidden") is False if public else f["status"] == "completed"
+            ),
             "Zenodo file check failed: " + name,
         )
 
@@ -236,7 +357,8 @@ def transfer(path, name, data):
             api(f"{path}/{name}/content", "PUT", data)
         except (TimeoutError, RuntimeError) as error:
             if attempt == 2 or (
-                isinstance(error, RuntimeError) and not re.search("returned (502|503|504):", str(error))
+                isinstance(error, RuntimeError)
+                and not re.search("returned (502|503|504):", str(error))
             ):
                 raise
             print(name, "upload timed out, checking draft before retry", flush=True)
@@ -283,11 +405,13 @@ def upload(slug, recid, local):
         if current.get(name, {}).get("status") == "completed":
             verify_bytes({name: current[name]}, {name: data})
             continue
-        require(current.get(name, {}).get("status", "pending") == "pending", "Review partial upload")
+        require(
+            current.get(name, {}).get("status", "pending") == "pending", "Review partial upload"
+        )
         print(slug, "uploading", name, flush=True)
         transfer(path, name, data)
     verify_bytes({e["key"]: e for e in api(path)["entries"]}, local)
-    print(slug, "both uploaded files verified", flush=True)
+    print(slug, len(local), "uploaded files verified", flush=True)
 
 
 def normalized(s):
@@ -364,7 +488,9 @@ def archive(book, row, manifest, mode):
         save(state, {"id": rid, "published": True})
         print(slug, "published", rid, flush=True)
     public = http(f"{BASE}/records/{rid}")
-    require(public.get("is_published") and str(public["id"]) == str(rid), "Publication not confirmed")
+    require(
+        public.get("is_published") and str(public["id"]) == str(rid), "Publication not confirmed"
+    )
     verify_meta(public, plan)
     verify_bytes(public["files"]["entries"], local, public=True)
     doi = public["pids"]["doi"]["identifier"]
@@ -372,6 +498,7 @@ def archive(book, row, manifest, mode):
     ledger[slug] = {
         "doi": doi,
         "record": str(rid),
+        **({"assistance": row["assistance"]} if row.get("correction") else {}),
         "version": row["version"],
         **({"epubVersion": row["epubVersion"]} if row["epubVersion"] != row["version"] else {}),
         "pdf": row["pdf"],
@@ -384,7 +511,9 @@ def archive(book, row, manifest, mode):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("mode", choices=["plan", "draft", "publish", "verify"])
-    parser.add_argument("slugs", nargs="+", help="Explicit slugs, or reviewed for all reviewed titles")
+    parser.add_argument(
+        "slugs", nargs="+", help="Explicit slugs, or reviewed for all reviewed titles"
+    )
     args = parser.parse_args()
     CACHE.mkdir(parents=True, exist_ok=True)
     with (CACHE / "lock").open("w") as lock:

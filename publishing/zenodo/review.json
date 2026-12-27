@@ -390,36 +390,465 @@
       "pdf": "6dc215e6fa1cdd1eed6816fa9178b309fa743d00c4579337b97439ec22341223",
       "epub": "60e4d06ea521ef8afc160b9eaf9a38e722b20559c018ac23040ff14d8f5b4e3e",
       "description": "A comparative history of failed startups and the role of survivorship bias in accounts of Silicon Valley. The study follows companies through successive stages of funding, expansion and collapse. Each section identifies its sources, including financial filings and contemporaneous reporting. Subtitle: Notes on Startups, or How to Lose the Future."
+    },
+    "rosetta": {
+      "title": "Rosetta: Comparative Voice Engineering as Editorial Method",
+      "date": "2026-07-31",
+      "type": "workingpaper",
+      "license": "copyright",
+      "version": "1.0.0-1b19ff01",
+      "epubVersion": "1.0.0-1b19ff01",
+      "pdf": "24ce43f00031a6abf480f42f6a320ba186f50944c9c10ec443d92653050338f3",
+      "epub": "c7df52472dfa205badc21668611efa5fd22e9f7c7f4afb9f5d869f16529b167b",
+      "description": "This methods paper compares editorial transformations of Lighthouse Republics and three Russian versions of The Invented Enemy. It describes alignment, checks against source passages and an audit of repeated language. The article reports the method and illustrative comparisons. Its source corpora are outside this deposit.",
+      "creators": [
+        "First Pair Editorial Research"
+      ],
+      "disclosure": "The study compares Fable and Codex translation and review outputs, including the effects of editorial intervention. The methods and source checks are described in the paper.",
+      "catalogAuthor": "First Pair Editorial Research"
+    },
+    "fpilfp": {
+      "title": "Functional Programming in Lean for Functional Programmers",
+      "date": "2026-12-14",
+      "type": "book",
+      "license": "cc-by-4.0",
+      "version": "1.0.0-eebaeb90",
+      "epubVersion": "1.0.0-eebaeb90",
+      "pdf": "8473640a617ef2453e8364407b278b602b9f07807dcac802dce1b8eedc10dbe7",
+      "epub": "9690b252bca4248044dc627569e2e4f0babb98c679688d4ab1ec890b6f3d75f2",
+      "description": "Alexy Khrabrov compiled this adaptation for readers who already know functional programming. It restructures the explanations and examples in Functional Programming in Lean by David Thrane Christiansen, copyright Microsoft Corporation 2023 and Lean FRO, LLC 2023–2026. Both the original and the adaptation are under CC BY 4.0. The original is at https://lean-lang.org/functional_programming_in_lean/. This record covers the First Pair adaptation only.",
+      "creators": [
+        [
+          "Alexy",
+          "Khrabrov"
+        ]
+      ],
+      "catalogAuthor": "Alexy Khrabrov, Compiler"
+    },
+    "lightroom-repair": {
+      "title": "FirstPair Lightroom Repair",
+      "date": "2026-12-23",
+      "type": "book",
+      "license": "mit",
+      "version": "1.3.0-499cc7af",
+      "epubVersion": "1.3.0-499cc7af",
+      "pdf": "98f858dd43825c402e5ee4e670ea06dc2b6257d24b41aca7ed64cd2422a62363",
+      "epub": "8bcea4aaedd2fb2fe361fb7759e3c1fb7cadd8af79c1cb638867e6b26c1703c5",
+      "description": "A practical study of Lightroom catalog integrity, preview generation and synchronization. The authors document the observations used to diagnose faults, the checks that distinguish causes and the controls for testing repairs against copies.",
+      "creators": [
+        "FirstPair contributors"
+      ],
+      "catalogAuthor": "FirstPair contributors"
+    },
+    "diskproxy": {
+      "title": "The diskproxy Manual",
+      "date": "2026-12-02",
+      "type": "book",
+      "license": "mit",
+      "version": "1.1.0-3151268f",
+      "epubVersion": "1.1.0-3151268f",
+      "pdf": "c9ebaa78326ec3046dc348b52eb25c89bedffbeff76566464042a0ec46523faa",
+      "epub": "1d33b0ca220c0f75f5dd1868ed799f9db3e317a877a475037be2fb553a4a09bf",
+      "description": "Technical documentation for reproducible work with virtual copies of disk and photograph archives. The manual describes how the system presents read-only views of the underlying data, how changes are kept separately and how tests with synthetic sources check preservation of input bytes.",
+      "creators": [
+        "FirstPair contributors"
+      ],
+      "catalogAuthor": "FirstPair contributors"
+    },
+    "sail-declarative-pipelines": {
+      "title": "Sail Declarative Pipelines",
+      "date": "2026-11-03",
+      "type": "book",
+      "license": "apache-2.0",
+      "version": "1.0.0-bc96ca90",
+      "epubVersion": "1.0.0-bc96ca90",
+      "pdf": "920dd370f3c86329aeeb093ca6bb4f22e16649e7d7d45f65789b46fcfa0e0602",
+      "epub": "e711bc10dc6bc11ae5df034830e23993566ed51c0ca77dcb8c112f4664909406",
+      "description": "This milestone documents an implementation of Spark Declarative Pipelines on Sail. It records registration and validation order, worked SQL and Python examples, and implementation limits for comparing results across engines. Copyright 2026 LakeSail, Inc. and contributors.",
+      "creators": [
+        [
+          "Alexy",
+          "Khrabrov"
+        ],
+        "Sail Contributors"
+      ],
+      "catalogAuthor": "Alexy Khrabrov and Sail Contributors"
+    },
+    "rattle-guide": {
+      "title": "The Rattle Guide",
+      "date": "2026-12-19",
+      "type": "book",
+      "license": "apache-2.0",
+      "version": "1.0.1-96fb3cad",
+      "epubVersion": "1.0.1-96fb3cad",
+      "pdf": "d05b96b307a39af808686758ae65d762750189c0865aa200ca9159970ba9dc54",
+      "epub": "d9fa317030aa0d8c5c24fe9eafea0866ea3fa6c63e916a76f72820a8fea862d5",
+      "description": "Anthropic PBC’s original guide to Rattle, with its links adapted for standalone reading by First Pair Press. It explains ownership, contracts and AnTT proof obligations through examples. Copyright 2026 Anthropic PBC. The Apache 2.0 terms and the adaptation notice are included. This record identifies the First Pair reading edition only.",
+      "creators": [
+        "Anthropic PBC"
+      ],
+      "catalogAuthor": "Anthropic PBC"
+    },
+    "blood-guide": {
+      "title": "Blood Guide",
+      "date": "2026-12-26",
+      "type": "book",
+      "license": "mit",
+      "version": "1.0.0-eddad726",
+      "epubVersion": "1.0.0-eddad726",
+      "pdf": "db19ec05e97a4ec59ef08ff496af96c83f402c16dd0c6f7cb48d0f2306680483",
+      "epub": "6598a239727f415ad8bbb14ab9f6482d8f0d72d981a15fc29f48edd1dd65dc48",
+      "description": "A First Pair reading edition of the fourteen cards from Blood 0.0.24. The examples document value ownership, effects and testing in the compiler. The card text comes from the Blood project at https://github.com/anomalyco/blood. Copyright 2026 Anomaly. The MIT notice is included. This identifier covers the reading edition only.",
+      "creators": [
+        "Anomaly"
+      ],
+      "catalogAuthor": "Anomaly"
+    },
+    "dante-commedia": {
+      "title": "Dante — La Divina Commedia",
+      "date": "2026-09-01",
+      "type": "book",
+      "license": "cc-by-4.0",
+      "version": "1.0.0-f5747c3c",
+      "epubVersion": "1.0.0-f5747c3c",
+      "pdf": "812e5d431415ea484c0ec3e036cfd3c3bda62e5edcbdb0337370325c08502c8e",
+      "epub": "c2b65f7dec25e4f28e867681c550181209a4ac10047b72d0deb5840cb0b11921",
+      "description": "This digital humanities edition aligns Dante Alighieri’s Italian text with Henry Wadsworth Longfellow’s 1867 English translation by canto and tercet, retaining line references. The public-domain source texts are Project Gutenberg editions 1012 and 1004. CC BY 4.0 applies to the arrangement and editorial apparatus. Other translations on the First Pair shelf are separate editions.",
+      "creators": [
+        [
+          "Dante",
+          "Alighieri"
+        ]
+      ],
+      "languages": [
+        "ita",
+        "eng"
+      ],
+      "catalogAuthor": "Dante Alighieri"
+    },
+    "verification-over-ontology": {
+      "title": "Verification over Ontology",
+      "date": "2026-12-21",
+      "type": "report",
+      "license": "copyright",
+      "version": "1.0.0-12accc49",
+      "epubVersion": "1.0.0-12accc49",
+      "pdf": "46ef3bdb00561630974e9d9de79089407a6ac64eefe9ab2626a604224c7467f0",
+      "epub": "03815f9a8b5dfba599b00afb51d5af3e8e15118c5bebcef5da9f5e3329b47204",
+      "description": "The paper gives a counterexample in which two purchasing agents separately satisfy a budget check but overspend together. It uses Lean and AnTT to examine the obligation to reserve funds before an action.",
+      "creators": [
+        [
+          "Alexy",
+          "Khrabrov"
+        ]
+      ],
+      "correction": "Alexy Khrabrov is the responsible author of this work. This correction supersedes the authorship wording in the original First Pair files, which are preserved unchanged for citation and comparison. The accompanying correction identifies both files by checksum.",
+      "disclosure": "Alexy Khrabrov used Codex Astra 6.3 in preparing the white paper and its worked verification examples.",
+      "catalogAuthor": "Alexy Khrabrov with Codex Astra 6.3",
+      "assistance": "Codex Astra 6.3"
+    },
+    "behind-the-scriptures": {
+      "title": "Formalising the Bible and the Talmud",
+      "date": "2026-12-21",
+      "type": "book",
+      "license": "copyright",
+      "version": "1.0.0-3213e9fe",
+      "epubVersion": "1.0.0-3213e9fe",
+      "pdf": "d9822e79f0959cd1c000b5bc9725c4facf2e74bbaa6004a886dbf392e414c08e",
+      "epub": "c61d9af9e9c22083e8c2531bcdfc7f7e2c34d07f5dbcfc6720588aa4a53f0387",
+      "description": "A comparative account of representing textual sources in Lean and AnTT. The book follows specific readings into formal definitions, examines failures in indexes and proofs, and describes controlled changes that reproduce the failures.",
+      "creators": [
+        [
+          "Alexy",
+          "Khrabrov"
+        ]
+      ],
+      "correction": "Alexy Khrabrov is the responsible author of this work. This correction supersedes the authorship wording in the original First Pair files, which are preserved unchanged for citation and comparison. The accompanying correction identifies both files by checksum.",
+      "disclosure": "Claude and Codex helped develop the manuscript and the formalizations across multiple sessions. The book describes the translation records, checks and deliberate alterations used to test the formalizations.",
+      "catalogAuthor": "Claude, Codex and Alexy Khrabrov",
+      "assistance": "Claude and Codex"
+    },
+    "dng-compare": {
+      "title": "DNG Compare",
+      "date": "2026-11-10",
+      "type": "book",
+      "license": "mit",
+      "version": "2.1.0-eedd4fb7",
+      "epubVersion": "2.1.0-eedd4fb7",
+      "pdf": "8749a2a25de2161360be2b61f3cb5aabbb1c2b9a9f1b49fa4d13bc005b00ad5b",
+      "epub": "f62c7dba71909d2c3753979fe366cb5d1ad152420772ec8e2daeb817d5997d44",
+      "description": "This study documents a method for distinguishing changes in raw image samples from changes in DNG metadata. It describes exact byte recovery and the checks used to compare implementations. Third-party software retains its own terms.",
+      "creators": [
+        [
+          "Alexy",
+          "Khrabrov"
+        ]
+      ],
+      "correction": "Alexy Khrabrov is the responsible author of this work. This correction supersedes the authorship wording in the original First Pair files, which are preserved unchanged for citation and comparison. The accompanying correction identifies both files by checksum.",
+      "disclosure": "Claude assisted Alexy Khrabrov with the text and implementation. The author made the design decisions.",
+      "catalogAuthor": "Alexy Khrabrov, with Claude as co-author",
+      "assistance": "Claude"
+    },
+    "semantic-unison": {
+      "title": "Semantic Unison",
+      "date": "2026-12-02",
+      "type": "book",
+      "license": "copyright",
+      "version": "1.5.0-9b540183",
+      "epubVersion": "1.5.0-9b540183",
+      "pdf": "a892c241192f34f078a589288170809e1a7d756eae5bee68033c0a25cc4b02b1",
+      "epub": "bf8a47085f9a618ef1a8dc4d09498351f2188f98a69a8f351394e93561819e66",
+      "description": "A design and evaluation of file synchronization for large image archives. The book follows the implementation through semantic comparisons, packed directories and a mirror run, with the results separated from proposed behavior. Code retains its stated licenses.",
+      "creators": [
+        [
+          "Alexy",
+          "Khrabrov"
+        ]
+      ],
+      "correction": "Alexy Khrabrov is the responsible author of this work. This correction supersedes the authorship wording in the original First Pair files, which are preserved unchanged for citation and comparison. The accompanying correction identifies both files by checksum.",
+      "disclosure": "Claude Opus 5.5 assisted with writing and implementation. Claude Fable 5.2 assisted with later changes described in the book. The design and workflow decisions are Alexy Khrabrov’s.",
+      "catalogAuthor": "Alexy Khrabrov, with Claude as co-author",
+      "assistance": "Claude"
+    },
+    "packdir": {
+      "title": "packdir",
+      "date": "2026-11-10",
+      "type": "book",
+      "license": "copyright",
+      "version": "1.0.0-cb13e67d",
+      "epubVersion": "1.0.0-cb13e67d",
+      "pdf": "a83edac02937b7c438208392f3024e92f8a37f465d544c44f6c3d73200907fc2",
+      "epub": "bf950beb922cc170918283e5b0a9a687f34dfb704263c09426a2a0594808b73b",
+      "description": "An implementation study of file operations over SQLite archives of small files. It covers the representation, command behavior and checks that distinguish implemented operations from proposals. The Apache 2.0 grant on the software remains in effect.",
+      "creators": [
+        [
+          "Alexy",
+          "Khrabrov"
+        ]
+      ],
+      "correction": "Alexy Khrabrov is the responsible author of this work. This correction supersedes the authorship wording in the original First Pair files, which are preserved unchanged for citation and comparison. The accompanying correction identifies both files by checksum.",
+      "disclosure": "Claude assisted with writing and much of the implementation. Alexy Khrabrov made the design decisions.",
+      "catalogAuthor": "Alexy Khrabrov, with Claude as co-author",
+      "assistance": "Claude"
+    },
+    "tiffgraph": {
+      "title": "tiffgraph",
+      "date": "2026-11-10",
+      "type": "book",
+      "license": "copyright",
+      "version": "0.1.0-27e63f9d",
+      "epubVersion": "0.1.0-27e63f9d",
+      "pdf": "b0628cd59bbad7275beb8d507dbcb361c4540004b9fe320734c77bf3aee3f551",
+      "epub": "3d965b38edeb1dbc32353ed91d6f4e280c143f56448e455e9b8f728f586356ef",
+      "description": "A method for locating an XMP packet under a fixed grammar and checking that changes to it preserve the remaining regions of a TIFF or DNG file. The software retains its MIT license.",
+      "creators": [
+        [
+          "Alexy",
+          "Khrabrov"
+        ]
+      ],
+      "correction": "Alexy Khrabrov is the responsible author of this work. This correction supersedes the authorship wording in the original First Pair files, which are preserved unchanged for citation and comparison. The accompanying correction identifies both files by checksum.",
+      "disclosure": "Claude assisted with the text and code. Alexy Khrabrov made the design decisions.",
+      "catalogAuthor": "Alexy Khrabrov, with Claude as co-author",
+      "assistance": "Claude"
+    },
+    "tursolite": {
+      "title": "Tursolite",
+      "date": "2026-11-10",
+      "type": "book",
+      "license": "copyright",
+      "version": "0.2.0-df1cad42",
+      "epubVersion": "0.2.0-df1cad42",
+      "pdf": "f57104e28a0f85806edf50204f5d7f4e04f666fdb3fbac577f27fc9869fe11e3",
+      "epub": "d3c276ddda7f02164e73d4c54d71145daf579aae84134ba350e5870065f03648",
+      "description": "The manual compares one SQL interface over SQLite and Turso across host languages. It records the design decisions, implementation and limits of the common interface. The separate Apache 2.0 and MIT software notices remain in effect.",
+      "creators": [
+        [
+          "Alexy",
+          "Khrabrov"
+        ]
+      ],
+      "correction": "Alexy Khrabrov is the responsible author of this work. This correction supersedes the authorship wording in the original First Pair files, which are preserved unchanged for citation and comparison. The accompanying correction identifies both files by checksum.",
+      "disclosure": "Claude assisted with writing and much of the implementation. Alexy Khrabrov made the design decisions.",
+      "catalogAuthor": "Alexy Khrabrov, with Claude as co-author",
+      "assistance": "Claude"
+    },
+    "photostack": {
+      "title": "The FirstPair Photo Stack",
+      "date": "2026-11-10",
+      "type": "book",
+      "license": "apache-2.0",
+      "version": "1.2.0-b3ab986c",
+      "epubVersion": "1.2.0-b3ab986c",
+      "pdf": "4bdceb5592dd099087333f5e36164757cd6ae4c2f7b9295d24186291d880fc80",
+      "epub": "be58b26a83e7fba40d2e96d1c68d907a5066ae2a8aba70d9d18bf28102c34fd9",
+      "description": "A systems account of the tools for identifying, comparing, indexing and preserving digital photographs. The book follows a photograph across storage and synchronization boundaries and identifies which evidence each tool retains.",
+      "creators": [
+        [
+          "Alexy",
+          "Khrabrov"
+        ]
+      ],
+      "correction": "Alexy Khrabrov is the responsible author of this work. This correction supersedes the authorship wording in the original First Pair files, which are preserved unchanged for citation and comparison. The accompanying correction identifies both files by checksum.",
+      "disclosure": "Claude assisted with writing and much of the implementation. Alexy Khrabrov made the design decisions.",
+      "catalogAuthor": "Alexy Khrabrov, with Claude as co-author",
+      "assistance": "Claude"
+    },
+    "sail-rust-book": {
+      "title": "Sail Rust Book",
+      "date": "2026-07-14",
+      "type": "book",
+      "license": "copyright",
+      "version": "2026.07.14.1-e0a4bf42",
+      "epubVersion": "2026.07.14.1-e0a4bf42",
+      "pdf": "55411812b95df7be8a3c6f4242954dc7c8c0fb3fd26d1b0df5725f1632f47d57",
+      "epub": "4a4a33868db92ba9e2df3fa9adb8658dd0863b8fb58cfb27a0dc7e0af89eb08b",
+      "description": "Alexy Khrabrov, LakeSail Team. This July 2026 edition follows the code paths of the Spark-compatible Sail query engine through Rust, Arrow and DataFusion. It traces how queries move from client requests to distributed execution and describes how to test an extension. Referenced source code retains its own licenses.",
+      "creators": [
+        [
+          "Alexy",
+          "Khrabrov"
+        ]
+      ],
+      "affiliation": "LakeSail Team",
+      "catalogAuthor": null
+    },
+    "zucchero": {
+      "title": "Learn Italian with Zucchero",
+      "date": "2026-07-15",
+      "type": "book",
+      "license": "copyright",
+      "version": "0.1.1-7cbd9bdc",
+      "epubVersion": "0.1.1-7cbd9bdc",
+      "pdf": "9d924ad8ee7095d1f7c5c9958b4c6790161c27bae5fd5922f5373c5842a5f2b3",
+      "epub": "5e273a9fb516868e61d4f243e6564cd6442e0ea00bd436674df6a6ce4621cbdc",
+      "description": "An Italian and English account of a language-learning method that pairs listening with sentence alignment and private study captions. Alexy Khrabrov is the author. The artist Zucchero is the subject of study. The public article inventories the material and explains the procedure. Private lyrics, translations of songs, subtitles, audio and recordings are excluded.",
+      "creators": [
+        [
+          "Alexy",
+          "Khrabrov"
+        ]
+      ],
+      "languages": [
+        "ita",
+        "eng"
+      ],
+      "catalogAuthor": "Alexy Khrabrov con Zucchero"
+    },
+    "omnighost": {
+      "title": "Omnighost for First Pair Press",
+      "date": "2026-12-27",
+      "type": "book",
+      "license": "copyright",
+      "version": "0.17.6-b352beb7",
+      "epubVersion": "0.17.6-b352beb7",
+      "pdf": "502010c363074f5f1870e06c50a39f0c1d873153e4dfb94c392c5e9a755d3d55",
+      "epub": "6df70e24ece60713357ad1642950e599ae4877f7e8e57be5a4ad364507feb4f6",
+      "description": "A field guide to keeping source notes and published research material consistent across multiple Ghost sites. It documents versioned publication packages, how to detect an edit on the server, and the limits of checksum evidence. The worked example follows the First Pair publishing workflow."
+    },
+    "fotovox": {
+      "title": "The Fotovox Manual",
+      "date": "2026-12-15",
+      "type": "book",
+      "license": "copyright",
+      "version": "1.6.2-b3cac771",
+      "epubVersion": "1.6.2-b3cac771",
+      "pdf": "eaa9f533289efad343410ec757ed2e4354ac6ae560bb3a5c7683166548b3addb",
+      "epub": "8094fd4e27fb24c21f1b117627129ff9da199188cfb6ea48404929de6aa9f5ca",
+      "description": "Companion documentation for the cross-platform implementation study Fotovox: Programming in Swift, Kotlin and Rust. It documents how to reproduce the mobile and desktop workflow and trace a photograph rating through the application, its companion service, XMP files and a desktop catalog. The implementation study is archived at https://doi.org/10.5281/zenodo.25698373.",
+      "supplements": "10.5281/zenodo.25698373"
+    },
+    "apc40-mk2-ableton-start": {
+      "title": "APC40 MK2 Ableton Live 12 Getting Started",
+      "date": "2026-07-15",
+      "type": "lesson",
+      "license": "copyright",
+      "version": "0.2.1-76494049",
+      "epubVersion": "0.2.1-76494049",
+      "pdf": "9302b822e8b424c7d187aa784aea58d2498d6f2e0b1877c24b89e139cc9596c1",
+      "epub": "ba6c3cd6bc11cbf2d8c7988a72ad1ca81493c5ee86c405a1f10ab30952b36d75",
+      "description": "Instructional material for a controller-based live-looping course. Each sitting pairs an action with an observable checkpoint and a suggested practice log. The publication includes 21 original instructional diagrams and links to the companion exercises. The deposit contains the written lesson and illustrations only. Students supply their own or licensed sounds."
+    },
+    "bible-yachts": {
+      "title": "Bible.yachts",
+      "date": "2026-12-21",
+      "type": "book",
+      "license": "Rights by component",
+      "version": "1.0.0-67af8f5c",
+      "epubVersion": "1.0.0-67af8f5c",
+      "pdf": "13b647f505093427ed0ab3aaa30b00289f5447722e51bcaba71557818533eb38",
+      "epub": "b7fce5260ed06ed1febe35d8096759068a8ebb5b114b5f5eabab16d229ca025c",
+      "description": "Alexy Khrabrov compiled the English reading edition and its concordance. The apparatus reconciles verse numbering, records corrections to the transcription and traces quotations to their Hebrew and English addresses. It describes the accompanying Lean and AnTT checks. The Douay–Rheims 1899 text and Westminster Leningrad Codex are public domain. Data created by STEPBible.org based on work at Tyndale House Cambridge (CC BY 4.0). The edition groups entries, removes duplicates, converts references and supplements divine names. Detailed sources and changes appear in the files.",
+      "rightsStatement": "The Douay–Rheims and Hebrew source texts are public domain. Adapted STEPBible data retain CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Original editorial material is in copyright, all rights reserved. The files may be read and downloaded publicly. See Sources and credits.",
+      "creators": [
+        [
+          "Alexy",
+          "Khrabrov"
+        ]
+      ],
+      "catalogAuthor": "Alexy Khrabrov, Compiler"
+    },
+    "talmud-name": {
+      "title": "The Talmud",
+      "date": "2026-12-13",
+      "type": "book",
+      "license": "Noncommercial edition with separate source licenses",
+      "version": "0.1.0-8d8ed894",
+      "epubVersion": "0.1.0-8d8ed894",
+      "pdf": "d2b226a778a2b76d909608a306281d3631855d9216c007512259d5fa1032ee4c",
+      "epub": "13699e1f27ad63d69fac381fdfc9abb0c9da63035d2bb022a6eb1f4398e9a53c",
+      "description": "English reading edition and name index compiled by Alexy Khrabrov from Sefaria sources. The Babylonian translation and commentary are by Rabbi Adin Even-Israel Steinsaltz in the William Davidson edition of the Koren Noé Talmud, Koren Publishers. The Jerusalem translation and commentary are by Heinrich W. Guggenheimer, De Gruyter, 1999–2015. The compiler removed source markup and footnotes and added a concordance, supplied readings and explanatory notes. This edition is for noncommercial study.",
+      "rightsStatement": "The Babylonian translation is CC BY-NC 4.0 (https://creativecommons.org/licenses/by-nc/4.0/). The Jerusalem translation retains CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Original editorial material is reserved for noncommercial reading and download. These terms do not restrict the underlying licenses. See Sources and permissions.",
+      "creators": [
+        [
+          "Alexy",
+          "Khrabrov"
+        ]
+      ],
+      "disclosure": "AI tools produced the six supplementary English translations of Jerusalem Niddah 4:2–7 from the Venice text and assisted in the passages marked Revised translation. These edits have not received scholarly peer review.",
+      "catalogAuthor": "Alexy Khrabrov, compiler"
+    },
+    "quran-town": {
+      "title": "Verified Quran and Muwatta",
+      "date": "2026-12-24",
+      "type": "book",
+      "license": "Rights by component",
+      "version": "1.1.1-e8096bad",
+      "epubVersion": "1.1.1-e8096bad",
+      "pdf": "3031712a8ff6f9a3dfe12b220c898ae33ac2c418e196cc5b655e48616897aa5c",
+      "epub": "3644c0b63fd0beddf271cf92e700b5d4979761cc8df4cb0308ddf45562e43386",
+      "description": "A parallel Arabic and English reading edition with a name index, source links and formal text checks. The Arabic Quran is the Tanzil Project Uthmani text 1.1 from https://tanzil.net/. The English Quran is the unmodified translation by Rowwad Translation Center, version 1.0.22 of 9 December 2026, published at https://quranenc.com/en/browse/english_rwwad. The Arabic Muwatta comes from the OpenITI corpus, release 2025.1.9 (https://doi.org/10.5281/zenodo.17767721). The source comparison checks all 6,236 verses and 1,891 Muwatta reports. These checks establish textual correspondence, not interpretive authority.",
+      "rightsStatement": "Tanzil Quran 1.1 is CC BY 3.0 with verbatim copying and notice requirements (https://tanzil.net/docs/Text_License). The Rowwad translation follows QuranEnc republication terms, including no changes, source and version credits and updates. OpenITI Muwatta and its English translation are CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/). Other original editorial material retains its copyright. Full notices appear in Sources and credits.",
+      "creators": [
+        "First Pair Press"
+      ],
+      "languages": [
+        "ara",
+        "eng"
+      ],
+      "disclosure": "Claude Fable 5.2 generated the English translation of the Muwatta from the Arabic text. This machine translation has not received scholarly review. The English Quran is the separate Rowwad translation described above.",
+      "catalogAuthor": "First Pair Press",
+      "rowwad": {
+        "version": "1.0.22",
+        "sha256": "cff28652481cd94f636083b4e6bd8a60baafed6a687ae9bb9d449494f7426f86"
+      }
+    },
+    "pluplu": {
+      "title": "PluPlu",
+      "date": "2026-12-27",
+      "type": "book",
+      "license": "copyright",
+      "version": "1.0.0-fb0f06a4",
+      "epubVersion": "1.0.0-fb0f06a4",
+      "pdf": "400f73ebe6d8c75476e5a906044c7af1aaec8f6d9e0ee27ba4302e633556b9e2",
+      "epub": "9c3245081f24d117aefb0bf36732ba63a7894638bd6af82e4387e12c379126cd",
+      "description": "A hands-on study of a C++ implementation of the Lean kernel. The exercises compare verdicts with Lean before and after a one-byte change to a proof and show how the preceding declarations affect a failing test. The book distinguishes wall time from the instruction count used for scoring and reports a separate local build experiment with FTLC. The accompanying guide preserves checker revision 79758f9 and the measurement tables at https://github.com/firstpair/pluplu/tree/fb0f06a4/guide."
     }
   },
   "held": {
-    "apc40-mk2-ableton-start": "Personal learning manual. Establish research context and third-party permissions.",
-    "fpilfp": "Adaptation with several editions. Check original attribution and prior identifiers.",
-    "sail-rust-book": "Confirm LakeSail team credits and rights.",
-    "zucchero": "Clarify the musician credit, study materials and rights.",
-    "omnighost": "Public EPUB fails ZIP integrity. Public PDF and EPUB differ from local release sizes. Repair before deposit.",
-    "rosetta": "Confirm the responsible authors behind the editorial group and the scope of the included sources.",
-    "dante-commedia": "Aligned translated texts. Resolve witness credits, editions and rights.",
-    "lightroom-repair": "Confirm contributor group and research context of the manual.",
-    "diskproxy": "Confirm contributor group and scope of the software manual.",
-    "sail-declarative-pipelines": "LakeSail and contributors. Confirm authority to archive and preferred author order.",
-    "fotovox": "Product manual. Evaluate the companion research on implementation separately.",
-    "talmud-name": "Noncommercial edition with translation permissions. Check each witness.",
-    "rattle-guide": "Upstream Anthropic publication. Review redistribution and prior identifiers.",
-    "bible-yachts": "Mixed public domain and licensed data. Check source credits and editorial rights.",
-    "quran-town": "Multiple translations and licenses. Check distribution permissions and required attribution.",
-    "lighthouse-republics": "Preview only. Await complete public edition.",
-    "rio-grande": "Preview only. Await complete public edition.",
-    "invented-enemy": "AI listed in byline. Resolve human authorship and preserve tool disclosure in an authoritative edition.",
-    "cicero-on-himself": "Preview only. Await complete public edition.",
-    "dng-compare": "AI listed in byline. Resolve human authorship and preserve tool disclosure in an authoritative edition.",
-    "semantic-unison": "AI listed in byline. Resolve human authorship and preserve tool disclosure in an authoritative edition.",
-    "packdir": "AI listed in byline. Resolve human authorship and preserve tool disclosure in an authoritative edition.",
-    "tiffgraph": "AI listed in byline. Resolve human authorship and preserve tool disclosure in an authoritative edition.",
-    "tursolite": "AI listed in byline. Resolve human authorship and preserve tool disclosure in an authoritative edition.",
-    "photostack": "AI listed in byline. Resolve human authorship and preserve tool disclosure in an authoritative edition.",
-    "verification-over-ontology": "AI listed in byline. Resolve human authorship and preserve tool disclosure in an authoritative edition.",
-    "behind-the-scriptures": "AI listed in byline. Resolve human authorship and preserve tool disclosure in an authoritative edition.",
-    "blood-guide": "Upstream Anomaly publication. Check authority to register and prior identifiers."
+    "lighthouse-republics": "Public preview. Confirm the English text and illustration rights before authorizing full release.",
+    "rio-grande": "Public preview. Confirm the translation, original credits and facsimile rights before authorizing full release.",
+    "invented-enemy": "Public preview. Confirm human authorship, tool credits and source checks before authorizing full release.",
+    "cicero-on-himself": "Public preview. Complete reader review, verify image permissions and authorize full release."
   }
 }
