@@ -507,5 +507,11 @@ export const readerBooks = [
     "htmlChaptersSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/chapters/f74efe43e46f507e/index.html",
     "htmlChaptersBase": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/chapters/f74efe43e46f507e",
     "tutorialSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/tutorial/b479cc0b31462323-orleans-lab.html"
+  },
+  {
+    "slug": "continuous-proving-ii",
+    "htmlSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving-ii/html/7567a6baad9abdc6-continuous-proving-ii.html",
+    "htmlChaptersSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving-ii/chapters/5180332b16c080db/index.html",
+    "htmlChaptersBase": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving-ii/chapters/5180332b16c080db"
   }
 ]

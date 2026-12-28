@@ -568,5 +568,12 @@ export const deliverableBooks = [
     "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/pdf/7c4a49618299750b-orleans.pdf",
     "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/epub/ca2c21b5c334ccd3-orleans.epub",
     "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/orleans/cover/ddee4c4edf7ce5de-orleans-cover.png"
+  },
+  {
+    "slug": "continuous-proving-ii",
+    "title": "Continuous Proving II",
+    "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving-ii/pdf/6141aa707c93898b-continuous-proving-ii.pdf",
+    "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving-ii/epub/84c2a0ba829811a3-continuous-proving-ii.epub",
+    "cover": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving-ii/cover/a489e9e3709940a0-continuous-proving-ii-cover.png"
   }
 ]
