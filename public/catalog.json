@@ -1953,14 +1953,14 @@
       "title": "Continuous Proving",
       "author": "Alexy Khrabrov",
       "kicker": "White Paper",
-      "description": "A proof is about exact code, exact dependencies, an exact prover and an exact build, and all four keep moving. This white paper argues that software has turned toward formal verification for good, and designs the third stage of CI/CD, with a registry that remembers what is proved and since when.",
+      "description": "What happens to a proof after the program ships? A Rust function, four Lean checkers and a registry that remembers show why CI/CD needs Continuous Proving and what Rox should do for people and agents.",
       "accent": "#ad3826",
-      "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving/pdf/01e0b86325ce98dd-continuous-proving.pdf",
-      "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving/epub/7ceb6d58028016c2-continuous-proving.epub",
+      "pdf": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving/pdf/924a8e68ea4d3744-continuous-proving.pdf",
+      "epub": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving/epub/68bc2b541f6c783f-continuous-proving.epub",
       "html": "/read/continuous-proving/",
       "htmlChapters": "/read/continuous-proving/chapters/",
-      "htmlSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving/html/79273ffd8c482eb1-continuous-proving.html",
-      "htmlChaptersSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving/chapters/2b9419c4627bd8a8/index.html",
+      "htmlSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving/html/033f0008c2149c00-continuous-proving.html",
+      "htmlChaptersSource": "https://fl6nu3o2c1oqqnum.public.blob.vercel-storage.com/books/continuous-proving/chapters/e47fdafa84cfdb44/index.html",
       "tags": [
         "Formal verification",
         "CI/CD",
@@ -1968,14 +1968,17 @@
         "Blood",
         "Rust",
         "rat",
-        "Den"
+        "Den",
+        "Lean",
+        "Rox",
+        "Continuous Proving"
       ],
       "headboardLayout": "banner",
-      "shelf": "programming",
+      "shelf": "formal-verification",
       "shelves": [
+        "formal-verification",
         "programming",
-        "querygraph",
-        "formal-verification"
+        "querygraph"
       ],
       "source": "https://github.com/firstpair/brattle/tree/main/papers/continuous-proving",
       "lang": "en",

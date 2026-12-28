@@ -1,6 +1,6 @@
 # Continuous Proving
 
-A proof is about exact code, exact dependencies, an exact prover and an exact build, and all four keep moving. This white paper argues that software has turned toward formal verification for good, and designs the third stage of CI/CD, with a registry that remembers what is proved and since when.
+What happens to a proof after the program ships? A Rust function, four Lean checkers and a registry that remembers show why CI/CD needs Continuous Proving and what Rox should do for people and agents.
 
 ## Current Public Editions
 
